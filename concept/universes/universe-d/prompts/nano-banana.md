@@ -430,7 +430,7 @@ Terrain, village and people together from the game camera, no magic: the coheren
 
   Buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall and open ground in front of that door, guy ropes to stone pegs only at the sides and back, each with a flat-blue woven band around the wall and a cloth wind rotor on a vertical post on the roof with flat-blue sails:
   - three family huts of three sizes: a single low round drum of woven reed with a low smooth woven dome roof, not a straw cone; two drums joined; three drums joined with a log pile beside them;
-  - a warrior training hall: an oval woven hall with a low domed roof with padded reed practice posts beside it, not blocking the door;
+  - a warrior training hall: an oval woven hall with a low domed roof, padded reed practice posts beside it, not blocking the door;
   - a temple: a tall round woven hall on a ring of bent posts, on the ground with no platform or steps, crowned by a great rotor of eight flat-blue sails with streamers;
   - a guard tower: a tall tapering stack of woven reed drums, each narrower than the one below, built solid from the ground, its door at its foot, braced with ropes, a bone whistle at the top, not a stone castle turret;
   - a boat hut: a low oval woven shed with a domed roof standing on a lake shore, its door and floor on land, a short pole jetty into the water, a crescent-shaped boat of bundled reeds with a kite-shaped flat-blue sail beside it.
