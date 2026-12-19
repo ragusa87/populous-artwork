@@ -23,5 +23,5 @@ square image (front, side, back) for Tripo's multiview input. The text field is 
 ### `b.building.hut`
 - **Input:** `b.building.hut` (front and three-quarter crops)
 - **Text hint:** steep A-frame plank lodge on slate plinth, bark-shingle roof with moss, carved gable posts
-- **Settings:** single or multiview; up to ~15k triangles; 2048 px texture; door facing front
-- **Check:** silhouette and roof read from 50 degrees down; door obvious; tribe band separable.
+- **Settings:** single or multiview; up to ~15k triangles; 2048 px texture; the door in the middle of the front wall, at ground level, facing front
+- **Check:** silhouette and roof read from 50 degrees down; door centred on the front at ground level; tribe band separable.

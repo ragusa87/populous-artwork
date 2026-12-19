@@ -127,7 +127,8 @@ PNG or JPEG for images, exactly as downloaded (never re-encoded). Do not upscale
 - Input: multiview (front / side / back from one turnaround) when possible, else the single front view.
 - Units: A-pose, about 8k triangles at most for a test (game sprites are baked from 3D at 64 px cells, so detail
   under that scale is wasted), one texture of 1024 px; auto-rig (biped) for production only.
-- Buildings: about 15k triangles at most, 2048 px texture; the entrance facing the front view.
+- Buildings: about 15k triangles at most, 2048 px texture; the door, in the middle of the front wall at ground
+  level, facing the front view.
 - Export **GLB**. Keep the preview Tripo shows as a PNG next to it, and add one render from the game camera
   (about 30 degrees down, unit about 34 px tall) for the readability test.
 - These budgets are proposals for the concept phase, to be fixed by the selected direction.
@@ -139,7 +140,8 @@ The game ([open-populous3](https://github.com/ragusa87/open-populous3), `docs/sp
   alpha, dark outline). Tribe-coloured parts must be a **separate material** (rendered in the magenta key and
   swapped per tribe): a Tripo texture is a single baked map, so the tribe areas must be split into their own
   material in cleanup.
-- Buildings: GLB, one cell = one unit, Y up, origin on the ground at the centre, entrance towards -Z, the tribe
+- Buildings: GLB, one cell = one unit, Y up, origin on the ground at the centre, one ground-level door in the
+  middle of the -Z side, the tribe
   part a material named `Tribe`; plus a timber scaffold for construction stages.
 - Poses the game plays: idle, walk, pray, cast (Shaman), fall, drown, stranded; wanted next: strike, chop, carry,
   build, preach, throw fire.

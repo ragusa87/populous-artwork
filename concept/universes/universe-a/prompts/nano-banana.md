@@ -101,10 +101,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a drum-shaped adobe hut on a timber frame with a thick thatch cone roof and a painted blue band; the medium and large versions add a second and third drum around a shared yard. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a drum-shaped adobe hut on a timber frame with a thick thatch cone roof and a painted blue band; the medium and large versions add a second and third drum around a shared yard. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.hut.sizes`
 - **Shows:** the three hut sizes (small, medium, large) as one home growing; see [building-states.md](../../../../specifications/building-states.md)
@@ -114,7 +114,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: drum-shaped clay huts with thatch cones. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
+  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: drum-shaped clay huts with thatch cones. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band, each with one door at ground level in the middle of its front wall. The three sizes must be told apart at a glance from far away. Plain light background.
   ```
 
 - **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
@@ -127,10 +127,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal warrior training hut in a village: a long oval adobe hall with a low thatch roof, a row of padded wooden sparring posts in front. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal warrior training hut in a village: a long oval adobe hall with a low thatch roof, a row of padded wooden sparring posts in front. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.temple`
 - **Shows:** the Temple: shape, materials, function, construction stages
@@ -140,10 +140,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal temple in a village: a two-step clay platform with an open thatched pavilion on wooden posts on top, cream dash paintings on the steps, a blue band under the roof. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal temple in a village: a two-step clay platform with an open thatched pavilion on wooden posts on top, cream dash paintings on the steps, a blue band under the roof. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.firewarrior`
 - **Shows:** the Fire Warrior Training Hut: shape, materials, function, construction stages
@@ -153,10 +153,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal fire warrior training hut in a village: a kiln-like clay dome with a short chimney glowing at the top, two brazier posts at the low door, a blue band. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal fire warrior training hut in a village: a kiln-like clay dome with a short chimney glowing at the top, two brazier posts at the low door, a blue band. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.spy`
 - **Shows:** the Spy Training Hut: shape, materials, function, construction stages
@@ -166,10 +166,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal spy training hut in a village: a half-sunken clay dome with a reed screen hiding a low door, a few dark cloth hangings. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal spy training hut in a village: a half-sunken clay dome with a reed screen hiding a low door, a few dark cloth hangings. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.tower`
 - **Shows:** the Guard Tower: shape, materials, function, construction stages
@@ -179,10 +179,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal guard tower in a village: a squat tapering clay tower built solid from the ground, a door at its foot, a drum lookout under a small thatch hat at the top. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal guard tower in a village: a squat tapering clay tower built solid from the ground, a door at its foot, a drum lookout under a small thatch hat at the top. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.boat`
 - **Shows:** the Boat Hut: shape, materials, function, construction stages
@@ -192,10 +192,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed standing on the shore, its door and floor on land, only a short reed jetty on posts running into the water, reed boats inside. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed standing on the shore, its door and floor on land, only a short reed jetty on posts running into the water, reed boats inside. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.balloon`
 - **Shows:** the Balloon Hut: shape, materials, function, construction stages
@@ -205,10 +205,10 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal balloon hut in a village: a ground-level timber workshop with a woven-reed canopy and a tall gantry rising behind it, a woven balloon envelope being assembled. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal balloon hut in a village: a ground-level timber workshop with a woven-reed canopy and a tall gantry rising behind it, a woven balloon envelope being assembled. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
-- **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
+- **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
 ### `a.building.states`
 - **Shows:** one building through every state of the wood mechanic; see [building-states.md](../../../../specifications/building-states.md)

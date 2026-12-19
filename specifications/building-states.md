@@ -131,8 +131,10 @@ roof, a tribe banner up on an occupied tower) is an option for each universe [ou
 
 ### Rules for every building people enter
 (Huts, training huts, temple, guard tower, boat hut, balloon hut; also what the prison and vault need.)
-- **One door at ground level**, on the front (the model's -Z side), easy to find, with **clear open ground in front
-  of it**: the occupants come out and fight there.
+- **One door at ground level, in the middle of the front wall** (the model's -Z side), easy to find, with **clear
+  open ground in front of it**. The game puts the door point just outside the middle of the front side: people go in
+  and out there, builders drop their wood pile there, occupants come out and fight there. A door off-centre, on a
+  corner or on another side would not match where units stand.
 - **The inside is on the ground, inside the footprint**: one room at ground level. No upper floors or lofts people
   would be in; nothing that hides a unit standing inside once walls are gone.
 - **Walls and roof are made of parts that can be removed** one by one (the damage stages), revealing the room and
