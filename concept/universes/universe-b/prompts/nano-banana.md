@@ -20,13 +20,13 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game. Painterly semi-realistic surfaces with elongated stylised proportions and crisp angular shapes, overcast soft morning light, light mist, cool muted earthy colours. Palette: moss, fern, lichen sage, slate grey, wet basalt, cedar rust, birch bark white, antler bone, fjord teal, deep fjord blue; frost white and pale cyan with ink-dark smoke are reserved for spells: do not use them anywhere else. Invented culture of tall lean highland forest people who build steep timber lodges. No magic, spell effects or magical light unless the prompt asks for a spell.
+Original concept art for an original tribal god game: a 3D render of stylised game models with painterly textures, like a high-quality real-time strategy game seen from above. Elongated stylised proportions and crisp angular shapes, overcast soft morning light, a light mist only in the far distance, cool muted earthy colours. Not a 2D drawing or illustration, no outlines, not photorealistic. Palette: moss, fern, lichen sage, slate grey, wet basalt, cedar rust, birch bark white, antler bone, fjord teal, deep fjord blue; frost white and pale cyan with ink-dark smoke are reserved for spells: do not use them anywhere else. Invented culture of tall lean highland forest people who build steep timber lodges. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
 
 ```
-Avoid: ladders, raised doors, buildings on stilts or legs, horned or antlered helmets on warriors, dragon-headed longships, runes, chain mail or any metal, Pacific Northwest formline art or totem poles, Celtic knotwork, real-world sacred designs, glowing runes or crystals, lit-up buildings, grimdark, mist hiding the subject, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+Avoid: 2D illustration, drawn outlines, flat painting, metal axes or blades, temples on platforms or steps, walls or fences around doors, feather war bonnets, cyan or frost-white clothing, ladders, raised doors, buildings on stilts or legs, horned or antlered helmets on warriors, dragon-headed longships, runes, chain mail or any metal, Pacific Northwest formline art or totem poles, Celtic knotwork, real-world sacred designs, glowing runes or crystals, lit-up buildings, grimdark, mist hiding the subject, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
 ## Step 1 — Palette and materials
@@ -415,6 +415,42 @@ Terrain, village and people together from the game camera, no magic: the coheren
   ```
 
 - **Check:** units read against the ground; tribe colour stands out; people small next to huts; no magic; no resources other than wood.
+
+### `b.env.overview.text`
+- **Shows:** the whole direction in one image, text only: a quick check, not a replacement for the steps
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** Universe A's lessons ([../../universe-a/prompts/lessons.md](../../universe-a/prompts/lessons.md))
+- **Attach:** none
+- **Prompt:** complete as below (preamble and avoid list included, do not add them again)
+
+  ```
+  Original concept art for an original tribal god game: a 3D render of stylised game models with painterly textures, like a high-quality real-time strategy game seen from above. Elongated stylised proportions and crisp angular shapes, overcast soft morning light, a light mist only in the far distance, cool muted earthy colours. Not a 2D drawing or illustration, no outlines, not photorealistic. Palette: moss, fern, lichen sage, slate grey, wet basalt, cedar rust, birch bark white, antler bone, fjord teal, deep fjord blue; frost white and pale cyan with ink-dark smoke are reserved for spells: do not use them anywhere else. Invented culture of tall lean highland forest people who build steep timber lodges. No magic, spell effects or magical light unless the prompt asks for a spell.
+
+  A wide view of a tribal village in a misty highland of deep sea inlets, seen from a high strategy-game camera about 50 degrees down, far enough that people are small next to the lodges. Terrain: dark teal water with crisp white foam lines along the shore, a dark pebble shore, sedge, fern-green slopes, moss and dark conifer floor, tall spire-shaped conifers, giant ferns and mossy boulders, pale lichen heath higher up, vertical wet basalt cliffs with moss on top dropping into the water, light mist only in the far valleys. Calm, muted, low-contrast ground so people and buildings stand out.
+
+  Buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall and open ground in front of that door, nothing in front of any door, each with painted flat saturated blue gable boards at both ends and a small blue felt banner:
+  - three family lodges of three sizes: a small steep A-frame lodge of split cedar planks on a slate plinth flush with the ground, bark-shingle roof with moss, a smoke hole, carved gable posts; a medium one, longer, with two bays; a large one with three bays and a log pile beside it;
+  - a warrior training hall: a long timber hall with carved posts and practice stakes beside it, not blocking the door;
+  - a temple: a tall timber hall with three stepped bark-shingle roofs on carved posts, on a slate plinth flush with the ground, no platform, no steps;
+  - a guard tower: a tall square plank tower built solid on a slate plinth, its door at its foot, a small shingle roof and a horn at the top;
+  - a boat hut: a long plank shed standing on the shore, its door and floor on land, a log slipway into the dark water, a plank boat beside it.
+
+  People, small at this distance, tall and lean (about seven and a half heads tall), every one of them wearing their tribe colour as flat saturated blue:
+  - braves in belted bark-fibre tunics with a blue felt shoulder cape, wrapped shins, a long braid: two cutting a conifer with stone axes on wooden hafts, one carrying split logs on his shoulder, one walking into a lodge through its door;
+  - a warrior, the bulkiest figure, layered slatted-wood and bone lamellar armour over felt, a blue felt sash, a tall wooden plank shield with a blue painted face, a heavy wooden maul, a carved wooden helmet with a forward-curving crest, no horns or antlers;
+  - a fire warrior, lean and sleeveless, hide straps across the chest, a blue felt kilt and blue felt wrist bands, fingertips blackened with soot, no weapon of any kind, a small white-hot fire with a rust-orange edge between his open hands;
+  - a preacher in a long grey felt robe with a blue felt mantle, strings of bone beads, a tall crown of antler tines with blue ribbons, a carved wooden speaking horn;
+  - a spy, stooped, a slate-grey cloak with a moss-fringed hood, face in shadow, the hood and the open cloak lined with blue, a small bone knife;
+  - in the foreground, clearly visible and slightly larger than the others, the shaman, a young woman, tall and graceful, long braided hair, a birch-bark half-mask covering only brow and eyes with frost-white painted lines, her mouth and chin clearly visible, a high crest of long dark and white feathers with blue tips standing upright behind her head (not a headband or a bonnet trailing down her back), a fringed blue felt cloak over a grey dress, a twisted driftwood staff with blue ribbons and a hanging clear crystal that does not glow.
+
+  No spell, no magic effect anywhere in the image.
+
+  Avoid: 2D illustration, drawn outlines, flat painting, metal axes or blades, temples on platforms or steps, walls or fences around doors, feather war bonnets, cyan or frost-white clothing, ladders, raised doors, buildings on stilts or legs, horned or antlered helmets on warriors, dragon-headed longships, runes, chain mail or any metal, Pacific Northwest formline art or totem poles, Celtic knotwork, real-world sacred designs, glowing runes or crystals, lit-up buildings, grimdark, mist hiding the subject, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+  ```
+
+- **Check:** a 3D render, not a drawing; all seven kinds with blue on the body, not only in hands; the Shaman present
+  with mouth and chin visible and an upright crest; every door centred at ground level with nothing in front; temple
+  on the ground; stone axes; no ladder or stilts; mist not hiding anyone; no magic beyond the Fire Warrior's fire.
 
 ## Step 6 — Magic and UI
 

@@ -13,8 +13,9 @@ smoke** underneath, as if the world thins where a spell is cast.
 ## 2. Mood and atmosphere
 Early morning, overcast soft light, drifting low mist (kept light so it never hides units), the smell of rain.
 Mysterious, solemn, a little melancholic; spells feel uncanny rather than explosive.
-Degree of stylisation: **medium-low** — painterly semi-realistic surfaces, elongated stylised proportions, crisp
-angular shapes.
+Degree of stylisation: **medium-low** — a **3D render of stylised game models** with painterly textures (not a 2D
+drawing, not photoreal), elongated stylised proportions, crisp angular shapes. Braves chop with stone axes on
+wooden hafts, never metal.
 
 ## 3. Palette
 
