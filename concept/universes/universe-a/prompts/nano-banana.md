@@ -416,6 +416,41 @@ Terrain, village and people together from the game camera, no magic: the coheren
 
 - **Check:** units read against the ground; tribe colour stands out; people small next to huts; no magic; no resources other than wood.
 
+### `a.env.overview.text`
+- **Shows:** the whole direction in one image, text only: a quick check, not a replacement for the steps
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** `a_env_overview_v04.jpg` (its prompt, with the fixes from [lessons.md](lessons.md))
+- **Attach:** none
+- **Prompt:** complete as below (preamble and avoid list included, do not add them again)
+
+  ```
+  Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like stop-motion claymation figures and sets photographed from above. Every person, building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes, soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
+
+  A wide view of a tribal village in a lush river valley, seen from a high strategy-game camera about 50 degrees down, far enough that people are small next to the huts. Terrain: a winding jade river with deep blue water in the middle, a pale sand rim, bright valley grass, deep meadow with flat-topped umbrella trees and round trees, red-earth slopes and low ochre sandstone mesas in the distance with horizontal red and ochre strata on their cliffs. Calm, low-contrast ground so people and buildings stand out.
+
+  Buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall and open ground in front of that door, each with a painted flat saturated blue band around its walls and a small blue pennant on the roof tip:
+  - three family huts of three sizes: a small drum-shaped adobe hut with a thick thatch cone roof, a medium one with a second drum joined to it, a large one with a third drum and a log pile beside it, no wall or fence in front of any door;
+  - a long oval warrior training hall with a low thatch roof and padded wooden sparring posts beside it, not blocking the door;
+  - a temple: a tall round clay hall standing directly on the ground under a high layered thatch roof, a ring of wooden posts holding the eaves, no platform, no steps;
+  - a guard tower: a squat tapering clay tower built solid from the ground, its door at its foot, a drum lookout under a small thatch hat at the top;
+  - a boat hut: an open thatched shed standing on the river bank, its door and floor on land, only a short reed jetty on posts running into the water, reed boats beside it.
+
+  People, small at this distance, stocky (about five heads tall), barefoot, every one of them wearing their tribe colour as flat saturated blue:
+  - braves with a blue hip wrap with a zig-zag hem, bare chest, topknot: two cutting a tree with stone axes on wooden hafts, one carrying logs on his shoulder, one walking into a hut through its door;
+  - a warrior, the broadest figure, hide-plate vest, blue chest sash, round woven cap with a blue bristle crest, a wooden club with a blue rope binding;
+  - a fire warrior, lean, bare arms with soot-dark forearm wraps, blue hip wrap and shoulder strap, no weapon of any kind, a small ball of golden fire above each open palm;
+  - a preacher in a tall rounded hood and a bell-shaped blue robe to the ground, a clay rattle with a blue band;
+  - a spy, hunched and low, dark umber hood with a blue lining, a wide blue waist sash, a cloth over the lower face;
+  - in the foreground, clearly visible and slightly larger than the others, the shaman, a young slender woman with long dark hair, a turquoise half-mask covering only brow, eyes and cheekbones with her mouth and chin clearly visible, a fan-shaped crown of upright feathers in blue, cream and ember red standing above her head (not a headband or a bonnet trailing down her back), a blue wrap dress with a zig-zag hem, a wooden staff with blue ribbons and a round turquoise stone.
+
+  No spell, no magic effect anywhere in the image.
+
+  Avoid: 2D illustration, drawn outlines, flat painting, metal axes or blades, temples on platforms or steps, walls or fences around doors, ladders, raised doors, buildings on stilts or legs, metal armour or tools, stone castles, ruins, glowing buildings or clothes, neon colours, photorealism, fine noisy texture, real-world ethnic regalia or sacred symbols, feather war bonnets, a full-face mask on the shaman, teal or turquoise clothing, weapons in the fire warrior's hands, gold coins, food stores, stone blocks as resources, pottery piles that look like food storage, logos, text, watermarks, any existing game's characters or style.
+  ```
+
+- **Check:** the fixes of [lessons.md](lessons.md) "Still open"; the Shaman present; temple on the ground; stone axes;
+  nothing blocking a door.
+
 ## Step 6 — Magic and UI
 
 Last, against the finished scene: a spell must be the loudest thing on screen.
