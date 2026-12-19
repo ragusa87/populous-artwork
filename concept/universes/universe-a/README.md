@@ -76,7 +76,8 @@ Round and oval plans, adobe walls on a timber frame, thick thatch cones; tribe c
 pennants. Construction shows the timber frame and reed lattice first, then clay, then thatch.
 - **Hut**: drum-shaped clay hut, thatch cone, grows by adding a second and third drum around a shared yard.
 - **Warrior Training Hut**: long oval hall, low thatch, a row of padded sparring posts in front.
-- **Temple**: two-step clay platform, an open thatched pavilion on posts, cream dash paintings on the steps.
+- **Temple**: a tall round clay hall standing on the ground under a high layered thatch roof, a ring of wooden posts
+  holding the eaves, cream dash paintings on the walls (no platform or steps: the trainee walks in at ground level).
 - **Fire Warrior Training Hut**: kiln-like dome with a chimney glowing at the top, brazier posts at the door.
 - **Spy Training Hut**: half-sunken dome, reed screen in front of a low door.
 - **Guard Tower**: squat tapering clay tower built solid from the ground, a door at its foot, a drum lookout under a

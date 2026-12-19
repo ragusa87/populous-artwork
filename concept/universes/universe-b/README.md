@@ -77,7 +77,8 @@ painted gable boards and felt banners. Construction shows a squared post-and-bea
 shingles.
 - **Hut**: steep A-frame plank lodge with a smoke hole; grows longer (two, three bays).
 - **Warrior Training Hut**: long timber hall with carved posts and a fenced yard of practice stakes.
-- **Temple**: tall timber hall with three stepped shingle roofs on carved posts, slate steps.
+- **Temple**: tall timber hall with three stepped shingle roofs on carved posts, on a slate plinth flush with the
+  ground (no steps up to the door).
 - **Fire Warrior Training Hut**: slate-walled hall around a central fire pit, a tall stone chimney.
 - **Spy Training Hut**: low turf-roofed earth lodge half hidden by ferns.
 - **Guard Tower**: tall square plank tower built solid on a slate plinth, a door at its foot, a horn at the top (no

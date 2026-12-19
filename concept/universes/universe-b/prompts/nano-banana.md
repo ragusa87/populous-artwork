@@ -140,7 +140,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal temple in a village: a tall timber hall with three stepped bark-shingle roofs on carved posts, slate steps, blue gable boards. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal temple in a village: a tall timber hall with three stepped bark-shingle roofs on carved posts, on a slate plinth flush with the ground, no steps, blue gable boards. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.

@@ -76,7 +76,8 @@ painted stripes, rope lashings; tribe colour as striped posts and leaf-tip paint
 frame, then mats and leaves.
 - **Hut**: round leaf dome on a low basalt footing, striped posts; grows into a cluster of joined domes on the ground.
 - **Warrior Training Hut**: open-sided pavilion with a ring of rope-wrapped practice posts.
-- **Temple**: tall cone roof of layered leaves on a painted platform, large shells along the eaves.
+- **Temple**: tall cone roof of layered leaves over a round painted hall standing on the ground, large shells along
+  the eaves (no platform or steps).
 - **Fire Warrior Training Hut**: black basalt-and-clay dome with a flame-shaped finial and an ember pit at the
   door.
 - **Spy Training Hut**: a small hut under giant leaves behind a curtain of hanging vines.
