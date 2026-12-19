@@ -50,7 +50,8 @@ reconversion site (lower priority).
 ## World structures and landmarks
 Reincarnation Site (where the Shaman is reborn), Stone Head (worshipped for a spell), Obelisk, Vault of Knowledge
 (grants a spell or building), Idol/Totem, Campfire (gathering point), trees (the wood source), wood piles, boats
-and balloons (vehicles built from wood). Landmarks may feel older and stranger than the village.
+and balloons (vehicles built from wood). Landmarks may feel older and stranger than the village. What each
+landmark does and which states it shows (rising, prayed at, sinking, opening, spent): [landmarks.md](landmarks.md).
 
 ## Terrain technology (keep)
 The ground is drawn from a heightmap through a palette lookup:

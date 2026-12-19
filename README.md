@@ -45,6 +45,7 @@ specifications/
   visual-evaluation.md          how the universes are judged
   generation-pipeline.md        tools, naming, sizes, sidecars, prompt rules
   building-states.md            hut sizes; construction, damage, repair, fire, ashes (one mechanic)
+  landmarks.md                  reincarnation site, totems and stone head, vault: function and states
 templates/                      sidecar and prompt-entry templates
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)

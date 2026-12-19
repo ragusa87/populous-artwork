@@ -297,14 +297,50 @@ One sheet per building: front, three-quarter and top views, plus its three const
 
 - **Check:** the damaged stage is the same shape as the matching construction stage but clearly hurt; parts are added in a clear order.
 
-### `a.landmark.set`
-- **Shows:** reincarnation site, stone head, obelisk, vault of knowledge, totem, campfire
+### `a.landmark.site`
+- **Shows:** the reincarnation site, the tribe's home where the Shaman is reborn; see [landmarks.md](../../../../specifications/landmarks.md)
 - **Aspect / size:** 16:9, largest offered
 - **References:** selected `a.material.card`
 - **Prompt:**
 
   ```
-  A sheet of six ritual landmarks of the same tribal world, three-quarter view, plain light background: a reincarnation site as a ring of rounded sandstone slabs; a smooth weathered sandstone face half sunk in the ground; a tall rounded obelisk of clay and stone with painted bands; a vault of knowledge as a beehive stone dome with a round door; a totem of stacked carved round heads; a campfire in a stone ring with logs.
+  A sacred tribal home site seen from a high strategy-game camera: eight rounded sandstone standing stones, each with a flat-blue painted band, on flattened red earth, standing on an octagon around an empty levelled centre, all facing the centre, the young masked shaman standing in the middle. Beside it, three small frames of one stone rising out of the ground with a burst of dust and rock at the ground line. Plain light background around the scene.
+  ```
+
+- **Check:** 8 stones, empty centre, tribe colour strong; reads as "home" from far away.
+
+### `a.landmark.totems`
+- **Shows:** the four totem looks and their states; see [landmarks.md](../../../../specifications/landmarks.md)
+- **Aspect / size:** 16:9, largest offered
+- **References:** selected `a.material.card`
+- **Prompt:**
+
+  ```
+  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; (2) a weathered sandstone face on a low plinth, its head nodding while active; (3) a pole of stacked carved round heads with a swinging fringe of clay beads; (4) a blackened kiln-clay pillar with bone-white bands. Bottom row, the stone head in four states: half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, a burst of magic light above it; sinking into the ground with dust.
+  ```
+
+- **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.
+
+### `a.landmark.vault`
+- **Shows:** the vault of knowledge in its four states; see [landmarks.md](../../../../specifications/landmarks.md)
+- **Aspect / size:** 16:9, largest offered
+- **References:** selected `a.material.card`
+- **Prompt:**
+
+  ```
+  A sheet of one ancient sacred vault in four states, three-quarter view, plain light background: a beehive stone dome with a slab door that slides up and a crown of clay petals, open while fresh, folded shut when spent. (1) fresh: door closed, top open, the young masked shaman kneeling in prayer at the door; (2) the door half open; (3) door fully open, the shaman walking in; (4) spent: door closed and the top folded shut, clearly used up.
+  ```
+
+- **Check:** fresh and spent clearly different from far away; the door slides; the vault looks older than the village.
+
+### `a.landmark.set`
+- **Shows:** every landmark together (site, four totems, vault, obelisk, campfire) for the master board
+- **Aspect / size:** 16:9, largest offered
+- **References:** selected `a.material.card`
+- **Prompt:**
+
+  ```
+  A sheet of all the ritual landmarks of the same tribal world, three-quarter view, plain light background: the reincarnation site, eight rounded sandstone standing stones, each with a flat-blue painted band, on flattened red earth; the shaman's totem, a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; the stone head, a weathered sandstone face on a low plinth, its head nodding while active; the totem pole, a pole of stacked carved round heads with a swinging fringe of clay beads; the death totem, a blackened kiln-clay pillar with bone-white bands; the vault of knowledge, a beehive stone dome with a slab door that slides up and a crown of clay petals, open while fresh, folded shut when spent; an obelisk, a tall rounded clay-and-stone cone with bands; a campfire, a stone ring with logs.
   ```
 
 - **Check:** older and stranger than the village, but same materials and shape language.

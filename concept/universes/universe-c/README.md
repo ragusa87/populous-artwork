@@ -82,10 +82,12 @@ frame, then mats and leaves.
 - **Guard Tower**: tall lashed-pole tower with a crow's nest and a conch horn.
 - **Boat Hut**: stilted shed over the lagoon with outrigger canoes.
 - **Balloon Hut**: pole frame with a patchwork balloon of painted bark cloth.
-- **Landmarks**: reincarnation site = ring of black basalt stones dotted with white paint; stone head = a round,
-  smiling basalt head half buried (not the long-faced island statues); obelisk = a striped coral column; vault of
-  knowledge = a spiral-shell-shaped stone mound; totem = stacked lacquered gourds with painted faces; campfire =
-  basalt ring with crossed logs.
+- **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
+  - reincarnation site: eight black basalt standing stones dotted with white paint and a flat-blue stripe, on levelled sand; each stone can rise out of the ground;
+  - totems, four looks told apart at a glance: shaman's totem = a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; stone head = a round smiling basalt head on a short base (not a long-faced island statue), nodding while active;
+    totem pole = a pole of stacked lacquered gourds with painted faces and a swinging shell chime; death totem = a black basalt pillar with coral-red bands;
+  - vault of knowledge: a spiral-shell-shaped stone mound with a door that slides up and a crown of giant stone leaves, open while fresh, folded shut when spent;
+  - obelisk: a striped coral column (scenery until the game gives it a mechanic); campfire: a basalt ring with crossed logs.
 
 **Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
 three hut sizes that read as one home growing; construction stages as lashed pole frame, then woven mats, then giant leaves, the same stages showing damage

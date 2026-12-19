@@ -81,9 +81,12 @@ pennants. Construction shows the timber frame and reed lattice first, then clay,
 - **Guard Tower**: tapering clay tower on timber legs, a drum platform at the top under a small thatch hat.
 - **Boat Hut**: open thatched shed on stilts over the water, reed boats hanging.
 - **Balloon Hut**: tall timber gantry with a woven-reed canopy.
-- **Landmarks**: reincarnation site = ring of rounded sandstone slabs; stone head = smooth weathered sandstone face;
-  obelisk = tall rounded clay-and-stone cone with bands; vault of knowledge = a beehive stone dome; totem = stacked
-  carved round heads; campfire = stone ring with logs.
+- **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
+  - reincarnation site: eight rounded sandstone standing stones, each with a flat-blue painted band, on flattened red earth; each stone can rise out of the ground;
+  - totems, four looks told apart at a glance: shaman's totem = a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; stone head = a weathered sandstone face on a low plinth, its head nodding while active;
+    totem pole = a pole of stacked carved round heads with a swinging fringe of clay beads; death totem = a blackened kiln-clay pillar with bone-white bands;
+  - vault of knowledge: a beehive stone dome with a slab door that slides up and a crown of clay petals, open while fresh, folded shut when spent;
+  - obelisk: a tall rounded clay-and-stone cone with bands (scenery until the game gives it a mechanic); campfire: a stone ring with logs.
 
 **Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
 three hut sizes that read as one home growing; construction stages as clay walls on a timber and reed-lattice frame, thatch last, the same stages showing damage
