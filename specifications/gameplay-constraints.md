@@ -40,7 +40,11 @@ Gameplay buildings: Hut (three sizes: it grows by itself), Warrior Training Hut,
 Training Hut, Spy Training Hut, Guard Tower, Boat Hut, Balloon Hut. Also present in the game: walls/gates, prison,
 reconversion site (lower priority).
 
-- All are built from wood by braves, in visible stages (plan on flattened ground, frame, finished). Each needs a
+Also buildings, placed by the level and never built from wood: the **Vault of Knowledge** (the pyramid; the Shaman
+goes in) and the **Totems**, the Stone Head being one of their looks (people pray around them). Their function and
+states: [landmarks.md](landmarks.md).
+
+- All the wood-built ones are built by braves, in visible stages (plan on flattened ground, frame, finished). Each needs a
   readable empty / partial / complete state and a door the units walk into.
 - Primitive, tribal, practical. Not ruins, not monuments.
 - Footprints are fixed by the game (a cell grid); the art fits them, not the reverse.

@@ -5,6 +5,10 @@ show. Facts come from the game project's specs (open-populous3 `docs/specs/units
 `buildings.md` "Reincarnation site: the build ritual", `worship.md`); choices of ours are marked **[ours]**. This
 describes *function and states*, never the original's look: each universe designs its own shapes.
 
+The **vault** (pyramid) and the **totems** are buildings placed by the level ([building-states.md](building-states.md)
+section 5): they sit with the other buildings in each universe's building list and prompts (`<x>.building.vault`,
+`<x>.building.totems`).
+
 Shared rules:
 - Never built, repaired or dismantled by braves, never made of gathered wood (see
   [building-states.md](building-states.md) for buildings).
@@ -98,6 +102,6 @@ one as scenery, without a mechanic, until the game documents it.
 
 - `<x>.landmark.site`: the reincarnation site (8 stones around a levelled centre, tribe colour) and a stone rising
   out of the ground.
-- `<x>.landmark.totems`: the four totem looks side by side, then one of them rising, being prayed at, sinking.
-- `<x>.landmark.vault`: the vault fresh, opening, open, spent.
+- `<x>.building.totems`: the four totem looks side by side, then one of them rising, being prayed at, sinking.
+- `<x>.building.vault`: the vault fresh, opening, open, spent.
 - `<x>.landmark.set`: all landmarks together, for the master board.

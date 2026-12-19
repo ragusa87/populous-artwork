@@ -91,7 +91,7 @@ Most of the screen is terrain: it is the background every later step is judged a
 
 ## Step 3 — Buildings and landmarks
 
-The hut in its three sizes first, then the other buildings, the construction and damage states, the landmarks. One building per image, plain light background.
+The hut in its three sizes first, then the other buildings (the totems and the vault included), the construction and damage states, the landmarks. One building per image, plain light background.
 
 ### `c.building.hut`
 - **Shows:** the Hut (small, medium, large): shape, materials, function, construction stages
@@ -210,6 +210,34 @@ The hut in its three sizes first, then the other buildings, the construction and
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
 
+### `c.building.totems`
+- **Shows:** the four totem looks and their states; see [landmarks.md](../../../../specifications/landmarks.md)
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; (2) a round smiling basalt head on a short base (not a long-faced island statue), nodding while active; (3) a pole of stacked lacquered gourds with painted faces and a swinging shell chime; (4) a black basalt pillar with coral-red bands. Bottom row, the stone head in four states (no spell effects): half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, the people standing up and the head still; sinking into the ground with dust.
+  ```
+
+- **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.
+
+
+### `c.building.vault`
+- **Shows:** the vault of knowledge in its four states; see [landmarks.md](../../../../specifications/landmarks.md)
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  A sheet of one ancient sacred vault in four states, three-quarter view, plain light background, its one door at ground level in the middle of the front wall with open ground in front: a spiral-shell-shaped stone mound with a door that slides up and a crown of giant stone leaves, open while fresh, folded shut when spent. (1) fresh: door closed, top open, the young masked shaman kneeling in prayer at the door; (2) the door half open; (3) door fully open, the shaman walking in; (4) spent: door closed and the top folded shut, clearly used up.
+  ```
+
+- **Check:** fresh and spent clearly different from far away; the door slides, centred on the front at ground level; the vault looks older than the village.
+
+
 ### `c.building.states`
 - **Shows:** one building through every state of the wood mechanic; see [building-states.md](../../../../specifications/building-states.md)
 - **Aspect / size:** 16:9, largest offered
@@ -248,32 +276,6 @@ The hut in its three sizes first, then the other buildings, the construction and
   ```
 
 - **Check:** 8 stones, empty centre, tribe colour strong; reads as "home" from far away.
-
-### `c.landmark.totems`
-- **Shows:** the four totem looks and their states; see [landmarks.md](../../../../specifications/landmarks.md)
-- **Aspect / size:** 16:9, largest offered
-- **Builds on:** approved `c.material.card`
-- **Attach:** none
-- **Prompt:**
-
-  ```
-  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; (2) a round smiling basalt head on a short base (not a long-faced island statue), nodding while active; (3) a pole of stacked lacquered gourds with painted faces and a swinging shell chime; (4) a black basalt pillar with coral-red bands. Bottom row, the stone head in four states (no spell effects): half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, the people standing up and the head still; sinking into the ground with dust.
-  ```
-
-- **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.
-
-### `c.landmark.vault`
-- **Shows:** the vault of knowledge in its four states; see [landmarks.md](../../../../specifications/landmarks.md)
-- **Aspect / size:** 16:9, largest offered
-- **Builds on:** approved `c.material.card`
-- **Attach:** none
-- **Prompt:**
-
-  ```
-  A sheet of one ancient sacred vault in four states, three-quarter view, plain light background: a spiral-shell-shaped stone mound with a door that slides up and a crown of giant stone leaves, open while fresh, folded shut when spent. (1) fresh: door closed, top open, the young masked shaman kneeling in prayer at the door; (2) the door half open; (3) door fully open, the shaman walking in; (4) spent: door closed and the top folded shut, clearly used up.
-  ```
-
-- **Check:** fresh and spent clearly different from far away; the door slides; the vault looks older than the village.
 
 ### `c.landmark.set`
 - **Shows:** every landmark together (site, four totems, vault, obelisk, campfire) for the master board

@@ -83,11 +83,12 @@ pennants. Construction shows the timber frame and reed lattice first, then clay,
   small thatch hat at the top (no legs, no ladder).
 - **Boat Hut**: open thatched shed on the shore, door and floor on land, a short reed jetty on posts into the water.
 - **Balloon Hut**: ground-level timber workshop under a woven-reed canopy, a tall gantry behind it.
+- **Vault of knowledge** (the pyramid; the Shaman goes in, door in the middle of the front wall at ground level):
+  a beehive stone dome with a slab door that slides up and a crown of clay petals, open while fresh, folded shut when spent.
+- **Totems** (prayed around, a clear ring of ground all round), four looks told apart at a glance: shaman's totem = a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; stone head = a weathered sandstone face on a low plinth, its head nodding while active;
+    totem pole = a pole of stacked carved round heads with a swinging fringe of clay beads; death totem = a blackened kiln-clay pillar with bone-white bands.
 - **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
   - reincarnation site: eight rounded sandstone standing stones, each with a flat-blue painted band, on flattened red earth; each stone can rise out of the ground;
-  - totems, four looks told apart at a glance: shaman's totem = a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; stone head = a weathered sandstone face on a low plinth, its head nodding while active;
-    totem pole = a pole of stacked carved round heads with a swinging fringe of clay beads; death totem = a blackened kiln-clay pillar with bone-white bands;
-  - vault of knowledge: a beehive stone dome with a slab door that slides up and a crown of clay petals, open while fresh, folded shut when spent;
   - obelisk: a tall rounded clay-and-stone cone with bands (scenery until the game gives it a mechanic); campfire: a stone ring with logs.
 
 **Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):

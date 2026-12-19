@@ -151,8 +151,12 @@ roof, a tribe banner up on an occupied tower) is an option for each universe [ou
 
 - Built by braves (all the states above): hut (3 sizes), guard tower, temple, warrior, fire warrior and spy training
   huts, boat hut, balloon hut.
-- Never built nor dismantled (only the finished look, plus whatever their own mechanics show): reincarnation site,
-  stone head, obelisk, vault of knowledge, totem. The vault never burns.
+- Buildings placed by the level, never built nor dismantled ([landmarks.md](landmarks.md)):
+  - **vault of knowledge** (the pyramid): entered by the Shaman, so it follows the door rules of section 4 (one
+    ground-level door in the middle of the front wall, open ground in front); never burns, never wrecked;
+  - **totems** (shaman's totem, stone head, totem pole, death totem): not entered, prayed around: a clear ring of
+    ground all round them instead of a door.
+- Other landmarks, not buildings: reincarnation site, obelisk.
 
 ## 6. Deliverables per universe
 

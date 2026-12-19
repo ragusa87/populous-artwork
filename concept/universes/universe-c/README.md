@@ -83,11 +83,12 @@ frame, then mats and leaves.
   at the top (no crow's nest to climb to).
 - **Boat Hut**: leaf-roofed shed on the sand at the lagoon's edge, door and floor on land, a short jetty into the water.
 - **Balloon Hut**: pole frame with a patchwork balloon of painted bark cloth.
+- **Vault of knowledge** (the pyramid; the Shaman goes in, door in the middle of the front wall at ground level):
+  a spiral-shell-shaped stone mound with a door that slides up and a crown of giant stone leaves, open while fresh, folded shut when spent.
+- **Totems** (prayed around, a clear ring of ground all round), four looks told apart at a glance: shaman's totem = a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; stone head = a round smiling basalt head on a short base (not a long-faced island statue), nodding while active;
+    totem pole = a pole of stacked lacquered gourds with painted faces and a swinging shell chime; death totem = a black basalt pillar with coral-red bands.
 - **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
   - reincarnation site: eight black basalt standing stones dotted with white paint and a flat-blue stripe, on levelled sand; each stone can rise out of the ground;
-  - totems, four looks told apart at a glance: shaman's totem = a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; stone head = a round smiling basalt head on a short base (not a long-faced island statue), nodding while active;
-    totem pole = a pole of stacked lacquered gourds with painted faces and a swinging shell chime; death totem = a black basalt pillar with coral-red bands;
-  - vault of knowledge: a spiral-shell-shaped stone mound with a door that slides up and a crown of giant stone leaves, open while fresh, folded shut when spent;
   - obelisk: a striped coral column (scenery until the game gives it a mechanic); campfire: a basalt ring with crossed logs.
 
 **Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
