@@ -64,7 +64,8 @@ the green tribe; the magic colours are reserved for spells and kept apart from t
 - **Fire Warrior**: slim, a flame-shaped topknot, tribe sash; **no weapon**: flat graphic fireballs (orange
   spiral, white core) spin above both open hands.
 - **Preacher**: a huge flat leaf-shaped hat and a long tribe robe, a conch shell held as a speaking trumpet.
-- **Spy**: crouched under a leaf-camouflage poncho, a bark-cloth face wrap, a small shell knife.
+- **Spy**: crouched under a leaf-camouflage poncho, a bark-cloth face wrap, a tribe-coloured poncho fringe and waist sash (the disguise
+  colour), a small shell knife.
 - **Shaman**: young woman with big expressive eyes behind a **black lacquered half-mask with white dots** over
   brow and cheekbones (mouth and chin visible); an enormous fan of long tail feathers in tribe colour and hibiscus
   orange; a flower garland; a driftwood staff ending in a shell spiral.
@@ -111,6 +112,25 @@ stripes; chunky friendly rounded lettering; icons as bold two-tone pictograms.
 - Magenta anywhere (tribe key); too many saturated hues at once; outlines too thin to survive the downscale.
 - Gradients and glows on buildings; realistic textures that break the graphic style.
 - Weapons on the Fire Warrior; a full-face mask on the Shaman.
+
+## Tribe colour
+
+The same designs for all four tribes; only the **tribe element** changes colour
+([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
+
+| Who | Tribe element |
+|---|---|
+| Brave | woven palm skirt |
+| Warrior | shield rim and sash |
+| Fire Warrior | sash and skirt |
+| Preacher | the whole robe |
+| Spy | poncho fringe and waist sash |
+| Shaman | skirt and half of the tail-feather fan |
+| Buildings | painted stripes on the posts and painted leaf tips on the roof; from the bare frame on, striped poles |
+| Vehicles | outrigger canoe sail; balloon patchwork panels |
+| Reincarnation site | a stripe on each stone |
+
+Wildmen, the vault, the totems and the obelisk carry none.
 
 ## Readability
 The strongest at small size: big heads, thick outlines and oversized props survive 34 px, and flat colour areas

@@ -20,7 +20,8 @@ only after the tests below; the decision itself is taken by the project owner an
 ## Tests to run on each board / prototype
 1. **34 px silhouette test**: the six followers as black shapes at 34 px tall; name each.
 2. **Grayscale test**: desaturate the board; units and buildings must separate from the ground in value.
-3. **Tribe recolour test**: swap the key ramp for blue, red, yellow, green; none may vanish into a terrain band.
+3. **Tribe recolour test**: swap the tribe element to blue, red, yellow, green (`<x>.tribes.recolour`); only it changes,
+   and no tribe vanishes into a terrain band ([tribe-colour.md](tribe-colour.md)).
 4. **Squint test** on a busy scene: the loudest element must be a spell, never terrain or a building.
 5. **Ramp test**: the terrain palette laid out as height x brightness; bands blend without banding or mud.
 6. **Biome stretch**: re-key the ramp for snow and for volcanic ground; the style must survive.

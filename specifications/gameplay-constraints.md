@@ -32,8 +32,9 @@ The Shaman follows the *previously preferred* concept (see
 [existing-concepts](../references/existing-concepts/README.md)): a mask that leaves the lower face visible, feathers.
 The later full-face-mask redesign was rejected and must not come back.
 
-Each specialist must be identifiable by silhouette, clothing, equipment and animation; all of them carry the tribe
-colour on a recolourable area.
+Each specialist must be identifiable by silhouette, clothing, equipment and animation. Tribes share the same designs:
+only a recolourable tribe element tells them apart (conversion, capture and the spy's disguise are colour changes):
+[tribe-colour.md](tribe-colour.md).
 
 ## Buildings
 Gameplay buildings: Hut (three sizes: it grows by itself), Warrior Training Hut, Temple (Preacher training), Fire Warrior

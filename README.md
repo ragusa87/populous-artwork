@@ -47,6 +47,7 @@ specifications/
   generation-pipeline.md        tools, naming, sizes, sidecars, prompt rules
   building-states.md            hut sizes; construction, damage, repair, fire, ashes (one mechanic)
   landmarks.md                  reincarnation site, totems and stone head, vault: function and states
+  tribe-colour.md               one design for all tribes, told apart by a recoloured tribe element
 templates/                      sidecar and prompt-entry templates
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)

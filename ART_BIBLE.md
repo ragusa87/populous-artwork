@@ -13,8 +13,9 @@ chosen, in `concept/selected-direction/`, which then extends this file.
 ## 2. Readability rules
 - **Silhouette first.** Each of the six follower kinds must be named correctly from a black silhouette about
   34 px tall (the in-game size of a standing unit at the default zoom).
-- **Tribe colour is sacred.** Four tribes (blue, red, yellow, green) recolour a key ramp on units, banners and
-  building bands. No universe may use those hues as large terrain or material areas at the same saturation, and the
+- **Tribe colour is sacred** ([specifications/tribe-colour.md](specifications/tribe-colour.md)): the same units and
+  buildings for every tribe, told apart only by a recoloured tribe element. Four tribes (blue, red, yellow, green)
+  recolour a key ramp on units, banners and building bands. No universe may use those hues as large terrain or material areas at the same saturation, and the
   key colour itself (magenta `#FF00FF` family) never appears in art except as the key.
 - **Value before hue.** Units are lighter or darker than the ground they stand on, in every terrain band; tested in
   grayscale.

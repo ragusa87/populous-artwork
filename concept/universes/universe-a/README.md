@@ -66,7 +66,7 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
   a ball of golden fire forms in each open hand.
 - **Preacher**: tall rounded hood and a bell-shaped tribe robe to the ground, a clay rattle in one hand: the
   tallest, roundest-topped shape.
-- **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a thin tribe stripe, a small obsidian knife.
+- **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a tribe-coloured hood lining and waist sash (the disguise colour), a small obsidian knife.
 - **Shaman**: young woman, slender among stocky people; long dark hair; a **turquoise half-mask** over brow, eyes
   and cheekbones (mouth and chin visible); a tall **fan crown of feathers** in tribe colour, cream and ember;
   tribe wrap dress with zig-zag hem; a wooden staff topped with a turquoise stone.
@@ -113,6 +113,25 @@ clay medallions, tribe colour as woven ribbon tabs. Large rounded type, high con
 - Glow on buildings or units outside spells; neon colours; saturated blue/red/yellow terrain.
 - Fine noisy texture on terrain; desert without green (terrain stays lush).
 - Weapons on the Fire Warrior; a full-face mask on the Shaman.
+
+## Tribe colour
+
+The same designs for all four tribes; only the **tribe element** changes colour
+([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
+
+| Who | Tribe element |
+|---|---|
+| Brave | hip wrap with zig-zag hem |
+| Warrior | chest sash and cap crest |
+| Fire Warrior | hip wrap and shoulder strap |
+| Preacher | the whole robe |
+| Spy | hood lining and waist sash |
+| Shaman | wrap dress and the feather crown's main feathers |
+| Buildings | painted band around the walls and a pennant on the roof tip; from the bare frame on, a pennant on a post |
+| Vehicles | boat hull band; balloon envelope bands |
+| Reincarnation site | a painted band on each stone |
+
+Wildmen, the vault, the totems and the obelisk carry none.
 
 ## Readability
 Chunky rounded silhouettes survive at 34 px; warm terrain keeps saturated tribe colours on bands and wraps

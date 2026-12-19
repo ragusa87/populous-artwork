@@ -66,7 +66,7 @@ including green, are the most saturated things on screen besides spells.
 - **Fire Warrior**: sleeveless, hide straps, fingertips blackened with soot; **no weapon**: white-hot fire with a
   rust-orange edge forms between the open hands — the only warm light in the world.
 - **Preacher**: long felt robe to the ground with bone beads, a tall crown of antler tines, a carved speaking horn.
-- **Spy**: slate-grey cloak with a moss-fringed hood that blends into the forest, face in shadow, a bone knife.
+- **Spy**: slate-grey cloak with a moss-fringed hood that blends into the forest, face in shadow, a tribe-coloured hood and cloak lining (the disguise colour), a bone knife.
 - **Shaman**: young woman, tall and graceful; long braided hair; a **birch-bark half-mask** over brow and eyes with
   frost-white painted lines (mouth and chin visible); a high crest of long dark and white feathers with
   tribe-coloured tips; a fringed felt cloak; a twisted driftwood staff with a hanging, non-glowing crystal.
@@ -112,6 +112,25 @@ slate discs, tribe colour as felt tabs. Slim but heavy-weight lettering in birch
 - Grimdark, all-grey-brown mud; mist so thick it hides units.
 - Glowing runes, glowing crystals or lit-up buildings outside spells.
 - Weapons on the Fire Warrior; a full-face mask on the Shaman.
+
+## Tribe colour
+
+The same designs for all four tribes; only the **tribe element** changes colour
+([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
+
+| Who | Tribe element |
+|---|---|
+| Brave | felt shoulder cape |
+| Warrior | felt sash and the painted face of the plank shield |
+| Fire Warrior | felt kilt |
+| Preacher | felt mantle |
+| Spy | hood and cloak lining |
+| Shaman | felt cloak and the feather tips |
+| Buildings | painted gable boards at both ends and a felt banner; from the bare frame on, a felt banner on a post |
+| Vehicles | boat hull band; balloon hide panels |
+| Reincarnation site | a painted band on each slab |
+
+Wildmen, the vault, the totems and the obelisk carry none.
 
 ## Readability
 Muted, low-saturation terrain makes tribe colours and magic pop; basalt cliffs show height changes clearly; tall

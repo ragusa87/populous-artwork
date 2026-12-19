@@ -91,7 +91,7 @@ Most of the screen is terrain: it is the background every later step is judged a
 
 ## Step 3 — Buildings and landmarks
 
-The hut in its three sizes first, then the other buildings (the totems and the vault included), the construction and damage states, the landmarks. One building per image, plain light background.
+The hut in its three sizes first, then the other buildings (the totems and the vault included), the construction and damage states, the landmarks. One building per image, plain light background. Its tribe element (see the universe README "Tribe colour") in flat saturated blue, visible from every side.
 
 ### `b.building.hut`
 - **Shows:** the Hut (small, medium, large): shape, materials, function, construction stages
@@ -367,7 +367,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 - **Prompt:**
 
   ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the spy: a stooped figure in a slate-grey cloak with a moss-fringed hood that blends with the forest, face in shadow, a thin flat-blue lining at the hem, a small bone knife. Plain light-grey background, even flat lighting.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the spy: a stooped figure in a slate-grey cloak with a moss-fringed hood that blends with the forest, face in shadow, a flat-blue lining to the hood and the open cloak, a small bone knife. Plain light-grey background, even flat lighting.
   ```
 
 - **Check:** silhouette distinct from the other five kinds at small size.
@@ -384,6 +384,20 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
   ```
 
 - **Check:** each kind nameable from the small black silhouettes (visual-evaluation test 1).
+
+### `b.tribes.recolour`
+- **Shows:** that the tribe element alone changes between tribes; see [tribe-colour.md](../../../../specifications/tribe-colour.md)
+- **Aspect / size:** as the attached image
+- **Builds on:** approved `b.unit.brave.turnaround`, `b.unit.shaman.turnaround`, `b.building.hut`
+- **Attach:** one of those approved images (edit); run three times per image: red, yellow, green
+- **Prompt:**
+
+  ```
+  Edit the attached image: change only the flat blue parts to flat saturated red #E62619, keeping their light and shadow. Keep everything else identical: shapes, other colours, background.
+  ```
+  (then yellow #F2D926, then green #33BF33)
+
+- **Check:** only the tribe element changed; each colour still reads at small size and against the terrain colours; save as `b_tribes_recolour_<subject>_<colour>_v<nn>.png`.
 
 ## Step 5 — Mixed scene
 
