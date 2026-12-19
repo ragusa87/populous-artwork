@@ -29,6 +29,8 @@ only after the tests below; the decision itself is taken by the project owner an
 8. **Hut size test**: small, medium and large huts told apart from the RTS camera.
 9. **Landmark test**: the reincarnation site reads as a tribe's home, the four totem looks are told apart, a spent
    vault differs from a fresh one ([landmarks.md](landmarks.md)).
+10. **Attack test**: every enterable building has one ground-level door with open ground in front, no ladder or
+   stilts, and its walls can go to show a unit inside ([building-states.md](building-states.md) section 4).
 
 ## Rules for comparing
 - Compare boards made with the same means (the same tool and model, the same steps and prompts in the same order), so

@@ -91,18 +91,55 @@ into its faces/parts):
 - **Exploding**: the building flies apart in pieces (earthquake, ground too steep after a spell).
 - **Sinking**: a flooded building sinks and tilts into the water.
 
-## 4. Which buildings this applies to
+## 4. Attacked and destroyed from inside
+
+How an enemy takes a building down (game spec `combat.md` "Attacking a building"):
+1. The attacker walks to the **door** and hacks at it: the building shakes.
+2. If people are inside, they **come out through the door** and fight the attacker on the ground in front of it (the
+   first is pulled out and thrown outwards). The winner goes in; occupants who win go back inside.
+3. The attacker, inside, **wrecks it from within**: it hacks at spots inside the footprint, one after another; every
+   blow **shakes** the building.
+4. Each time enough damage builds up, the building **loses a piece of wood**: parts of it disappear (the damage
+   stages of section 2) and **the attacker becomes visible inside**, standing on the ground.
+5. With its last piece gone the building is **removed**: **ashes** on the ground of its footprint, the attacker left
+   standing on the ground where it was.
+
+Fire warriors' fireballs and the Blast spell add to the same damage from outside.
+
+**Shake and deform [ours, decided 2026-12-19]:** at each blow the whole building shakes and visibly **deforms**
+(squashes, leans, bulges for a moment) and springs back, so the player sees from far away that it is being wrecked
+from inside.
+
+### Rules for every building people enter
+(Huts, training huts, temple, guard tower, boat hut, balloon hut; also what the prison and vault need.)
+- **One door at ground level**, on the front (the model's -Z side), easy to find, with **clear open ground in front
+  of it**: the occupants come out and fight there.
+- **The inside is on the ground, inside the footprint**: one room at ground level. No upper floors or lofts people
+  would be in; nothing that hides a unit standing inside once walls are gone.
+- **Walls and roof are made of parts that can be removed** one by one (the damage stages), revealing the room and
+  the unit in it. Removing parts must never leave the building floating or the unit hanging in the air.
+- **One sturdy mass** that reads well when it shakes and deforms; no thin, tall, separate elements that look broken
+  or detached when the building squashes.
+- **Don'ts:** ladders; raised doors or platforms people would climb to; whole buildings on stilts, legs or posts;
+  fences, walls or steps that close off the ground in front of the door; an interior that cannot be at ground level.
+  - The guard tower is entered like the others: a door at its foot, built solid from the ground; its height is a
+    look, not a place units climb to.
+  - The boat hut stands on the shore with its door and floor on land; only a jetty may stand on posts in the water.
+
+## 5. Which buildings this applies to
 
 - Built by braves (all the states above): hut (3 sizes), guard tower, temple, warrior, fire warrior and spy training
   huts, boat hut, balloon hut.
 - Never built nor dismantled (only the finished look, plus whatever their own mechanics show): reincarnation site,
   stone head, obelisk, vault of knowledge, totem. The vault never burns.
 
-## 5. Deliverables per universe
+## 6. Deliverables per universe
 
 - `<x>.building.hut.sizes`: the three hut sizes side by side, same style, with growth reading as one home.
 - `<x>.building.states`: one building (a training hut, 8 pieces) through plan, stages 0-3 and complete, then the same
   building damaged at stage 2, burning, and ashes.
+- `<x>.building.attack`: the attack sequence of section 4 on one hut: fight at the door, shaking and deformed,
+  walls gone with the attacker visible inside, ashes with the attacker on the ground.
 - Every building sheet (`<x>.building.<kind>`) already includes frame / half built / complete; the stage parts must
   be **separable** for production (a model made of parts added in order, not one fused mesh).
 

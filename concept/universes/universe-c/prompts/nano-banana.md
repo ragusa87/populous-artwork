@@ -26,7 +26,7 @@ Original concept art for an original tribal god game. Bold graphic style: flat c
 ## Negative list
 
 ```
-Avoid: magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, moai statues, real sacred designs, cute or childish tone, thin outlines, gradients and glows on buildings, realistic textures, metal, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+Avoid: ladders, raised doors, buildings on stilts or legs, magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, moai statues, real sacred designs, cute or childish tone, thin outlines, gradients and glows on buildings, realistic textures, metal, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
 ## Step 1 — Palette and materials
@@ -101,7 +101,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a round dome of overlapping giant leaves on short stilts, lacquered posts with flat-blue painted stripes, rope lashings; the medium and large versions are clusters of two and three domes on one platform. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a round dome of overlapping giant leaves on a low basalt footing, lacquered posts with flat-blue painted stripes, rope lashings; the medium and large versions are clusters of two and three joined domes on the ground. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -114,7 +114,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: round leaf domes on short stilts. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
+  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: round leaf domes on low basalt footings. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
   ```
 
 - **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
@@ -179,7 +179,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal guard tower in a village: a tall lashed-pole tower with a crow's nest and a conch horn, blue striped poles. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal guard tower in a village: a tall woven-and-lacquered cone tower built solid on a basalt footing, a door at its foot, a conch horn at the top, blue striped bands. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -192,7 +192,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal boat hut in a village: a stilted shed over the lagoon with outrigger canoes underneath. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal boat hut in a village: a leaf-roofed shed standing on the sand at the lagoon's edge, its door and floor on land, only a short jetty on posts into the water, outrigger canoes beside it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -222,6 +222,19 @@ The hut in its three sizes first, then the other buildings, the construction and
   ```
 
 - **Check:** the damaged stage is the same shape as the matching construction stage but clearly hurt; parts are added in a clear order.
+
+### `c.building.attack`
+- **Shows:** a hut attacked and destroyed from inside; see [building-states.md](../../../../specifications/building-states.md) section 4
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.building.hut`, `c.unit.warrior.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  A sequence of four separate panels side by side, each with a thin border, the same high strategy-game camera on the same small hut with one door at ground level and open ground in front of it: (1) a barrel-chested warrior with a flat wooden club of the red tribe hacks at the door while three blue villagers rush out of the door to fight him on the ground in front of it; (2) the warrior alone inside, the hut shaking and squashed sideways as if punched from within, dust bursting from the walls; (3) parts of the leaves and woven mats gone, the warrior clearly visible inside standing on the ground, hacking; (4) the hut gone, a dark charred patch of ashes on the ground where it stood, the warrior standing on it.
+  ```
+
+- **Check:** door at ground level with open ground in front; the attacker visible inside once walls are gone; no ladder, no stilts; ashes left.
 
 ### `c.landmark.site`
 - **Shows:** the reincarnation site, the tribe's home where the Shaman is reborn; see [landmarks.md](../../../../specifications/landmarks.md)

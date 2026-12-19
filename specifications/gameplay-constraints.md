@@ -44,6 +44,9 @@ reconversion site (lower priority).
   readable empty / partial / complete state and a door the units walk into.
 - Primitive, tribal, practical. Not ruins, not monuments.
 - Footprints are fixed by the game (a cell grid); the art fits them, not the reverse.
+- People go **into** buildings, and enemies fight occupants at the door then wreck the building from inside: one
+  ground-level door, interior on the ground, no ladders, stilts or raised entrances
+  ([building-states.md](building-states.md) "Attacked and destroyed from inside").
 - Hut sizes, and construction, damage, repair, dismantling, fire and ashes (one mechanic: the wood a building
   holds): [building-states.md](building-states.md).
 

@@ -22,7 +22,7 @@ square image (front, side, back) for Tripo's multiview input. The text field is 
 
 ### `c.building.hut`
 - **Input:** `c.building.hut` (front and three-quarter crops)
-- **Text hint:** stylised round leaf-dome hut on short stilts, striped lacquered posts, toon
+- **Text hint:** stylised round leaf-dome hut on a low basalt footing, door at ground level, striped lacquered posts, toon
 - **Settings:** single or multiview; up to ~15k triangles; 2048 px texture; door facing front
 - **Check:** silhouette and roof read from 50 degrees down; door obvious; tribe band separable.
 

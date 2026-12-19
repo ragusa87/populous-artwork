@@ -79,9 +79,10 @@ pennants. Construction shows the timber frame and reed lattice first, then clay,
 - **Temple**: two-step clay platform, an open thatched pavilion on posts, cream dash paintings on the steps.
 - **Fire Warrior Training Hut**: kiln-like dome with a chimney glowing at the top, brazier posts at the door.
 - **Spy Training Hut**: half-sunken dome, reed screen in front of a low door.
-- **Guard Tower**: tapering clay tower on timber legs, a drum platform at the top under a small thatch hat.
-- **Boat Hut**: open thatched shed on stilts over the water, reed boats hanging.
-- **Balloon Hut**: tall timber gantry with a woven-reed canopy.
+- **Guard Tower**: squat tapering clay tower built solid from the ground, a door at its foot, a drum lookout under a
+  small thatch hat at the top (no legs, no ladder).
+- **Boat Hut**: open thatched shed on the shore, door and floor on land, a short reed jetty on posts into the water.
+- **Balloon Hut**: ground-level timber workshop under a woven-reed canopy, a tall gantry behind it.
 - **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
   - reincarnation site: eight rounded sandstone standing stones, each with a flat-blue painted band, on flattened red earth; each stone can rise out of the ground;
   - totems, four looks told apart at a glance: shaman's totem = a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; stone head = a weathered sandstone face on a low plinth, its head nodding while active;

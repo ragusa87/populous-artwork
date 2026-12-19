@@ -46,4 +46,7 @@ Checked against [../../README.md](../../README.md) and
 - **Spy missing** (five of six kinds).
 - **Camera** is low (about 30 degrees, close): not the high RTS view; units are oversized next to the huts.
 - Warrior: no woven cap with a bristle crest, no hide-ring vest; reads more as a brawler.
+- Correction 2026-12-19: the **guard tower on legs with a ladder** and the **boat hut on stilts** are don'ts:
+  people enter buildings at a ground-level door and enemies wreck them from inside
+  ([building-states.md](../../../../../specifications/building-states.md) section 4).
 - Pots by the huts: fine as decoration, but they must not read as food or a resource store.

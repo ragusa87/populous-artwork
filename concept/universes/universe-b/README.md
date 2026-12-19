@@ -80,7 +80,8 @@ shingles.
 - **Temple**: tall timber hall with three stepped shingle roofs on carved posts, slate steps.
 - **Fire Warrior Training Hut**: slate-walled hall around a central fire pit, a tall stone chimney.
 - **Spy Training Hut**: low turf-roofed earth lodge half hidden by ferns.
-- **Guard Tower**: tall slender log lookout on four splayed legs, a ladder, a horn at the top.
+- **Guard Tower**: tall square plank tower built solid on a slate plinth, a door at its foot, a horn at the top (no
+  legs, no ladder).
 - **Boat Hut**: long plank shed at the shore with a log slipway.
 - **Balloon Hut**: tall pole frame with a hide envelope held by ropes.
 - **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):

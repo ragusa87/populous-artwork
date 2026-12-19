@@ -70,17 +70,18 @@ the green tribe; the magic colours are reserved for spells and kept apart from t
   orange; a flower garland; a driftwood staff ending in a shell spiral.
 
 ## 7. Buildings
-Round domes and cones of overlapping giant leaves on short stilts or basalt footings, lacquered posts with
+Round domes and cones of overlapping giant leaves on low basalt footings (never stilts: units walk in at ground level), lacquered posts with
 painted stripes, rope lashings; tribe colour as striped posts and leaf-tip paint. Construction shows a lashed pole
 frame, then mats and leaves.
-- **Hut**: round leaf dome on short stilts, striped posts; grows into a cluster of domes on one platform.
+- **Hut**: round leaf dome on a low basalt footing, striped posts; grows into a cluster of joined domes on the ground.
 - **Warrior Training Hut**: open-sided pavilion with a ring of rope-wrapped practice posts.
 - **Temple**: tall cone roof of layered leaves on a painted platform, large shells along the eaves.
 - **Fire Warrior Training Hut**: black basalt-and-clay dome with a flame-shaped finial and an ember pit at the
   door.
 - **Spy Training Hut**: a small hut under giant leaves behind a curtain of hanging vines.
-- **Guard Tower**: tall lashed-pole tower with a crow's nest and a conch horn.
-- **Boat Hut**: stilted shed over the lagoon with outrigger canoes.
+- **Guard Tower**: tall woven-and-lacquered cone tower built solid on a basalt footing, a door at its foot, a conch horn
+  at the top (no crow's nest to climb to).
+- **Boat Hut**: leaf-roofed shed on the sand at the lagoon's edge, door and floor on land, a short jetty into the water.
 - **Balloon Hut**: pole frame with a patchwork balloon of painted bark cloth.
 - **Landmarks** ([specifications/landmarks.md](../../../specifications/landmarks.md)):
   - reincarnation site: eight black basalt standing stones dotted with white paint and a flat-blue stripe, on levelled sand; each stone can rise out of the ground;

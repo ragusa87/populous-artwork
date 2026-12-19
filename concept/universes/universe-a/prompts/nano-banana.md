@@ -26,7 +26,7 @@ Original concept art for an original tribal god game. Stylised, rounded, hand-sc
 ## Negative list
 
 ```
-Avoid: metal armour or tools, stone castles, ruins, glowing buildings or clothes, neon colours, photorealism, fine noisy texture, real-world ethnic regalia or sacred symbols, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+Avoid: ladders, raised doors, buildings on stilts or legs, metal armour or tools, stone castles, ruins, glowing buildings or clothes, neon colours, photorealism, fine noisy texture, real-world ethnic regalia or sacred symbols, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
 ## Step 1 — Palette and materials
@@ -179,7 +179,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal guard tower in a village: a tapering clay tower on timber legs, a drum platform at the top under a small thatch hat. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal guard tower in a village: a squat tapering clay tower built solid from the ground, a door at its foot, a drum lookout under a small thatch hat at the top. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -192,7 +192,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed on timber stilts over the shallows, reed boats hanging inside. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed standing on the shore, its door and floor on land, only a short reed jetty on posts running into the water, reed boats inside. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -205,7 +205,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal balloon hut in a village: a tall timber gantry under a woven-reed canopy, a woven balloon envelope being assembled. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal balloon hut in a village: a ground-level timber workshop with a woven-reed canopy and a tall gantry rising behind it, a woven balloon envelope being assembled. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -222,6 +222,19 @@ The hut in its three sizes first, then the other buildings, the construction and
   ```
 
 - **Check:** the damaged stage is the same shape as the matching construction stage but clearly hurt; parts are added in a clear order.
+
+### `a.building.attack`
+- **Shows:** a hut attacked and destroyed from inside; see [building-states.md](../../../../specifications/building-states.md) section 4
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `a.building.hut`, `a.unit.warrior.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  A sequence of four separate panels side by side, each with a thin border, the same high strategy-game camera on the same small hut with one door at ground level and open ground in front of it: (1) a broad warrior with a wooden club of the red tribe hacks at the door while three blue villagers rush out of the door to fight him on the ground in front of it; (2) the warrior alone inside, the hut shaking and squashed sideways as if punched from within, dust bursting from the walls; (3) parts of the clay walls and thatch gone, the warrior clearly visible inside standing on the ground, hacking; (4) the hut gone, a dark charred patch of ashes on the ground where it stood, the warrior standing on it.
+  ```
+
+- **Check:** door at ground level with open ground in front; the attacker visible inside once walls are gone; no ladder, no stilts; ashes left.
 
 ### `a.landmark.site`
 - **Shows:** the reincarnation site, the tribe's home where the Shaman is reborn; see [landmarks.md](../../../../specifications/landmarks.md)

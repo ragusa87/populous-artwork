@@ -26,7 +26,7 @@ Original concept art for an original tribal god game. Painterly semi-realistic s
 ## Negative list
 
 ```
-Avoid: horned or antlered helmets on warriors, dragon-headed longships, runes, chain mail or any metal, Pacific Northwest formline art or totem poles, Celtic knotwork, real-world sacred designs, glowing runes or crystals, lit-up buildings, grimdark, mist hiding the subject, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+Avoid: ladders, raised doors, buildings on stilts or legs, horned or antlered helmets on warriors, dragon-headed longships, runes, chain mail or any metal, Pacific Northwest formline art or totem poles, Celtic knotwork, real-world sacred designs, glowing runes or crystals, lit-up buildings, grimdark, mist hiding the subject, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
 ## Step 1 — Palette and materials
@@ -179,7 +179,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal guard tower in a village: a tall slender log lookout on four splayed legs, a ladder, a small shingle roof, a horn at the top. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal guard tower in a village: a tall square plank tower built solid on a slate plinth, a door at its foot, a small shingle roof and a horn at the top. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
@@ -222,6 +222,19 @@ The hut in its three sizes first, then the other buildings, the construction and
   ```
 
 - **Check:** the damaged stage is the same shape as the matching construction stage but clearly hurt; parts are added in a clear order.
+
+### `b.building.attack`
+- **Shows:** a hut attacked and destroyed from inside; see [building-states.md](../../../../specifications/building-states.md) section 4
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `b.building.hut`, `b.unit.warrior.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  A sequence of four separate panels side by side, each with a thin border, the same high strategy-game camera on the same small hut with one door at ground level and open ground in front of it: (1) a tall warrior with a wooden maul of the red tribe hacks at the door while three blue villagers rush out of the door to fight him on the ground in front of it; (2) the warrior alone inside, the hut shaking and squashed sideways as if punched from within, dust bursting from the walls; (3) parts of the planks and shingles gone, the warrior clearly visible inside standing on the ground, hacking; (4) the hut gone, a dark charred patch of ashes on the ground where it stood, the warrior standing on it.
+  ```
+
+- **Check:** door at ground level with open ground in front; the attacker visible inside once walls are gone; no ladder, no stilts; ashes left.
 
 ### `b.landmark.site`
 - **Shows:** the reincarnation site, the tribe's home where the Shaman is reborn; see [landmarks.md](../../../../specifications/landmarks.md)
