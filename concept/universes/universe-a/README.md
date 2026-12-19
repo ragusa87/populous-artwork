@@ -1,0 +1,107 @@
+# Universe A — Sunfired Clay
+
+**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/).
+Board: [board/](board/README.md).
+
+## 1. Manifesto
+A world of warm river valleys under a big sun, where people build with what the riverbank gives them: clay, reed,
+thatch and timber. Everything is **rounded, thick and hand-pressed**, like it was shaped between two palms. People
+are stocky, sturdy and friendly to look at; their tribes are told apart by woven bands of colour. Magic is the
+only thing that is not made of earth: **molten gold** with a **turquoise** edge, heavy and liquid, landing with weight.
+
+## 2. Mood and atmosphere
+Late-afternoon warmth, long soft shadows, dust in the air. Calm, generous, lived-in; danger comes from rival tribes
+and from the sky when a Shaman casts. Close to a stylised clay-animation feel, seen from far away.
+Degree of stylisation: **medium-high** — simplified volumes, soft hand-painted surfaces, no photographic detail.
+
+## 3. Palette
+
+| Name | HEX | Role |
+|---|---|---|
+| Sunbaked Ochre | `#D9893B` | walls, bare earth |
+| Terracotta | `#B5532E` | roof caps, pottery, red earth |
+| Thatch Straw | `#D8B76A` | roofs, baskets, sand |
+| Kiln Umber | `#4A2A18` | outlines, dark wood, hair |
+| Valley Green | `#6FA543` | lowland grass |
+| Deep Meadow | `#4F8A3C` | forest floor, tree crowns |
+| River Jade | `#3E9C8E` | shallow water |
+| Deep Lagoon | `#1F5E74` | deep water |
+| Bone Cream | `#F2E3C6` | body paint, highlights |
+| Molten Gold | `#FFB627` | magic core (spells only) |
+| Spirit Turquoise | `#3CE0D0` | magic edge, Shaman mask |
+| Ember Rose | `#E8664A` | fire, embers, braziers |
+
+Tribe colours (blue, red, yellow, green) sit on woven bands and wraps; terrain greens are kept yellower and duller
+than the green tribe, and no large area uses saturated blue, red or yellow.
+
+## 4. Terrain direction
+- **Height ramp** (shore to peak): pale sand `#E4C68E` → reed `#B9B95E` → valley green `#7DAA48` → deep meadow
+  `#4C8037` → red earth `#A4643C` → ochre sandstone `#C38D57` → pale sandstone `#E8D3A8`.
+- **Brightness**: warm highlights, shadows shift to umber (never grey-blue).
+- **Detail noise**: soft round blotches like sun-dried mud, low contrast; no fine grain that would buzz at distance.
+- **Cliffs** (slope remap): horizontal red/ochre strata, so raised land reads as layered earth.
+- **Water**: jade shallows to deep lagoon, wide soft ripples, a sand rim at the shore.
+- **Vegetation**: flat-topped umbrella trees and round bushy trees (clear wood sources), reed clumps at the water.
+- **Stamps/patterns**: dry riverbeds, mud cracks, termite-mound clusters.
+- **Biome stretch**: snow = pale sandstone ramp turned cream and lilac; volcanic = umber and terracotta with black
+  glassy rock.
+
+## 5. Materials
+- **Wood**: chunky, rounded posts, bark left on, lashed with reed rope.
+- **Clay/adobe**: smooth, slightly lumpy walls, finger-smoothed, fine cracks; painted bands.
+- **Thatch**: thick, rounded, layered in rings.
+- **Cloth**: coarse woven cotton, zig-zag and stepped bands carrying the tribe colour.
+- **Leather/hide**: hardened, rounded plates for warriors.
+- **Bone, shell**: small ornaments, cream accents.
+- **Stone**: sandstone only for landmarks and foundations, soft-edged. **Metal**: none.
+
+## 6. Characters
+- **Proportions**: stocky, about 5 heads tall, big hands and feet, rounded shoulders; readable chunky silhouettes.
+- **Brave**: bare chest, tribe-coloured wrap with a zig-zag hem, topknot, empty hands (logs on the shoulder when
+  carrying).
+- **Warrior**: widest silhouette; hardened-hide vest in rings, tribe sash across the chest, round woven cap with a
+  short tribe-coloured bristle crest, a stout wooden club bound with rope.
+- **Fire Warrior**: lean, bare-armed, soot-darkened forearm wraps, flared hair, ember face paint; **no weapon**:
+  a ball of molten-gold fire forms in each open hand.
+- **Preacher**: tall rounded hood and a bell-shaped tribe robe to the ground, a clay rattle in one hand: the
+  tallest, roundest-topped shape.
+- **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a thin tribe stripe, a small obsidian knife.
+- **Shaman**: young woman, slender among stocky people; long dark hair; a **turquoise half-mask** over brow, eyes
+  and cheekbones (mouth and chin visible); a tall **fan crown of feathers** in tribe colour, cream and ember;
+  tribe wrap dress with zig-zag hem; a wooden staff topped with a turquoise stone.
+
+## 7. Buildings
+Round and oval plans, adobe walls on a timber frame, thick thatch cones; tribe colour as a painted band and small
+pennants. Construction shows the timber frame and reed lattice first, then clay, then thatch.
+- **Hut**: drum-shaped clay hut, thatch cone, grows by adding a second and third drum around a shared yard.
+- **Warrior Training Hut**: long oval hall, low thatch, a row of padded sparring posts in front.
+- **Temple**: two-step clay platform, an open thatched pavilion on posts, cream dash paintings on the steps.
+- **Fire Warrior Training Hut**: kiln-like dome with a chimney glowing at the top, brazier posts at the door.
+- **Spy Training Hut**: half-sunken dome, reed screen in front of a low door.
+- **Guard Tower**: tapering clay tower on timber legs, a drum platform at the top under a small thatch hat.
+- **Boat Hut**: open thatched shed on stilts over the water, reed boats hanging.
+- **Balloon Hut**: tall timber gantry with a woven-reed canopy.
+- **Landmarks**: reincarnation site = ring of rounded sandstone slabs; stone head = smooth weathered sandstone face;
+  obelisk = tall rounded clay-and-stone cone with bands; vault of knowledge = a beehive stone dome; totem = stacked
+  carved round heads; campfire = stone ring with logs.
+
+## 8. Magic
+Molten gold core, turquoise edge; heavy liquid shapes (drops, splashes, rings), chunky debris in earth colours,
+soft round smoke. Light comes only from spells and lights the ground around them. Each spell keeps a tribe-tinted
+rim. Example: **Blast** = a gold droplet falls, bursts into a ring wave with a turquoise rim, throws clay chunks.
+
+## 9. UI
+Clay tablets and woven cloth: rounded panels in bone cream with umber outlines, spell icons pressed into round
+clay medallions, tribe colour as woven ribbon tabs. Large rounded type, high contrast umber on cream.
+
+## 10. Avoid
+- Grey stone castles, ruins, metal armour or tools.
+- Copying the dress, masks or sacred symbols of a real people (e.g. specific African or Native American regalia).
+- Glow on buildings or units outside spells; neon colours; saturated blue/red/yellow terrain.
+- Fine noisy texture on terrain; desert without green (terrain stays lush).
+- Weapons on the Fire Warrior; a full-face mask on the Shaman.
+
+## Readability
+Chunky rounded silhouettes survive at 34 px; warm terrain keeps saturated tribe colours on bands and wraps
+dominant; magic colours (gold, turquoise) appear nowhere else at that saturation. Risk: warm units on warm
+ground — skin and clothing values must stay darker than sand and lighter than meadow; check with the grayscale test.
