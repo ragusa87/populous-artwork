@@ -41,7 +41,8 @@ Checked against [../../README.md](../../README.md) and
 - **No tribe colour**: wraps and bands are teal/turquoise, the magic colour, not flat blue. The tribe can't be
   read, and the magic colours stop being exclusive to spells.
 - **Spell** is a generic orange explosion with a water splash, not the molten-gold drop and turquoise ring wave
-  of section 8.
+  of section 8. (Correction 2026-12-19: section 8 now asks for a flat golden ground shockwave, after v02 showed
+  the "molten gold drop" wording gives a liquid stream.)
 - **Spy missing** (five of six kinds).
 - **Camera** is low (about 30 degrees, close): not the high RTS view; units are oversized next to the huts.
 - Warrior: no woven cap with a bristle crest, no hide-ring vest; reads more as a brawler.

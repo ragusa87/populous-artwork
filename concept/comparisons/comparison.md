@@ -1,15 +1,16 @@
 # Universe comparison — A / B / C
 
 **Decision: pending.** No winner is declared. This first pass compares the *written directions* only; it must be
-redone against [visual-evaluation.md](../../specifications/visual-evaluation.md) once each universe has its
-master board and lineup from the same tool and model (`<x>.board.master`, `<x>.unit.lineup`). Scores are left
+redone against [visual-evaluation.md](../../specifications/visual-evaluation.md) once each universe has gone
+through the same steps with the same tool and model (generation-pipeline.md "Order of work": the lineup
+`<x>.unit.lineup`, the mixed scene `<x>.env.overview`, then the assembled master board). Scores are left
 blank on purpose until then.
 
 | | A — Sunfired Clay | B — Mistwood | C — Reef Lacquer |
 |---|---|---|---|
 | Look | warm, rounded clay and thatch, hand-sculpted | cool, angular timber and slate, painterly | flat colour, thick outlines, cel-shaded |
 | Proportions | stocky, ~5 heads | tall and lean, ~7.5 heads | big heads, ~3.5 heads |
-| Magic | molten gold + turquoise, heavy and liquid | frost white + cyan, thin and sharp, ink smoke | coral + lime painted shapes, cel-animated |
+| Magic | gold light + turquoise edges, heavy ground shockwaves | frost white + cyan, thin and sharp, ink smoke | coral + lime painted shapes, cel-animated |
 | Stylisation | medium-high | medium-low | high |
 
 ## Strengths

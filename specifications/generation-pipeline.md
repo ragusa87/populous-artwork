@@ -16,13 +16,49 @@ Other tools are welcome: the rules below apply to every tool, and the sidecar sa
 
 ## Phases
 
-1. **Discovery (now)**: per universe, Nano Banana makes the master board and its elements from
-   `prompts/nano-banana.md`. Tripo3D is used only for *readability tests*: one unit and one building per universe,
-   seen from the game camera (about 30 degrees down, small on screen). No production 3D.
+1. **Discovery (now)**: per universe, Nano Banana makes the elements step by step from `prompts/nano-banana.md`
+   ("Order of work" below); the master board is assembled from the approved ones. Tripo3D is used only for
+   *readability tests*: one unit and one building per universe, seen from the game camera (about 30 degrees down,
+   small on screen). No production 3D.
 2. **Comparison**: boards scored with [visual-evaluation.md](visual-evaluation.md); decision recorded in
    `concept/selected-direction/`.
 3. **Production (after selection only)**: full turnarounds, Tripo3D models, rigging, cleanup, delivered under
    `production/` to the game's formats ("Game delivery" below).
+
+## Order of work (decided 2026-12-19)
+
+Each universe is built **step by step**, never in one all-in-one image: a single prompt with ten subjects keeps the
+general look but drops the details (seen with `a_env_overview_v02`: the board layout, the Spy, the tribe colour and the
+Shaman fixes were all lost, and the spell came out as an odd stream). Coherence comes from what stays fixed across
+images: the style preamble, the palette with HEX values, and approved images that later steps build on.
+
+| Step | What | Why this order |
+|---|---|---|
+| 1 | Palette and material cards | fixes the colours, including those reserved for magic (no terrain, cloth or building may use them) |
+| 2 | Terrain: height bands, then the empty landscape from the game camera | most of the screen; the background everything else is judged against |
+| 3 | Buildings: the hut and its three sizes, the others, construction/damage states, landmarks | judged against the approved terrain |
+| 4 | Units: Brave and Shaman first, then the other four, then the lineup | Brave and Shaman fix proportions; the lineup tests them against the terrain colours |
+| 5 | Mixed scene: terrain + village + people from the game camera, **no magic** | the coherence check: units readable on the ground, tribe colour standing out |
+| 6 | Magic (keyframes, then the spell edited into the mixed scene), then UI | a spell must be the loudest thing on screen: designed against the finished scene |
+| 7 | Master board **assembled** from approved images | no new generation; a missing piece goes back to its step |
+
+A step's outputs are approved (sidecar `status: selected`) before the next step starts. The three universes go
+through the same steps in the same order, so they are compared on equal terms.
+
+## References and attachments
+
+Nano Banana treats an attached image as the picture to **edit**, not as a style example. So each prompt entry has an
+*Attach* line:
+- **none** (most prompts): a new image from text alone. Its *Builds on* line lists the approved images it must match;
+  their look is carried by the preamble, the palette and the written description.
+- **edit**: attach that one approved image and ask for **one change at a time** ("Edit the attached image: ...; keep
+  everything else identical").
+- **combine** (the lineup, the mixed scene): attach the approved pieces and start with "A new image, not an edit,
+  combining the attached ...".
+- If a new image drifts in style, retry with one approved image attached, starting "A new image, not an edit, in the
+  same style as the attached:".
+
+Only images from this repository may be attached.
 
 ## Where files go
 
@@ -59,9 +95,10 @@ was meant to show and whether it did.
 
 - Every prompt starts with the universe's **style preamble** (in its `prompts/nano-banana.md`), so all outputs of a
   universe share one direction; then the subject; then the universe's negative list.
-- Consistency: after the first accepted character sheet or palette card, pass it back as a **reference image**
-  ("same style, palette and proportions as the reference") for the next prompts. Only images from this repository
-  may be references.
+- Consistency: follow "Order of work" and "References and attachments" above.
+- Describe what the player must see, with a size against huts and people, not a material or a motion: "molten gold
+  falls from the sky" gave a stream of liquid metal; "a flat ring-shaped shockwave on the grass, no larger than two
+  huts across" says what to draw.
 - Clean room (see the root README): never name the original game, its studio or its characters in a prompt; never
   give original art, screenshots or fan art as a reference; never ask for "in the style of" a named game or living
   artist. Describe what we want in our own words.
@@ -75,7 +112,7 @@ was meant to show and whether it did.
 
 | Asset | Aspect | Size to request / keep |
 |---|---|---|
-| Master board | 16:9 | the largest the model offers (2K+ when available); keep as downloaded |
+| Master board | 16:9 | assembled from approved images (step 7), not generated |
 | Environment / terrain | 16:9 | largest offered |
 | Character turnaround (front, side, back; 3/4 optional) | 16:9 or 3:2 | largest offered |
 | Single view for Tripo3D | 1:1 | 1024 px or more |

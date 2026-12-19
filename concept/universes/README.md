@@ -8,7 +8,7 @@ Three contrasting directions, explored separately and never merged before the co
 | `prompts/nano-banana.md` | style preamble, negative list, 2D prompts with ids |
 | `prompts/tripo3d.md` | 3D readability-test inputs and settings |
 | `generated/images/`, `generated/models/` | outputs as downloaded, one sidecar each |
-| `board/` | the curated master board and its sidecar |
+| `board/` | the master board, assembled from approved images (step 7), and its sidecar |
 
 How to run a prompt and drop the result: [specifications/generation-pipeline.md](../../specifications/generation-pipeline.md).
 A new universe (D, ...) copies this layout; it never overwrites another universe's files.

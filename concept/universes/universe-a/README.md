@@ -7,7 +7,8 @@ Board: [board/](board/README.md).
 A world of warm river valleys under a big sun, where people build with what the riverbank gives them: clay, reed,
 thatch and timber. Everything is **rounded, thick and hand-pressed**, like it was shaped between two palms. People
 are stocky, sturdy and friendly to look at; their tribes are told apart by woven bands of colour. Magic is the
-only thing that is not made of earth: **molten gold** with a **turquoise** edge, heavy and liquid, landing with weight.
+only thing that is not made of earth: **golden light** with a thin **turquoise** edge, heavy and grounded, hitting the
+ground as shockwaves and thrown earth.
 
 ## 2. Mood and atmosphere
 Late-afternoon warmth, long soft shadows, dust in the air. Calm, generous, lived-in; danger comes from rival tribes
@@ -27,7 +28,7 @@ Degree of stylisation: **medium-high** — simplified volumes, soft hand-painted
 | River Jade | `#3E9C8E` | shallow water |
 | Deep Lagoon | `#1F5E74` | deep water |
 | Bone Cream | `#F2E3C6` | body paint, highlights |
-| Molten Gold | `#FFB627` | magic core (spells only) |
+| Magic Gold | `#FFB627` | magic core (spells only) |
 | Spirit Turquoise | `#3CE0D0` | magic edge, Shaman mask |
 | Ember Rose | `#E8664A` | fire, embers, braziers |
 
@@ -62,7 +63,7 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
 - **Warrior**: widest silhouette; hardened-hide vest in rings, tribe sash across the chest, round woven cap with a
   short tribe-coloured bristle crest, a stout wooden club bound with rope.
 - **Fire Warrior**: lean, bare-armed, soot-darkened forearm wraps, flared hair, ember face paint; **no weapon**:
-  a ball of molten-gold fire forms in each open hand.
+  a ball of golden fire forms in each open hand.
 - **Preacher**: tall rounded hood and a bell-shaped tribe robe to the ground, a clay rattle in one hand: the
   tallest, roundest-topped shape.
 - **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a thin tribe stripe, a small obsidian knife.
@@ -93,9 +94,12 @@ three hut sizes that read as one home growing; construction stages as clay walls
 (cracked clay, torn thatch, scorch marks, dark smoke), burning at the door, ashes on the ground when destroyed.
 
 ## 8. Magic
-Molten gold core, turquoise edge; heavy liquid shapes (drops, splashes, rings), chunky debris in earth colours,
-soft round smoke. Light comes only from spells and lights the ground around them. Each spell keeps a tribe-tinted
-rim. Example: **Blast** = a gold droplet falls, bursts into a ring wave with a turquoise rim, throws clay chunks.
+Golden light with a thin turquoise edge; heavy, grounded shapes: flat shockwave rings on the ground, flashes, thrown
+clods of earth and clay, soft round dust. Never liquid: no streams, drops or pouring metal (tried, unreadable: see
+`generated/images/a_env_overview_v02.md`). Light comes only from spells and lights the ground around them; each
+spell keeps a tribe-tinted rim; every effect is sized against huts and people. Example: **Blast** = the Shaman
+thrusts her staff, a small ball of golden light flies in a low arc, hits the grass and spreads a flat golden
+shockwave ring with a turquoise edge, throwing earth and knocking people back; dust settles on a scorched ring.
 
 ## 9. UI
 Clay tablets and woven cloth: rounded panels in bone cream with umber outlines, spell icons pressed into round

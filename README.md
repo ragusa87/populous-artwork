@@ -14,7 +14,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 
 | Universe | Name | One line |
 |---|---|---|
-| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, molten-gold magic |
+| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, golden shockwave magic |
 | [B](concept/universes/universe-b/README.md) | Mistwood | cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic |
 | [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic |
 
@@ -30,7 +30,8 @@ the **prompts** for external tools, and the **outputs** dropped back with a meta
 3. Drop the output in the universe's `generated/images/` or `generated/models/`, named after the prompt id, with a
    sidecar from [templates/asset-sidecar.md](templates/asset-sidecar.md) (tool, model, date, full prompt,
    settings, status, rationale).
-4. Curate: the best outputs are assembled (or generated) into the master board in `board/`.
+4. Work in the steps of the pipeline's "Order of work": palette, terrain, buildings, units, mixed scene, magic last.
+   The master board in `board/` is assembled from the approved outputs, never generated in one shot.
 
 The full rules (naming, sizes, Tripo3D settings, clean-room rules for prompts, licence check):
 [specifications/generation-pipeline.md](specifications/generation-pipeline.md). Binary files go through Git LFS

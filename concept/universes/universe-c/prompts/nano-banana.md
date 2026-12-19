@@ -1,13 +1,21 @@
 # Universe C — Reef Lacquer: Nano Banana prompts
 
-2D prompts for Nano Banana (Google AI Studio). Rules, naming, sizes and the sidecar every output needs:
-[specifications/generation-pipeline.md](../../../../specifications/generation-pipeline.md). The direction these
-prompts serve: [../README.md](../README.md).
+2D prompts for Nano Banana (Google AI Studio). The direction these prompts serve: [../README.md](../README.md). Rules,
+naming, sizes, sidecars and the order of work: [specifications/generation-pipeline.md](../../../../specifications/generation-pipeline.md)
+"Order of work" and "References and attachments".
 
-**How to send a prompt:** style preamble + the entry's prompt + negative list, in that order, as one message.
-Pass the listed references (selected outputs from `../generated/images/`) as images in the same message.
-Suggested order: palette card, then the Shaman and Brave turnarounds (they become references for the others),
-then the rest, then the master board.
+**Work in the steps below, in order.** Approve each step's outputs (sidecar `status: selected`) before the next: later
+prompts build on them. Magic comes last; the master board is assembled from approved images, never generated in one
+shot.
+
+**How to send a prompt:** style preamble + the entry's prompt + negative list, as one message.
+**Attach** only what the entry's *Attach* line says:
+- *none*: a new image from text alone. "Builds on" lists the approved images it must match: their look is carried by
+  the preamble, the palette and the descriptions, not by attaching them (an attached image gets edited, not imitated).
+- *edit*: attach that one image and ask for one change at a time.
+- *combine*: attach the approved images and keep the prompt's opening "A new image, not an edit, combining...".
+If a new image drifts in style, retry with one approved image attached and start with "A new image, not an edit, in
+the same style as the attached:".
 
 ## Style preamble
 
@@ -21,26 +29,15 @@ Original concept art for an original tribal god game. Bold graphic style: flat c
 Avoid: magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, moai statues, real sacred designs, cute or childish tone, thin outlines, gradients and glows on buildings, realistic textures, metal, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
-## Board
+## Step 1 — Palette and materials
 
-### `c.board.master`
-- **Shows:** the master concept board: the whole direction on one page
-- **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.palette.card`, `c.unit.lineup`, building and spell images, if any
-- **Prompt:**
-
-  ```
-  A single art-direction presentation board for an original real-time god game, laid out in clean panels on a shell white background. Panels: (1) a wide environment view of the terrain from a high strategy-game camera; (2) a lineup of six tribal characters full body, front view, same scale: worker, warrior, fire warrior conjuring fireballs in bare hands, preacher, spy, young female shaman with a half-mask and feathers; (3) three to four village buildings; (4) one spell effect; (5) a colour palette strip of twelve swatches and three material samples. Small clean labels. Spell shown: a coral and lime spiral-ribbon whirlwind lifting leaves and people.
-  ```
-
-- **Check:** all four required parts present; same style across panels; Fire Warrior unarmed; Shaman's mask partial; no gold/food/stone stockpiles.
-
-## Palette, materials, terrain, environment
+Fixes the colours every later image follows, including the colours reserved for magic.
 
 ### `c.palette.card`
 - **Shows:** the 12 named colours as painted swatches with small material hints
 - **Aspect / size:** 1:1, 1024 px or more
-- **References:** none
+- **Builds on:** none
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -52,7 +49,8 @@ Avoid: magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, mo
 ### `c.material.card`
 - **Shows:** wood, building walls/roofs, cloth, and the universe's special materials
 - **Aspect / size:** 4:3, 1024 px or more
-- **References:** selected `c.palette.card`
+- **Builds on:** approved `c.palette.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -61,10 +59,15 @@ Avoid: magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, mo
 
 - **Check:** materials match section 5 of the README; no metal unless listed.
 
+## Step 2 — Terrain
+
+Most of the screen is terrain: it is the background every later step is judged against.
+
 ### `c.terrain.bands`
 - **Shows:** the terrain height ramp, cliffs and water as the engine needs them
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.palette.card`
+- **Builds on:** approved `c.palette.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -73,114 +76,28 @@ Avoid: magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, mo
 
 - **Check:** bands blend without mud; calm detail; usable as a reference for the height x brightness ramp.
 
-### `c.env.overview`
-- **Shows:** the world from the game camera, with a small village and people
+### `c.env.empty`
+- **Shows:** the terrain alone from the game camera: the background everything else is judged against
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.terrain.bands`, `c.palette.card`
+- **Builds on:** approved `c.terrain.bands`, `c.palette.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
-  A wide landscape seen from a high strategy-game camera, about 50 degrees down: a sunny archipelago of turquoise lagoons, white sand, dense jungle of palms and broadleaf trees with huge simple crowns, black lava-rock fields and a dormant volcano in the distance. A small village of round huts, tiny people walking, a few trees being cut, logs piled. Terrain colourful and lush, calm detail so the people stand out.
+  A wide empty landscape seen from a high strategy-game camera, about 50 degrees down: a sunny archipelago of turquoise lagoons, white sand, dense jungle of palms and broadleaf trees with huge simple crowns, black lava-rock fields and a dormant volcano in the distance. No buildings, no people, only terrain, water and trees. Terrain colourful and lush, calm low-contrast detail, so that small figures and huts would stand out on it.
   ```
 
-- **Check:** people and buildings readable at this distance; terrain lush; no resources other than wood.
+- **Check:** calm enough to be a background; bands and cliffs match the terrain study; lush.
 
-## Characters
+## Step 3 — Buildings and landmarks
 
-One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same scale, plain light-grey background, even light, no shadow. Tribe-coloured parts in **flat saturated blue** (they are recoloured later). The first selected Brave and Shaman sheets are references for every other kind.
-
-### `c.unit.brave.turnaround`
-- **Shows:** the Brave: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** selected `c.palette.card`
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the brave: a humble male worker with a big round head, about three and a half heads tall, bowl-cut hair, a woven palm skirt in flat blue, a shell necklace, empty hands, barefoot. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** silhouette distinct from the other five kinds at small size.
-
-### `c.unit.warrior.turnaround`
-- **Shows:** the Warrior: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** selected `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the warrior: a barrel-chested fighter in coconut-fibre armour, a lacquered gourd helmet, a big round woven shield with a flat-blue rim, a broad flat lacquered wooden club, a flat-blue sash. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** the widest silhouette with the round shield; no metal.
-
-### `c.unit.firewarrior.turnaround`
-- **Shows:** the Fire Warrior: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** selected `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the fire warrior: a slim fighter with a flame-shaped topknot and a flat-blue sash and skirt. No weapon of any kind: flat graphic fireballs, an orange spiral with a white core, spin above both open hands. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** no weapon at all; fireballs above open hands; flame topknot distinct from the shaman's feathers.
-
-### `c.unit.preacher.turnaround`
-- **Shows:** the Preacher: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** selected `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the preacher: a calm figure under a huge flat leaf-shaped hat, a long flat-blue robe with white dot patterns, a large conch shell held as a speaking trumpet. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** silhouette distinct from the other five kinds at small size.
-
-### `c.unit.spy.turnaround`
-- **Shows:** the Spy: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** selected `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the spy: a crouched figure under a poncho of leaf camouflage, a bark-cloth face wrap showing only the eyes, a flat-blue cord at the waist, a small shell knife. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** reads as a sneaky figure, not as a bush, at small size.
-
-### `c.unit.shaman.turnaround`
-- **Shows:** the Shaman: silhouette, clothing, equipment
-- **Aspect / size:** 16:9 or 3:2, largest offered
-- **References:** `references/existing-concepts/shaman-preferred.png` (when present)
-- **Prompt:**
-
-  ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the shaman: a young woman with big expressive eyes behind a black lacquered half-mask with white dots over brow and cheekbones, leaving the mouth and chin visible; an enormous fan of long tail feathers in flat blue and hibiscus orange; a flower garland; a flat-blue skirt; a driftwood staff ending in a shell spiral. The most distinctive figure of the tribe. Plain light-grey background, even flat lighting.
-  ```
-
-- **Check:** half-mask (mouth and chin visible), feather fan dominates, young and feminine; not a full-face mask.
-
-### `c.unit.lineup`
-- **Shows:** the six kinds side by side, then tiny, for the silhouette test
-- **Aspect / size:** 16:9, largest offered
-- **References:** the six selected turnarounds
-- **Prompt:**
-
-  ```
-  Six characters standing side by side in front view at the same scale, in this order: worker, warrior, fire warrior, preacher, spy, shaman, matching the reference sheets exactly. Below them, the same six repeated very small (as seen in a strategy game, about 34 pixels tall) and again as solid black silhouettes. Plain light background.
-  ```
-
-- **Check:** each kind nameable from the small black silhouettes (visual-evaluation test 1).
-
-## Buildings and landmarks
-
-One sheet per building: front, three-quarter and top views, plus its three construction stages (timber frame, half built, complete) in a row. Tribe-coloured parts in flat blue. Plain light background.
+The hut in its three sizes first, then the other buildings, the construction and damage states, the landmarks. One building per image, plain light background.
 
 ### `c.building.hut`
 - **Shows:** the Hut (small, medium, large): shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -189,10 +106,24 @@ One sheet per building: front, three-quarter and top views, plus its three const
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
 
+### `c.building.hut.sizes`
+- **Shows:** the three hut sizes (small, medium, large) as one home growing; see [building-states.md](../../../../specifications/building-states.md)
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.building.hut`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: round leaf domes on short stilts. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
+  ```
+
+- **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
+
 ### `c.building.warrior`
 - **Shows:** the Warrior Training Hut: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -204,7 +135,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.temple`
 - **Shows:** the Temple: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -216,7 +148,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.firewarrior`
 - **Shows:** the Fire Warrior Training Hut: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -228,7 +161,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.spy`
 - **Shows:** the Spy Training Hut: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -240,7 +174,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.tower`
 - **Shows:** the Guard Tower: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -252,7 +187,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.boat`
 - **Shows:** the Boat Hut: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -264,7 +200,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.building.balloon`
 - **Shows:** the Balloon Hut: shape, materials, function, construction stages
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`, `c.building.hut`
+- **Builds on:** approved `c.material.card`, `c.building.hut`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -273,22 +210,11 @@ One sheet per building: front, three-quarter and top views, plus its three const
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
 
-### `c.building.hut.sizes`
-- **Shows:** the three hut sizes (small, medium, large) as one home growing; see [building-states.md](../../../../specifications/building-states.md)
-- **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.building.hut`
-- **Prompt:**
-
-  ```
-  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: round leaf domes on short stilts. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
-  ```
-
-- **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
-
 ### `c.building.states`
 - **Shows:** one building through every state of the wood mechanic; see [building-states.md](../../../../specifications/building-states.md)
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.building.warrior`
+- **Builds on:** approved `c.building.warrior`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -300,7 +226,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.landmark.site`
 - **Shows:** the reincarnation site, the tribe's home where the Shaman is reborn; see [landmarks.md](../../../../specifications/landmarks.md)
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -312,7 +239,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.landmark.totems`
 - **Shows:** the four totem looks and their states; see [landmarks.md](../../../../specifications/landmarks.md)
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -324,7 +252,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.landmark.vault`
 - **Shows:** the vault of knowledge in its four states; see [landmarks.md](../../../../specifications/landmarks.md)
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -336,7 +265,8 @@ One sheet per building: front, three-quarter and top views, plus its three const
 ### `c.landmark.set`
 - **Shows:** every landmark together (site, four totems, vault, obelisk, campfire) for the master board
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.material.card`
+- **Builds on:** approved `c.material.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -345,38 +275,166 @@ One sheet per building: front, three-quarter and top views, plus its three const
 
 - **Check:** older and stranger than the village, but same materials and shape language.
 
-## Magic
+## Step 4 — Units
 
-### `c.spell.whirlwind`
-- **Shows:** one spell as keyframes: Whirlwind
-- **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.env.overview`
+One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same scale, plain light-grey background, even light, no shadow. Tribe-coloured parts in **flat saturated blue** (recoloured later). Brave and Shaman first; their approved sheets fix the proportions the other four follow.
+
+### `c.unit.brave.turnaround`
+- **Shows:** the Brave: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** approved `c.palette.card`
+- **Attach:** none
 - **Prompt:**
 
   ```
-  Four keyframes left to right of a magic spell effect seen from a high strategy-game camera over the terrain of the references: (1) outlined dust puffs and leaves start to circle on the ground, (2) a funnel of flat coral and lime spiral ribbons rises, (3) it lifts leaves, logs and small people into the air, (4) it unravels into ribbons and the lifted things fall. Flat shapes, thick outlines, white cores, a graphic ground shadow.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the brave: a humble male worker with a big round head, about three and a half heads tall, bowl-cut hair, a woven palm skirt in flat blue, a shell necklace, empty hands, barefoot. Plain light-grey background, even flat lighting.
   ```
 
-- **Check:** the loudest thing in the image; readable at distance; nothing else glows.
+- **Check:** silhouette distinct from the other five kinds at small size.
+
+### `c.unit.shaman.turnaround`
+- **Shows:** the Shaman: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** `references/existing-concepts/shaman-preferred.png` (when present)
+- **Attach:** `references/existing-concepts/shaman-preferred.png` when present (combine: a new turnaround of that character in this universe's style)
+- **Prompt:**
+
+  ```
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the shaman: a young woman with big expressive eyes behind a black lacquered half-mask with white dots over brow and cheekbones, leaving the mouth and chin visible; an enormous fan of long tail feathers in flat blue and hibiscus orange; a flower garland; a flat-blue skirt; a driftwood staff ending in a shell spiral. The most distinctive figure of the tribe. Plain light-grey background, even flat lighting.
+  ```
+
+- **Check:** half-mask (mouth and chin visible), feather fan dominates, young and feminine; not a full-face mask.
+
+### `c.unit.warrior.turnaround`
+- **Shows:** the Warrior: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** approved `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the warrior: a barrel-chested fighter in coconut-fibre armour, a lacquered gourd helmet, a big round woven shield with a flat-blue rim, a broad flat lacquered wooden club, a flat-blue sash. Plain light-grey background, even flat lighting.
+  ```
+
+- **Check:** the widest silhouette with the round shield; no metal.
+
+### `c.unit.firewarrior.turnaround`
+- **Shows:** the Fire Warrior: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** approved `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the fire warrior: a slim fighter with a flame-shaped topknot and a flat-blue sash and skirt. No weapon of any kind: flat graphic fireballs, an orange spiral with a white core, spin above both open hands. Plain light-grey background, even flat lighting.
+  ```
+
+- **Check:** no weapon at all; fireballs above open hands; flame topknot distinct from the shaman's feathers.
+
+### `c.unit.preacher.turnaround`
+- **Shows:** the Preacher: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** approved `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the preacher: a calm figure under a huge flat leaf-shaped hat, a long flat-blue robe with white dot patterns, a large conch shell held as a speaking trumpet. Plain light-grey background, even flat lighting.
+  ```
+
+- **Check:** silhouette distinct from the other five kinds at small size.
+
+### `c.unit.spy.turnaround`
+- **Shows:** the Spy: silhouette, clothing, equipment
+- **Aspect / size:** 16:9 or 3:2, largest offered
+- **Builds on:** approved `c.unit.brave.turnaround`, `c.unit.shaman.turnaround`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the spy: a crouched figure under a poncho of leaf camouflage, a bark-cloth face wrap showing only the eyes, a flat-blue cord at the waist, a small shell knife. Plain light-grey background, even flat lighting.
+  ```
+
+- **Check:** reads as a sneaky figure, not as a bush, at small size.
+
+### `c.unit.lineup`
+- **Shows:** the six kinds side by side, then tiny, for the silhouette test
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** the six selected turnarounds
+- **Attach:** the six approved turnarounds (combine)
+- **Prompt:**
+
+  ```
+  A new image, not an edit: six characters standing side by side in front view at the same scale, in this order: worker, warrior, fire warrior, preacher, spy, shaman, matching the reference sheets exactly. Below them, the same six repeated very small (as seen in a strategy game, about 34 pixels tall) and again as solid black silhouettes. Background: a strip of the approved terrain's main colours, to test them against the ground.
+  ```
+
+- **Check:** each kind nameable from the small black silhouettes (visual-evaluation test 1).
+
+## Step 5 — Mixed scene
+
+Terrain, village and people together from the game camera, no magic: the coherence check.
+
+### `c.env.overview`
+- **Shows:** the mixed scene: approved terrain, village and people together from the game camera (the coherence check)
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.env.empty`, `c.building.hut.sizes`, `c.building.warrior`, `c.unit.lineup`
+- **Attach:** those approved images (combine)
+- **Prompt:**
+
+  ```
+  A new image, not an edit, combining the attached approved landscape, buildings and characters: a wide landscape seen from a high strategy-game camera, about 50 degrees down: a sunny archipelago of turquoise lagoons, white sand, dense jungle of palms and broadleaf trees with huge simple crowns, black lava-rock fields and a dormant volcano in the distance. A small village of the attached buildings (huts of three sizes, one training hut), the characters of the attached lineup, small and in their tribe colour among villagers, a few trees being cut, logs piled. No spell, no magic. Terrain colourful and lush, calm detail so the people stand out.
+  ```
+
+- **Check:** units read against the ground; tribe colour stands out; people small next to huts; no magic; no resources other than wood.
+
+## Step 6 — Magic and UI
+
+Last, against the finished scene: a spell must be the loudest thing on screen.
+
+### `c.spell.whirlwind`
+- **Shows:** the Whirlwind spell as four separate keyframes
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.env.overview`
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Four separate panels side by side, each with a thin border, showing four moments of a magic spell effect, each panel the same high strategy-game camera over a small patch of the approved terrain: (1) outlined dust puffs and leaves start to circle on the ground; (2) a funnel of flat coral and lime spiral ribbons rises, no taller than three huts; (3) it lifts leaves, logs and small people into the air; (4) it unravels into ribbons and the lifted things fall. Flat shapes, thick outlines, white cores, a graphic ground shadow.
+  ```
+
+- **Check:** four distinct moments, not merged into one; sized against huts and people; the loudest thing; nothing else glows.
+
+### `c.spell.whirlwind.scene`
+- **Shows:** the Whirlwind spell inside the approved mixed scene
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** approved `c.env.overview`
+- **Attach:** the approved `c.env.overview` (edit)
+- **Prompt:**
+
+  ```
+  Edit the attached image: add only one magic spell effect, a funnel of flat coral and lime spiral ribbons, no taller than three huts, crossing the village edge and lifting leaves, a log and two small people, thick outlines, a graphic ground shadow. Keep everything else in the image identical.
+  ```
+
+- **Check:** the spell is the loudest thing in the scene and stays readable at this distance; nothing else changed.
 
 ### `c.spell.sheet`
 - **Shows:** small thumbnails of several spells in the same language
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.spell.whirlwind`
+- **Builds on:** approved `c.spell.whirlwind`
+- **Attach:** none
 - **Prompt:**
 
   ```
-  A sheet of eight small magic effect thumbnails on dark neutral tiles, same visual language as the reference: lightning strike, insect swarm, whirlwind, firestorm, swamp, land bridge rising, earthquake crack, conversion of a person. Flat coral and lime shapes with white cores and outlines: spirals, petals, starbursts, ribbons.
+  A sheet of eight small magic effect thumbnails on dark neutral tiles, same visual language as the approved Whirlwind keyframes: lightning strike, insect swarm, whirlwind, firestorm, swamp, land bridge rising, earthquake crack, conversion of a person. Flat coral and lime shapes with white cores and outlines: spirals, petals, starbursts, ribbons.
   ```
 
 - **Check:** each spell distinct from the others by shape, not only colour.
 
-## UI
-
 ### `c.ui.panel`
 - **Shows:** the game side panel and a few spell icons
 - **Aspect / size:** 16:9, largest offered
-- **References:** selected `c.palette.card`, `c.spell.sheet`
+- **Builds on:** approved `c.palette.card`, `c.spell.sheet`
+- **Attach:** none
 - **Prompt:**
 
   ```
@@ -384,3 +442,10 @@ One sheet per building: front, three-quarter and top views, plus its three const
   ```
 
 - **Check:** icons readable at 32-48 px; tribe colour on tabs only; text legible.
+
+## Step 7 — Master board (assembled, not generated)
+
+Assemble `c_board_master_v<nn>.png` in any layout tool from approved images only, and list each one in its sidecar
+(see [../board/README.md](../board/README.md)). It must show: the empty terrain or the mixed scene, Brave, Warrior,
+Fire Warrior and Shaman (the lineup), at least three buildings (the three hut sizes count as one), one spell, the
+palette and material cards. No new generation at this step: if a piece is missing, go back to its step.
