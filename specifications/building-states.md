@@ -110,6 +110,25 @@ Fire warriors' fireballs and the Blast spell add to the same damage from outside
 (squashes, leans, bulges for a moment) and springs back, so the player sees from far away that it is being wrecked
 from inside.
 
+### Going in and out (occupants)
+
+People live in and use buildings: they **walk to the door, go in, and are inside** (hidden) until they **come out by
+the same door**. The art needs an enter and an exit for every kind of unit at that door (walking in through it,
+stepping out of it), and the door must be where people visibly go in and out.
+
+| Building | Who goes in | How many |
+|---|---|---|
+| Hut | followers (to live, breed, make mana) | 3 / 4 / 5 by size |
+| Guard tower | one follower or the Shaman, who then reaches farther (fireballs, spells, preaching) | 1 |
+| Training huts, temple | the follower being trained | one at a time, the others wait at the door |
+| Vault of knowledge | the Shaman only ([landmarks.md](landmarks.md)) | 1 |
+| Boat hut, balloon hut | the vehicles they make carry people instead | — |
+
+Builders go in and out the same way while building. For **path finding** a building is a solid obstacle: people walk
+around it, and only the door is a way in (an attacker wrecking it is the one exception: it moves around inside the
+footprint). Whether a building is occupied is a gameplay fact the player needs; showing it (e.g. smoke from a hut's
+roof, a tribe banner up on an occupied tower) is an option for each universe [ours, proposal].
+
 ### Rules for every building people enter
 (Huts, training huts, temple, guard tower, boat hut, balloon hut; also what the prison and vault need.)
 - **One door at ground level**, on the front (the model's -Z side), easy to find, with **clear open ground in front
@@ -122,8 +141,8 @@ from inside.
   or detached when the building squashes.
 - **Don'ts:** ladders; raised doors or platforms people would climb to; whole buildings on stilts, legs or posts;
   fences, walls or steps that close off the ground in front of the door; an interior that cannot be at ground level.
-  - The guard tower is entered like the others: a door at its foot, built solid from the ground; its height is a
-    look, not a place units climb to.
+  - The guard tower is entered like the others, by a door at its foot; its occupant is inside it, not standing on
+    top, and the tower's height is drawn as part of the building, not as a platform reached by a ladder.
   - The boat hut stands on the shore with its door and floor on land; only a jetty may stand on posts in the water.
 
 ## 5. Which buildings this applies to
