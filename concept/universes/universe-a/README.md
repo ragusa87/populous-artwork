@@ -116,17 +116,17 @@ clay medallions, tribe colour as woven ribbon tabs. Large rounded type, high con
 
 ## Tribe colour
 
-The same designs for all four tribes; only the **tribe element** changes colour
+The same designs for all four tribes; only the **tribe element** (garments and accessories) changes colour
 ([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
 
 | Who | Tribe element |
 |---|---|
 | Brave | hip wrap with zig-zag hem |
-| Warrior | chest sash and cap crest |
+| Warrior | chest sash, cap crest and the club's rope binding |
 | Fire Warrior | hip wrap and shoulder strap |
-| Preacher | the whole robe |
+| Preacher | the whole robe and the clay rattle's painted band |
 | Spy | hood lining and waist sash |
-| Shaman | wrap dress and the feather crown's main feathers |
+| Shaman | wrap dress, the feather crown's main feathers and ribbons on the staff |
 | Buildings | painted band around the walls and a pennant on the roof tip; from the bare frame on, a pennant on a post |
 | Vehicles | boat hull band; balloon envelope bands |
 | Reincarnation site | a painted band on each stone |

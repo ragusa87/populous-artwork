@@ -115,15 +115,15 @@ slate discs, tribe colour as felt tabs. Slim but heavy-weight lettering in birch
 
 ## Tribe colour
 
-The same designs for all four tribes; only the **tribe element** changes colour
+The same designs for all four tribes; only the **tribe element** (garments and accessories) changes colour
 ([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
 
 | Who | Tribe element |
 |---|---|
 | Brave | felt shoulder cape |
 | Warrior | felt sash and the painted face of the plank shield |
-| Fire Warrior | felt kilt |
-| Preacher | felt mantle |
+| Fire Warrior | felt kilt and felt wrist bands |
+| Preacher | felt mantle and ribbons on the antler crown |
 | Spy | hood and cloak lining |
 | Shaman | felt cloak and the feather tips |
 | Buildings | painted gable boards at both ends and a felt banner; from the bare frame on, a felt banner on a post |

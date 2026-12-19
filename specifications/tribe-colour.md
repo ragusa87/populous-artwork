@@ -33,17 +33,28 @@ step less saturated ([ART_BIBLE.md](../ART_BIBLE.md) "Readability rules").
 
 ## What the tribe element must do
 
-For every unit kind, building and vehicle, each universe names its tribe element (a table in its README) and checks:
+For every unit kind, building and vehicle, each universe names its tribe element (a table in its README). It can be:
+- a **garment**: wrap, robe, cape, sash, hood lining;
+- an **accessory**, the same for every tribe and only its colour changing: the binding or wrapping of a Warrior's
+  club, a shield's face or rim, ribbons on the Shaman's staff, a headgear crest, feathers, a Preacher's rattle or
+  horn, a banner;
+- best, **both**: an accessory for character, plus a garment so the tribe still reads when the accessory is hidden.
+  Held items come and go with the pose (put down to chop or carry wood, behind the body from some directions,
+  under water when drowning, dropped when dead) and swap hands in mirrored directions; a unit whose only tribe
+  colour is in its hand loses its tribe in those poses.
+
+Each universe checks:
 1. **Readable at game size**: on a unit 34 px tall, the tribe element is a clear patch, not a thread. Guide [ours]:
-   about a fifth to a third of the visible figure, e.g. a garment (wrap, robe, cape, sash) plus one accent (crest,
-   feathers, headband).
-2. **Visible from every side**: units are seen from 8 directions and the camera rotates around buildings. A front-only
+   about a fifth to a third of the visible figure, e.g. a garment plus one accessory.
+2. **Readable in every pose**: idle, walk, fight, pray, carry wood, drown (upper body only), fall; the garment part
+   covers the poses where an accessory is hidden.
+3. **Visible from every side**: units are seen from 8 directions and the camera rotates around buildings. A front-only
    badge fails; a garment around the body, a cape over the back, bands all around a building work.
-3. **The same element across kinds** where possible, so a tribe reads as one group: e.g. every unit wears the
+4. **The same element across kinds** where possible, so a tribe reads as one group: e.g. every unit wears the
    tribe colour on its main garment, every building on its band or banner.
-4. **Shaded, not flat**: it keeps light and shadow (the key ramp has four steps), so it reads as cloth or paint on the
+5. **Shaded, not flat**: it keeps light and shadow (the key ramp has four steps), so it reads as cloth or paint on the
    object, not as a sticker.
-5. **Not the only way to read the kind**: silhouettes tell the kind (Warrior vs Brave), the colour tells the tribe.
+6. **Not the only way to read the kind**: silhouettes tell the kind (Warrior vs Brave), the colour tells the tribe.
    Never use colour to tell kinds apart.
 
 ### Units

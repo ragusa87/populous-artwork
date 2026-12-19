@@ -115,15 +115,15 @@ stripes; chunky friendly rounded lettering; icons as bold two-tone pictograms.
 
 ## Tribe colour
 
-The same designs for all four tribes; only the **tribe element** changes colour
+The same designs for all four tribes; only the **tribe element** (garments and accessories) changes colour
 ([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)). Drawn in flat blue in concepts.
 
 | Who | Tribe element |
 |---|---|
 | Brave | woven palm skirt |
-| Warrior | shield rim and sash |
+| Warrior | shield rim, sash and the club's painted grip |
 | Fire Warrior | sash and skirt |
-| Preacher | the whole robe |
+| Preacher | the whole robe and the conch's painted band |
 | Spy | poncho fringe and waist sash |
 | Shaman | skirt and half of the tail-feather fan |
 | Buildings | painted stripes on the posts and painted leaf tips on the roof; from the bare frame on, striped poles |
