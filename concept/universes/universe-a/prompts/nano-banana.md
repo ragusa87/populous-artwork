@@ -20,13 +20,13 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game. Stylised, rounded, hand-sculpted look like painted clay figures, soft hand-painted surfaces, thick simple volumes, warm late-afternoon sunlight, dark umber outlines on shapes. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
+Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like stop-motion claymation figures and sets photographed from above. Every person, building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes, soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
 
 ```
-Avoid: ladders, raised doors, buildings on stilts or legs, metal armour or tools, stone castles, ruins, glowing buildings or clothes, neon colours, photorealism, fine noisy texture, real-world ethnic regalia or sacred symbols, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
+Avoid: 2D illustration, drawn outlines, flat painting, metal axes or blades, ladders, raised doors, buildings on stilts or legs, metal armour or tools, stone castles, ruins, glowing buildings or clothes, neon colours, photorealism, fine noisy texture, real-world ethnic regalia or sacred symbols, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
 ## Step 1 — Palette and materials

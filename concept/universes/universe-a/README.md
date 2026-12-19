@@ -13,7 +13,9 @@ ground as shockwaves and thrown earth.
 ## 2. Mood and atmosphere
 Late-afternoon warmth, long soft shadows, dust in the air. Calm, generous, lived-in; danger comes from rival tribes
 and from the sky when a Shaman casts. Close to a stylised clay-animation feel, seen from far away.
-Degree of stylisation: **medium-high** — simplified volumes, soft hand-painted surfaces, no photographic detail.
+Degree of stylisation: **medium-high** — a **3D clay diorama**: matte modelling clay, finger-pressed rounded
+volumes, no photographic detail, no drawn outlines (decided 2026-12-19 after `a_env_overview_v03` came out as a 2D
+illustration and `v04` as clay; see their sidecars).
 
 ## 3. Palette
 
@@ -59,7 +61,7 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
 ## 6. Characters
 - **Proportions**: stocky, about 5 heads tall, big hands and feet, rounded shoulders; readable chunky silhouettes.
 - **Brave**: bare chest, tribe-coloured wrap with a zig-zag hem, topknot, empty hands (logs on the shoulder when
-  carrying).
+  carrying; a stone axe with a wooden haft to chop, never metal).
 - **Warrior**: widest silhouette; hardened-hide vest in rings, tribe sash across the chest, round woven cap with a
   short tribe-coloured bristle crest, a stout wooden club bound with rope.
 - **Fire Warrior**: lean, bare-armed, soot-darkened forearm wraps, flared hair, ember face paint; **no weapon**:
