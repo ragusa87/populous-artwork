@@ -60,7 +60,7 @@ bands. Cyan and pure white are kept for spells.
 - **Reed and cloth**: tightly woven reed basketry for walls and roofs; undyed reed-ochre sailcloth; tribe colour as
   woven bands, rotor sails and streamers.
 - **Rope**: twisted fibre guy ropes to stone pegs, at the sides and back of every building (never in front of a door).
-- **Stone**: pale limestone pitted with round holes; dry-stone walls for the tower and the fire warrior hut.
+- **Stone**: pale limestone pitted with round holes, only for landmarks, pegs and hearths: no stone buildings.
 - **Bone**: hollow bone chimes, toggles. **Metal**: none.
 - **Texture rule**: textures are small (64 or 128 px) with visible pixels, read through the palette; no normal maps.
 
@@ -70,7 +70,7 @@ bands. Cyan and pure white are kept for spells.
 - **Brave**: cord-bound reed-ochre tunic, blue shoulder wrap with two long streamers, a woven reed cap with a short
   brim, wrapped shins, empty hands (a stone axe when cutting).
 - **Warrior**: the broadest figure; layered reed-mat armour bound with cord, a big round shield built like a wind
-  rotor with blue sail segments, a heavy wooden staff-club, a rounded woven helmet.
+  rotor with blue sail segments, a heavy wooden staff-club; no helmet but a tall stiff woven crest tied into his hair (nothing like a knight).
 - **Fire Warrior**: lean, chest wrap, blue kilt, long streamers from both **wrists**; **no weapon**: a small chunky
   flame whirls above each open palm, fed by the wind.
 - **Preacher**: long blue robe, a deep hood stiffened like a sail, a crown of hollow bone wind chimes, a tall whistle
@@ -83,21 +83,21 @@ bands. Cyan and pure white are kept for spells.
   cloth rotor (it does not glow).
 
 ## 7. Buildings
-Low round **drums of woven reed** on bent-pole frames, shallow domed roofs, held down by guy ropes to stone pegs at the
+Low round **drums of woven reed** on bent-pole frames, low smooth domed roofs of woven reed (never straw thatch cones), held down by guy ropes to stone pegs at the
 sides and back, each crowned with a **cloth wind rotor on a vertical post** whose sails are tribe-coloured (visible
 from every side, and turning: an animation, not magic). One door at ground level in the middle of the front wall,
 open ground in front. Construction shows the pole frame, then the weave, then the roof, then the rotor and ropes.
 - **Hut**: one drum; grows into two and three joined drums on the ground, each with its own rotor.
-- **Warrior Training Hut**: a long woven hall with a large rotor, padded reed practice posts beside it.
+- **Warrior Training Hut**: an oval woven hall with a low domed roof and a large rotor, padded reed practice posts beside it.
 - **Temple**: a tall round woven hall on a ring of bent posts, on the ground (no platform or steps), crowned by a great
   slow rotor of eight sails with streamers from their tips.
-- **Fire Warrior Training Hut**: a squat dry-stone drum with a woven wind scoop turned into the wind, feeding a
+- **Fire Warrior Training Hut**: a squat drum of clay-daubed weave with a woven wind scoop turned into the wind, feeding a
   glowing ember pit by the door.
 - **Spy Training Hut**: a low drum half hidden in tall grass, its roof shrouded in loose grass thatch.
-- **Guard Tower**: a tall round dry-stone tower built solid from the ground, its door at its foot, braced with ropes,
-  a pierced stone whistle-horn at the top (no crow's nest to climb to).
-- **Boat Hut**: a long woven shed on the lake shore, door and floor on land, a short pole jetty; reed boats with a
-  triangular tribe sail.
+- **Guard Tower**: a tall tapering stack of woven reed drums, each narrower than the one below, built solid from the
+  ground, its door at its foot, braced with ropes, a bone whistle at the top (not a stone turret, no battlements, no crow's nest).
+- **Boat Hut**: a low oval woven shed with a domed roof on the lake shore, door and floor on land, a short pole jetty; crescent-shaped boats of
+  bundled reeds with a kite-shaped tribe sail on a bent pole.
 - **Balloon Hut**: a round workshop on the ground with a timber gantry behind it holding a stitched sailcloth balloon:
   this people's pride.
 - **Vault of knowledge** (the pyramid; the Shaman goes in, door in the middle of the front wall at ground level): an
@@ -136,6 +136,8 @@ tribe-coloured cloth tabs with short streamers. Late-90s in technique, our own i
   specific game's characters, buildings, interface or colours. Never attach or describe a screenshot of one.
 - European windmills with four arms (the rotors are cloth sails on a vertical post), strings of small flags or prayer
   flags, any real people's dress or sacred designs.
+- Anything medieval (v01): stone buildings, battlements, cannons, knights and helmets, plank walls and barns,
+  barrels, square sails, plank boats, metal axes. They are a stone-age people: weave, poles, cloth, bone.
 - Ropes, pegs or windbreaks in front of doors; ladders, stilts, raised doors.
 - Modern rendering creeping in: smooth gradients, soft shadows, bloom, high-resolution textures; or the opposite,
   hand-drawn 2D pixel art or voxels.

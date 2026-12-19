@@ -20,13 +20,13 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game, rendered in the style of a late-1990s real-time 3D strategy game: low-polygon faceted models with flat-shaded facets, small low-resolution textures with visible chunky pixels (nearest-neighbour, no smoothing), simple vertex lighting, a limited 256-colour palette with light ordered dithering, round dark blob shadows under people, hard jagged edges with no anti-aliasing, a little pale distance fog. Chunky low-poly people about four and a half heads tall, with big hands and simple blocky faces. Palette: comb-grass sage, deep sward green, vanewood bark brown, hoodoo bone, hoodoo shadow, umber soil, lake indigo, wind-foam grey, reed ochre, dusk rust; sprite cyan and flare white glows are reserved for spells: do not use them anywhere else. Invented culture of wind-weavers on a high plateau where the wind never stops: everything is woven from reed and cloth, tied down with ropes to stone pegs, and topped with a cloth wind rotor spinning on a vertical post; long cloth streamers fly downwind from every person and roof. No magic, spell effects or magical light unless the prompt asks for a spell.
+A 3D render from an original strategy game made with a late-1990s real-time 3D engine, not concept art, not a painting or illustration: very low-polygon models where every flat triangle face is visible, flat-shaded facets, tiny 64 x 64 pixel textures stretched over the faces so each texel shows as a visible square (nearest-neighbour, no smoothing), simple vertex lighting, a 256-colour palette with ordered dithering, round dark blob shadows under people, jagged unsmoothed edges, a little pale distance fog. Chunky low-poly people about four and a half heads tall, with big hands and simple blocky faces. Palette: comb-grass sage, deep sward green, vanewood bark brown, hoodoo bone, hoodoo shadow, umber soil, lake indigo, wind-foam grey, reed ochre, dusk rust; sprite cyan and flare white glows are reserved for spells: do not use them anywhere else. Invented stone-age culture of wind-weavers on a high plateau where the wind never stops, nothing medieval: no stone buildings, no planks, no metal. Everything they build is woven from reed and cloth over bent poles, rounded and soft-edged, tied down with ropes to stone pegs, and topped with a cloth wind rotor spinning on a vertical post; long cloth streamers fly downwind from every person and roof. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
 
 ```
-Avoid: modern high-resolution textures, smooth high-polygon models, soft shadows, bloom, depth of field, photorealism, 2D pixel-art sprites drawn by hand, voxels, a modern low-poly indie look with smooth gradients, ladders, raised doors, buildings on stilts or legs, ropes or pegs in front of doors, Dutch or European windmills with four arms, strings of small flags, prayer flags, real-world sacred designs or dress, feather war bonnets, a full-face mask on the shaman, weapons in the fire warrior's hands, magenta or pink, cyan anywhere outside spells, metal, gold coins, food stores, stone blocks as resources, logos, text, watermarks, any existing game's characters, interface or style.
+Avoid: painting, concept-art illustration, brush strokes, modern high-resolution textures, smooth high-polygon models, soft shadows, bloom, depth of field, photorealism, 2D pixel-art sprites drawn by hand, voxels, a modern low-poly indie look with smooth gradients, anything medieval: castles, towers with battlements or crenellations, cannons, knights, helmets, plate or chain armour, timber-framed or plank walls, barns, barrels, crates, square sails, plank-built boats, metal axes or blades, straw thatch cones; ladders, raised doors, buildings on stilts or legs, ropes or pegs in front of doors, Dutch or European windmills with four arms, strings of small flags, prayer flags, real-world sacred designs or dress, feather war bonnets, a full-face mask on the shaman, weapons in the fire warrior's hands, magenta or pink, cyan anywhere outside spells, gold coins, food stores, stone blocks as resources, logos, text, watermarks, any existing game's characters, interface or style.
 ```
 
 ## Step 1 — Palette and materials
@@ -101,7 +101,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal hut (small, medium, large) in a village, as low-polygon faceted game models with small chunky-pixel textures: a low round drum of tightly woven reed basketry with a shallow domed reed roof, held down by guy ropes to stone pegs, a flat-blue woven band around the wall and a cloth wind rotor on a vertical post on the roof, its sails flat blue; the medium and large versions are two and three drums joined side by side on the ground, each with its own rotor. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame of bent poles, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal hut (small, medium, large) in a village, as low-polygon faceted game models with small chunky-pixel textures: a low round drum of tightly woven reed basketry with a low smooth dome roof of woven reed (not a straw thatch cone), held down by guy ropes to stone pegs, a flat-blue woven band around the wall and a cloth wind rotor on a vertical post on the roof, its sails flat blue; the medium and large versions are two and three drums joined side by side on the ground, each with its own rotor. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame of bent poles, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -114,7 +114,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Three family huts side by side, same scale, seen from a high strategy-game camera, as low-polygon faceted game models with small chunky-pixel textures: small, a single woven reed drum with a domed roof and a cloth wind rotor on a vertical post on the roof, its sails flat blue; medium, two drums joined; large, three drums joined with a log pile beside them. Each with a flat-blue woven band, guy ropes to stone pegs. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Plain light background.
+  Three family huts side by side, same scale, seen from a high strategy-game camera, as low-polygon faceted game models with small chunky-pixel textures: small, a single woven reed drum with a low smooth woven dome roof and a cloth wind rotor on a vertical post on the roof, its sails flat blue; medium, two drums joined; large, three drums joined with a log pile beside them. Each with a flat-blue woven band, guy ropes to stone pegs. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Plain light background.
   ```
 
 - **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
@@ -127,7 +127,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a warrior training hut, as low-polygon faceted game models with small chunky-pixel textures: a long woven reed hall with a rounded roof, held by guy ropes, a flat-blue band, a large cloth wind rotor on a vertical post on the roof, its sails flat blue, padded reed practice posts beside it, not blocking the door. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
+  Building design sheet for a warrior training hut, as low-polygon faceted game models with small chunky-pixel textures: an oval woven reed hall with a low domed roof, held by guy ropes, a flat-blue band, a large cloth wind rotor on a vertical post on the roof, its sails flat blue, padded reed practice posts beside it, not blocking the door. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -153,7 +153,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a fire warrior training hut, as low-polygon faceted game models with small chunky-pixel textures: a squat round hut with a dry-stone wall and a woven roof, a tall woven wind scoop on top turned into the wind to feed a glowing ember pit beside the door, a flat-blue band and a cloth wind rotor on a vertical post on the roof, its sails flat blue. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
+  Building design sheet for a fire warrior training hut, as low-polygon faceted game models with small chunky-pixel textures: a squat round hut of clay-daubed weave with a woven dome roof, a tall woven wind scoop on top turned into the wind to feed a glowing ember pit beside the door, a flat-blue band and a cloth wind rotor on a vertical post on the roof, its sails flat blue. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -179,7 +179,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a guard tower, as low-polygon faceted game models with small chunky-pixel textures: a tall round tower of dry-stone built solid from the ground, its door at its foot, braced with guy ropes to stone pegs, a pierced stone whistle-horn at the top that sounds in the wind, a flat-blue band near the top and a cloth wind rotor on a vertical post on the roof, its sails flat blue, no ladder, no outside stairs. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
+  Building design sheet for a guard tower, as low-polygon faceted game models with small chunky-pixel textures: a tall tapering stack of woven reed drums, each narrower than the one below, built solid from the ground, its door at its foot, braced with guy ropes to stone pegs, a bone whistle at the top that sounds in the wind (not a stone castle turret, no battlements), a flat-blue band near the top and a cloth wind rotor on a vertical post on the roof, its sails flat blue, no ladder, no outside stairs. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -192,7 +192,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a boat hut, as low-polygon faceted game models with small chunky-pixel textures: a long woven reed shed standing on the lake shore, its door and floor on land, a short jetty of poles into the water, reed boats with a flat-blue triangular sail beside it, a flat-blue band and a cloth wind rotor on a vertical post on the roof, its sails flat blue. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
+  Building design sheet for a boat hut, as low-polygon faceted game models with small chunky-pixel textures: a low oval woven shed with a domed roof standing on the lake shore, its door and floor on land, a short jetty of poles into the water, crescent-shaped boats of bundled reeds with a kite-shaped flat-blue sail on a bent pole beside it, a flat-blue band and a cloth wind rotor on a vertical post on the roof, its sails flat blue. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -328,7 +328,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 - **Prompt:**
 
   ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, as a low-polygon faceted game model with small chunky-pixel textures, of the warrior: the broadest figure, padded armour of layered reed mats bound with cord, a big round reed shield built like a wind rotor with flat-blue sail segments, a heavy wooden staff-club, a flat-blue sash with two streamers, a rounded woven helmet. No metal. Plain light-grey background, even flat lighting.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, as a low-polygon faceted game model with small chunky-pixel textures, of the warrior: the broadest figure, padded armour of layered reed mats bound with cord, a big round reed shield built like a wind rotor with flat-blue sail segments, a heavy wooden staff-club, a flat-blue sash with two streamers, no helmet: a tall stiff woven crest tied into his hair. No metal, nothing like a knight. Plain light-grey background, even flat lighting.
   ```
 
 - **Check:** the widest silhouette with the round rotor shield; no metal.
@@ -419,25 +419,25 @@ Terrain, village and people together from the game camera, no magic: the coheren
 ### `d.env.overview.text`
 - **Shows:** the whole direction in one image, text only: a quick check, not a replacement for the steps
 - **Aspect / size:** 16:9, largest offered
-- **Builds on:** Universe A's and B's lessons ([../../universe-a/prompts/lessons.md](../../universe-a/prompts/lessons.md), [../../universe-b/prompts/lessons.md](../../universe-b/prompts/lessons.md))
+- **Builds on:** Universe A's and B's lessons ([../../universe-a/prompts/lessons.md](../../universe-a/prompts/lessons.md), [../../universe-b/prompts/lessons.md](../../universe-b/prompts/lessons.md)) and D's ([lessons.md](lessons.md)): v02 after v01 came out medieval and painted
 - **Attach:** none
 - **Prompt:** complete as below (preamble and avoid list included, do not add them again)
 
   ```
-  Original concept art for an original tribal god game, rendered in the style of a late-1990s real-time 3D strategy game: low-polygon faceted models with flat-shaded facets, small low-resolution textures with visible chunky pixels (nearest-neighbour, no smoothing), simple vertex lighting, a limited 256-colour palette with light ordered dithering, round dark blob shadows under people, hard jagged edges with no anti-aliasing, a little pale distance fog. Chunky low-poly people about four and a half heads tall, with big hands and simple blocky faces. Palette: comb-grass sage, deep sward green, vanewood bark brown, hoodoo bone, hoodoo shadow, umber soil, lake indigo, wind-foam grey, reed ochre, dusk rust; sprite cyan and flare white glows are reserved for spells: do not use them anywhere else. Invented culture of wind-weavers on a high plateau where the wind never stops: everything is woven from reed and cloth, tied down with ropes to stone pegs, and topped with a cloth wind rotor spinning on a vertical post; long cloth streamers fly downwind from every person and roof. No magic, spell effects or magical light unless the prompt asks for a spell.
+  A 3D render from an original strategy game made with a late-1990s real-time 3D engine, not concept art, not a painting or illustration: very low-polygon models where every flat triangle face is visible, flat-shaded facets, tiny 64 x 64 pixel textures stretched over the faces so each texel shows as a visible square (nearest-neighbour, no smoothing), simple vertex lighting, a 256-colour palette with ordered dithering, round dark blob shadows under people, jagged unsmoothed edges, a little pale distance fog. Chunky low-poly people about four and a half heads tall, with big hands and simple blocky faces. Palette: comb-grass sage, deep sward green, vanewood bark brown, hoodoo bone, hoodoo shadow, umber soil, lake indigo, wind-foam grey, reed ochre, dusk rust; sprite cyan and flare white glows are reserved for spells: do not use them anywhere else. Invented stone-age culture of wind-weavers on a high plateau where the wind never stops, nothing medieval: no stone buildings, no planks, no metal. Everything they build is woven from reed and cloth over bent poles, rounded and soft-edged, tied down with ropes to stone pegs, and topped with a cloth wind rotor spinning on a vertical post; long cloth streamers fly downwind from every person and roof. No magic, spell effects or magical light unless the prompt asks for a spell.
 
   A wide view of a tribal village on a high windswept plateau, seen from a high strategy-game camera about 50 degrees down, far enough that people are small next to the huts. Terrain: long sage grass combed flat in one direction by the wind, deep indigo lakes in round sinkholes with wind-streaked foam, tall pale limestone pillars and arches carved by the wind and pierced with round holes, groves of vanewood trees with thin bent trunks and flat fan-shaped crowns, all leaning the same way downwind. Calm, low-contrast ground so people and buildings stand out.
 
   Buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall and open ground in front of that door, guy ropes to stone pegs only at the sides and back, each with a flat-blue woven band around the wall and a cloth wind rotor on a vertical post on the roof with flat-blue sails:
-  - three family huts of three sizes: a single low round drum of woven reed with a shallow domed roof; two drums joined; three drums joined with a log pile beside them;
-  - a warrior training hall: a long woven hall with padded reed practice posts beside it, not blocking the door;
+  - three family huts of three sizes: a single low round drum of woven reed with a low smooth woven dome roof, not a straw cone; two drums joined; three drums joined with a log pile beside them;
+  - a warrior training hall: an oval woven hall with a low domed roof with padded reed practice posts beside it, not blocking the door;
   - a temple: a tall round woven hall on a ring of bent posts, on the ground with no platform or steps, crowned by a great rotor of eight flat-blue sails with streamers;
-  - a guard tower: a tall round dry-stone tower built solid from the ground, its door at its foot, braced with ropes, a pierced stone whistle-horn at the top;
-  - a boat hut: a long woven shed standing on a lake shore, its door and floor on land, a short pole jetty into the water, a reed boat with a flat-blue sail beside it.
+  - a guard tower: a tall tapering stack of woven reed drums, each narrower than the one below, built solid from the ground, its door at its foot, braced with ropes, a bone whistle at the top, not a stone castle turret;
+  - a boat hut: a low oval woven shed with a domed roof standing on a lake shore, its door and floor on land, a short pole jetty into the water, a crescent-shaped boat of bundled reeds with a kite-shaped flat-blue sail beside it.
 
   People, small at this distance, chunky (about four and a half heads tall), every one of them wearing large areas of flat saturated blue and long blue cloth streamers flying downwind:
-  - braves in cord-bound reed-ochre tunics with a blue shoulder wrap and two blue streamers, woven reed caps: two cutting a vanewood tree with stone axes on wooden hafts, one carrying logs on his shoulder, one walking into a hut through its door;
-  - a warrior, the broadest figure, layered reed-mat armour, a big round shield built like a wind rotor with blue sail segments, a heavy wooden staff-club, a blue sash;
+  - braves, all of them including the woodcutters, in cord-bound reed-ochre tunics with a blue shoulder wrap and two blue streamers, woven reed caps: two cutting a vanewood tree with stone axes on wooden hafts, one carrying logs on his shoulder, one walking into a hut through its door;
+  - a warrior, the broadest figure, layered reed-mat armour, no helmet but a tall stiff woven crest in his hair, a big round shield built like a wind rotor with blue sail segments, a heavy wooden staff-club, a blue sash, nothing like a knight;
   - a fire warrior, lean, blue kilt, long blue streamers from both wrists, no weapon of any kind, a small chunky orange flame with a white core above each open palm;
   - a preacher in a long blue robe with a deep sail-like hood, a crown of hollow bone chimes, a tall pierced whistle staff;
   - a spy, crouched, wrapped in sage cloth with grass tufts tied on, a hood with a blue lining, short blue tassels;
@@ -445,7 +445,7 @@ Terrain, village and people together from the game camera, no magic: the coheren
 
   No spell, no magic effect anywhere in the image.
 
-  Avoid: modern high-resolution textures, smooth high-polygon models, soft shadows, bloom, depth of field, photorealism, 2D pixel-art sprites drawn by hand, voxels, a modern low-poly indie look with smooth gradients, ladders, raised doors, buildings on stilts or legs, ropes or pegs in front of doors, Dutch or European windmills with four arms, strings of small flags, prayer flags, real-world sacred designs or dress, feather war bonnets, a full-face mask on the shaman, weapons in the fire warrior's hands, magenta or pink, cyan anywhere outside spells, metal, gold coins, food stores, stone blocks as resources, logos, text, watermarks, any existing game's characters, interface or style.
+  Avoid: painting, concept-art illustration, brush strokes, modern high-resolution textures, smooth high-polygon models, soft shadows, bloom, depth of field, photorealism, 2D pixel-art sprites drawn by hand, voxels, a modern low-poly indie look with smooth gradients, anything medieval: castles, towers with battlements or crenellations, cannons, knights, helmets, plate or chain armour, timber-framed or plank walls, barns, barrels, crates, square sails, plank-built boats, metal axes or blades, straw thatch cones; ladders, raised doors, buildings on stilts or legs, ropes or pegs in front of doors, Dutch or European windmills with four arms, strings of small flags, prayer flags, real-world sacred designs or dress, feather war bonnets, a full-face mask on the shaman, weapons in the fire warrior's hands, magenta or pink, cyan anywhere outside spells, gold coins, food stores, stone blocks as resources, logos, text, watermarks, any existing game's characters, interface or style.
   ```
 
 - **Check:** a low-poly 3D look with chunky pixels, not a modern render and not 2D pixel art; blue on every person; all seven kinds and the Shaman told apart; tower and boat hut present; doors at ground level, nothing in front; no magic beyond the fire warrior's flames.
