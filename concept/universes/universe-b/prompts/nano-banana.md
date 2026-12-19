@@ -20,7 +20,7 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game. Painterly semi-realistic surfaces with elongated stylised proportions and crisp angular shapes, overcast soft morning light, light mist, cool muted earthy colours. Palette: moss, fern, lichen sage, slate grey, wet basalt, cedar rust, birch bark white, antler bone, fjord teal, deep fjord blue; frost white and pale cyan with ink-dark smoke only for magic. Invented culture of tall lean highland forest people who build steep timber lodges.
+Original concept art for an original tribal god game. Painterly semi-realistic surfaces with elongated stylised proportions and crisp angular shapes, overcast soft morning light, light mist, cool muted earthy colours. Palette: moss, fern, lichen sage, slate grey, wet basalt, cedar rust, birch bark white, antler bone, fjord teal, deep fjord blue; frost white and pale cyan with ink-dark smoke are reserved for spells: do not use them anywhere else. Invented culture of tall lean highland forest people who build steep timber lodges. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
@@ -257,7 +257,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of rough slate slabs, slightly out of line, that settle into a straight column when completed; (2) a moss-covered basalt face on a slab base, its head nodding while active; (3) a tall post of stacked antlers and bone rings with one swinging antler; (4) a bleached driftwood post with ink-black bands. Bottom row, the stone head in four states: half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, a burst of magic light above it; sinking into the ground with dust.
+  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of rough slate slabs, slightly out of line, that settle into a straight column when completed; (2) a moss-covered basalt face on a slab base, its head nodding while active; (3) a tall post of stacked antlers and bone rings with one swinging antler; (4) a bleached driftwood post with ink-black bands. Bottom row, the stone head in four states (no spell effects): half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, the people standing up and the head still; sinking into the ground with dust.
   ```
 
 - **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.

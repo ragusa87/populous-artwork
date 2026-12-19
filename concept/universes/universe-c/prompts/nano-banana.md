@@ -20,7 +20,7 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game. Bold graphic style: flat colours, thick dark outlines, two-tone cel shading, simplified readable shapes, bright midday light. Big-headed expressive characters (about three and a half heads tall) with oversized props. Palette: coral sand, lagoon turquoise, deep reef blue, jungle teal, palm leaf green, basalt black, coral rock orange, hibiscus orange, lacquer brown, shell white; flare coral and lime only for magic. Invented culture of archipelago people who build with lacquered wood, giant leaves, woven fibre, shell and basalt.
+Original concept art for an original tribal god game. Bold graphic style: flat colours, thick dark outlines, two-tone cel shading, simplified readable shapes, bright midday light. Big-headed expressive characters (about three and a half heads tall) with oversized props. Palette: coral sand, lagoon turquoise, deep reef blue, jungle teal, palm leaf green, basalt black, coral rock orange, hibiscus orange, lacquer brown, shell white; flare coral and lime are reserved for spells: do not use them anywhere else. Invented culture of archipelago people who build with lacquered wood, giant leaves, woven fibre, shell and basalt. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
@@ -257,7 +257,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; (2) a round smiling basalt head on a short base (not a long-faced island statue), nodding while active; (3) a pole of stacked lacquered gourds with painted faces and a swinging shell chime; (4) a black basalt pillar with coral-red bands. Bottom row, the stone head in four states: half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, a burst of magic light above it; sinking into the ground with dust.
+  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of black basalt discs with white dots, slightly out of line, that settle into a straight column when completed; (2) a round smiling basalt head on a short base (not a long-faced island statue), nodding while active; (3) a pole of stacked lacquered gourds with painted faces and a swinging shell chime; (4) a black basalt pillar with coral-red bands. Bottom row, the stone head in four states (no spell effects): half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, the people standing up and the head still; sinking into the ground with dust.
   ```
 
 - **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.

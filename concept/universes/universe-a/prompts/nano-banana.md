@@ -20,7 +20,7 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game. Stylised, rounded, hand-sculpted look like painted clay figures, soft hand-painted surfaces, thick simple volumes, warm late-afternoon sunlight, dark umber outlines on shapes. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise only for magic. Invented culture of river-valley people who build with clay, reed, thatch and timber.
+Original concept art for an original tribal god game. Stylised, rounded, hand-sculpted look like painted clay figures, soft hand-painted surfaces, thick simple volumes, warm late-afternoon sunlight, dark umber outlines on shapes. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
 ```
 
 ## Negative list
@@ -257,7 +257,7 @@ The hut in its three sizes first, then the other buildings, the construction and
 - **Prompt:**
 
   ```
-  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; (2) a weathered sandstone face on a low plinth, its head nodding while active; (3) a pole of stacked carved round heads with a swinging fringe of clay beads; (4) a blackened kiln-clay pillar with bone-white bands. Bottom row, the stone head in four states: half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, a burst of magic light above it; sinking into the ground with dust.
+  A sheet of four prayer landmarks of the same tribal world, three-quarter view, plain light background, top row side by side: (1) a stack of rounded sandstone discs, slightly out of line, that settle into a straight column when completed; (2) a weathered sandstone face on a low plinth, its head nodding while active; (3) a pole of stacked carved round heads with a swinging fringe of clay beads; (4) a blackened kiln-clay pillar with bone-white bands. Bottom row, the stone head in four states (no spell effects): half risen out of the ground with rock dust bursting around it; standing, with a ring of small tribespeople kneeling around it in prayer; the gift given, the people standing up and the head still; sinking into the ground with dust.
   ```
 
 - **Check:** the four looks distinct at small size; a clear ring of ground for the people praying; looks fine half buried.
