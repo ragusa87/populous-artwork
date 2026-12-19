@@ -1,6 +1,6 @@
 # Universes
 
-Three contrasting directions, explored separately and never merged before the comparison. Each folder holds:
+Four contrasting directions (D added on 2026-12-19), explored separately and never merged before the comparison. Each folder holds:
 
 | Path | Content |
 |---|---|

@@ -1,6 +1,6 @@
 # Visual evaluation
 
-How the three universes are compared. Scores are filled in [concept/comparisons](../concept/comparisons/comparison.md)
+How the universes are compared. Scores are filled in [concept/comparisons](../concept/comparisons/comparison.md)
 only after the tests below; the decision itself is taken by the project owner and recorded in
 [concept/selected-direction](../concept/selected-direction/README.md).
 

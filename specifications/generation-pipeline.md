@@ -42,7 +42,7 @@ images: the style preamble, the palette with HEX values, and approved images tha
 | 6 | Magic (keyframes, then the spell edited into the mixed scene), then UI | a spell must be the loudest thing on screen: designed against the finished scene |
 | 7 | Master board **assembled** from approved images | no new generation; a missing piece goes back to its step |
 
-A step's outputs are approved (sidecar `status: selected`) before the next step starts. The three universes go
+A step's outputs are approved (sidecar `status: selected`) before the next step starts. All universes go
 through the same steps in the same order, so they are compared on equal terms.
 
 ## References and attachments

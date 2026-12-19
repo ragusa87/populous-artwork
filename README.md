@@ -8,7 +8,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **three distinct visual universes** (A, B, C) side by side. **No direction is chosen yet.**
+We are exploring **four distinct visual universes** (A, B, C, D) side by side. **No direction is chosen yet.**
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
@@ -17,6 +17,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 | [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, golden shockwave magic |
 | [B](concept/universes/universe-b/README.md) | Mistwood | cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic |
 | [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic |
+| [D](concept/universes/universe-d/README.md) | Windloom | retro late-90s low-poly with pixel textures, a windswept plateau of wind-weavers, rotors and streamers, magic that stops the wind |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
 
