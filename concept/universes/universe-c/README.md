@@ -1,0 +1,111 @@
+# Universe C — Reef Lacquer
+
+**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/).
+Board: [board/](board/README.md).
+
+## 1. Manifesto
+A sunlit archipelago of turquoise lagoons, white coral sand, black volcanic rock and dense jungle, drawn as
+**bold graphic shapes**: flat colour, thick dark outlines, two-tone cel shading. People are **big-headed and
+expressive**, with oversized, instantly readable props: huge feather fans, giant leaf hats, lacquered gourds and
+shells. It is the most game-like and toy-like of the three, but still ancient: everything is woven, carved,
+lacquered and tied by hand. Magic is **painted shapes** — spirals, petals, comic bursts — in hot coral and lime.
+
+## 2. Mood and atmosphere
+Bright midday, clear air, saturated but controlled colour, crisp shadows. Cheerful and lively; spells feel like
+festive, powerful theatre. Degree of stylisation: **high** — graphic, cel-shaded, simplified to readable shapes.
+
+## 3. Palette
+
+| Name | HEX | Role |
+|---|---|---|
+| Coral Sand | `#F6E7C8` | beaches, paths |
+| Lagoon Turquoise | `#22C3C9` | shallow water |
+| Deep Reef | `#0E6E8C` | deep water |
+| Jungle Teal | `#1E9E7A` | dense jungle, lowland |
+| Palm Leaf | `#7DB548` | grass, leaf roofs |
+| Basalt Black | `#22212B` | outlines, volcanic rock |
+| Coral Rock | `#E0785A` | cliffs, painted stripes |
+| Hibiscus Orange | `#F28C28` | flowers, accents |
+| Lacquer Brown | `#7A2E1E` | lacquered wood, gourds |
+| Shell White | `#FFF8EE` | shells, paint dots, highlights |
+| Flare Coral | `#FF5E57` | magic primary (spells only) |
+| Lime Spark | `#D4F542` | magic secondary (spells only) |
+
+Never magenta (the tribe key): coral and orange replace pink. Terrain greens lean teal or yellow-green, away from
+the green tribe; the magic colours are reserved for spells and kept apart from the red and yellow tribes by shape
+(spirals, petals) and by white cores.
+
+## 4. Terrain direction
+- **Height ramp** (shore to peak): coral sand `#F6E7C8` → dune grass `#C9D97A` → palm leaf `#7DB548` → jungle teal
+  `#1E9E7A` → dark canopy `#16705A` → ochre highland `#D19A4A` → black basalt `#3A3742` → ash grey `#A7A3AE`.
+- **Brightness**: two-tone steps (lit / shade) rather than smooth gradients, the shade tinted violet-teal.
+- **Detail noise**: large flat patches with clean edges (graphic camouflage), very low frequency.
+- **Cliffs** (slope remap): coral-orange rock with white horizontal bands, switching to black basalt high up.
+- **Water**: very readable — turquoise shallows with a white surf ring, deep reef blue, simple wave strokes.
+- **Vegetation**: palms and broadleaf trees with huge simple crowns (clear wood sources), flower bushes.
+- **Stamps/patterns**: coral reefs in the shallows, lava-rock fields, flower meadows.
+- **Biome stretch**: volcanic = natural fit; snow = white with turquoise shade (works graphically); temperate and
+  desert need new ramps, the style itself survives.
+
+## 5. Materials
+- **Wood**: smooth lacquered posts in brown with painted stripes; lashed poles.
+- **Leaves and fibre**: overlapping giant leaves for roofs, woven palm mats, coconut-fibre rope.
+- **Stone**: black basalt and coral rock, rounded, dotted with white paint, for footings and landmarks.
+- **Cloth**: bark cloth painted with simple bold patterns; tribe colour on skirts, sashes and feather tips.
+- **Shell, gourd, bone**: lacquered gourds (helmets, vessels), shells (horns, ornaments), teeth necklaces.
+  **Metal**: none.
+
+## 6. Characters
+- **Proportions**: about 3.5 heads, big heads and hands, short bodies; expressive faces; oversized props that read
+  at 34 px. Outlines thick enough to survive the sprite downscale.
+- **Brave**: round face, bowl-cut hair, tribe-coloured woven palm skirt, a shell necklace, empty hands.
+- **Warrior**: barrel chest in coconut-fibre armour, a lacquered gourd helmet, a big round woven shield, a broad
+  flat lacquered wooden club.
+- **Fire Warrior**: slim, a flame-shaped topknot, tribe sash; **no weapon**: flat graphic fireballs (orange
+  spiral, white core) spin above both open hands.
+- **Preacher**: a huge flat leaf-shaped hat and a long tribe robe, a conch shell held as a speaking trumpet.
+- **Spy**: crouched under a leaf-camouflage poncho, a bark-cloth face wrap, a small shell knife.
+- **Shaman**: young woman with big expressive eyes behind a **black lacquered half-mask with white dots** over
+  brow and cheekbones (mouth and chin visible); an enormous fan of long tail feathers in tribe colour and hibiscus
+  orange; a flower garland; a driftwood staff ending in a shell spiral.
+
+## 7. Buildings
+Round domes and cones of overlapping giant leaves on short stilts or basalt footings, lacquered posts with
+painted stripes, rope lashings; tribe colour as striped posts and leaf-tip paint. Construction shows a lashed pole
+frame, then mats and leaves.
+- **Hut**: round leaf dome on short stilts, striped posts; grows into a cluster of domes on one platform.
+- **Warrior Training Hut**: open-sided pavilion with a ring of rope-wrapped practice posts.
+- **Temple**: tall cone roof of layered leaves on a painted platform, large shells along the eaves.
+- **Fire Warrior Training Hut**: black basalt-and-clay dome with a flame-shaped finial and an ember pit at the
+  door.
+- **Spy Training Hut**: a small hut under giant leaves behind a curtain of hanging vines.
+- **Guard Tower**: tall lashed-pole tower with a crow's nest and a conch horn.
+- **Boat Hut**: stilted shed over the lagoon with outrigger canoes.
+- **Balloon Hut**: pole frame with a patchwork balloon of painted bark cloth.
+- **Landmarks**: reincarnation site = ring of black basalt stones dotted with white paint; stone head = a round,
+  smiling basalt head half buried (not the long-faced island statues); obelisk = a striped coral column; vault of
+  knowledge = a spiral-shell-shaped stone mound; totem = stacked lacquered gourds with painted faces; campfire =
+  basalt ring with crossed logs.
+
+## 8. Magic
+Flat painted shapes with outlines, animated on held frames like cel animation: spirals, petals, starbursts, ribbons,
+leaves; flare coral and lime with white cores; a strong graphic shadow on the ground. Effects are bold and big,
+like stage props. Example: **Whirlwind** = a coral-and-lime spiral ribbon funnel that lifts leaves and people,
+with outlined dust puffs at its base.
+
+## 9. UI
+Flat lacquered tiles with rounded corners, thick black outlines, shell-white and lacquer brown, tribe colour as
+stripes; chunky friendly rounded lettering; icons as bold two-tone pictograms.
+
+## 10. Avoid
+- Copying Polynesian, Maori or Hawaiian tattoos, tiki carvings, moai statues or other real sacred designs.
+- Becoming cute or childish: the world stays ancient and the conflicts serious.
+- Magenta anywhere (tribe key); too many saturated hues at once; outlines too thin to survive the downscale.
+- Gradients and glows on buildings; realistic textures that break the graphic style.
+- Weapons on the Fire Warrior; a full-face mask on the Shaman.
+
+## Readability
+The strongest at small size: big heads, thick outlines and oversized props survive 34 px, and flat colour areas
+keep the tribe colour large and clean. Risks: a very saturated world competes with tribe colours (green tribe vs
+jungle, red/yellow tribes vs magic and flowers): terrain saturation must stay a step below the tribes, which the
+tribe recolour test checks first.
