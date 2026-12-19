@@ -24,7 +24,9 @@ only after the tests below; the decision itself is taken by the project owner an
 4. **Squint test** on a busy scene: the loudest element must be a spell, never terrain or a building.
 5. **Ramp test**: the terrain palette laid out as height x brightness; bands blend without banding or mud.
 6. **Biome stretch**: re-key the ramp for snow and for volcanic ground; the style must survive.
-7. **Construction test**: plan / frame / complete for one building read as three states.
+7. **Construction test**: plan / stages / complete for one building read as distinct states, and a damaged stage
+   reads differently from the same stage under construction ([building-states.md](building-states.md)).
+8. **Hut size test**: small, medium and large huts told apart from the RTS camera.
 
 ## Rules for comparing
 - Compare boards made with the same means (the same tool and model, the same board prompt structure), so the

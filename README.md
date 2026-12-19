@@ -44,6 +44,7 @@ specifications/
   gameplay-constraints.md       what the art must not change or contradict
   visual-evaluation.md          how the universes are judged
   generation-pipeline.md        tools, naming, sizes, sidecars, prompt rules
+  building-states.md            hut sizes; construction, damage, repair, fire, ashes (one mechanic)
 templates/                      sidecar and prompt-entry templates
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)

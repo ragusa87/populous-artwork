@@ -273,6 +273,30 @@ One sheet per building: front, three-quarter and top views, plus its three const
 
 - **Check:** practical, not a ruin or a monument; the door is clear; function guessable.
 
+### `c.building.hut.sizes`
+- **Shows:** the three hut sizes (small, medium, large) as one home growing; see [building-states.md](../../../../specifications/building-states.md)
+- **Aspect / size:** 16:9, largest offered
+- **References:** selected `c.building.hut`
+- **Prompt:**
+
+  ```
+  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: round leaf domes on short stilts. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band. The three sizes must be told apart at a glance from far away. Plain light background.
+  ```
+
+- **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
+
+### `c.building.states`
+- **Shows:** one building through every state of the wood mechanic; see [building-states.md](../../../../specifications/building-states.md)
+- **Aspect / size:** 16:9, largest offered
+- **References:** selected `c.building.warrior`
+- **Prompt:**
+
+  ```
+  A state sheet of one training hut from the reference, three-quarter view from a high strategy-game camera, in two rows. Top row, being built, left to right: a marked outline of pegs and cords on flattened ground with a small pile of logs by the door; bare frame of posts and beams; frame with walls started; walls closed and half the roof; almost finished; complete with its flat-blue band. Construction order: lashed pole frame, then woven mats, then giant leaves. Bottom row, the same building: damaged back to the half-built stage, with torn leaves, snapped poles, scorch marks and a puff of dark smoke; burning, with a fire at the door and smoke over the roof; destroyed, only a dark charred patch of ashes on the ground. Plain light background.
+  ```
+
+- **Check:** the damaged stage is the same shape as the matching construction stage but clearly hurt; parts are added in a clear order.
+
 ### `c.landmark.set`
 - **Shows:** reincarnation site, stone head, obelisk, vault of knowledge, totem, campfire
 - **Aspect / size:** 16:9, largest offered

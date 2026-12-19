@@ -85,6 +85,10 @@ pennants. Construction shows the timber frame and reed lattice first, then clay,
   obelisk = tall rounded clay-and-stone cone with bands; vault of knowledge = a beehive stone dome; totem = stacked
   carved round heads; campfire = stone ring with logs.
 
+**Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
+three hut sizes that read as one home growing; construction stages as clay walls on a timber and reed-lattice frame, thatch last, the same stages showing damage
+(cracked clay, torn thatch, scorch marks, dark smoke), burning at the door, ashes on the ground when destroyed.
+
 ## 8. Magic
 Molten gold core, turquoise edge; heavy liquid shapes (drops, splashes, rings), chunky debris in earth colours,
 soft round smoke. Light comes only from spells and lights the ground around them. Each spell keeps a tribe-tinted

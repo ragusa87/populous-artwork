@@ -1,0 +1,111 @@
+# Building sizes and states
+
+What every building must be able to *look like* during a game, and why. Facts come from the game project's specs
+(open-populous3 `docs/specs/buildings.md`, `huts-and-training.md`, `combat.md`); choices of ours are marked
+**[ours]**. Each universe designs its own look for these states; the list of states is the same for all.
+
+## 1. Huts come in three sizes
+
+The hut is the only building that grows. It is placed small and grows by itself while people live in it:
+
+| Size | Population it adds to the tribe | People inside | Wood |
+|---|---|---|---|
+| Small (1) | 3 | up to 3 | 3 pieces |
+| Medium (2) | 5 | up to 4 | 3 pieces |
+| Large (3) | 7 | up to 5 | 3 pieces |
+
+- People inside a hut breed new braves and make mana; a bigger hut houses more and supports a bigger tribe.
+- Growing: when the hut is ready, its occupant braves walk out with wood and **rebuild it as the next size**: the hut
+  becomes a construction site of the bigger size, built like any building (section 2), then people move back in.
+- Damaged while growing, a hut may fall back to its previous size [the game's own guess, not confirmed].
+- Every size costs the same 3 pieces of wood: a bigger hut is not "more wood", it is **more room**.
+
+**Art needs** for each universe:
+- Three clearly different sizes, readable from the RTS camera: the player must see at a glance how big each hut is
+  (it tells them how much population and mana it gives). Growth should look like the same home getting bigger
+  (extra room, second roof, annex, yard), not like three unrelated buildings.
+- All three sizes share one footprint in the game today; a bigger size may use more of it or rise higher. Small
+  "add-ons" around medium and large huts (a log pile, a drying rack, a fence) are welcome.
+- Three style variants per kind are allowed: the game picks one at random per building, so a village is not a row of
+  clones [ours: variants are optional extras, not required for the comparison].
+
+## 2. One mechanic: the wood in the building
+
+Every state below is driven by a single number: **how many pieces of wood the building holds out of what it costs**.
+
+| Kind | Wood (pieces) |
+|---|---|
+| Hut (each size) | 3 |
+| Guard Tower | 5 |
+| Boat Hut | 5 |
+| Temple, Warrior, Fire Warrior and Spy Training Huts | 8 |
+| Balloon Hut | 11 |
+
+- **Construction**: braves flatten the ground, then bring wood one piece at a time; each piece adds to the building.
+  When all the wood is in, it is complete.
+- **Damage**: attackers wear a building down; a fire, a Blast or fire warriors' bolts wear it too. At each threshold
+  it **loses one piece of wood**. A damaged building therefore drops back to the look of a building *under
+  construction* at the stage its remaining wood gives — in the original game, a damaged building and an unfinished
+  one look the same.
+- **Repair**: braves bring wood back exactly as they build: the building climbs the same stages again.
+- **Dismantling**: the owner can take a building apart; braves pull out one piece at a time, the stages run
+  backwards, each piece is dropped as wood by the door.
+- **Destroyed** when its last piece is gone (worn down or burnt): it disappears and leaves **ashes** on its ground.
+
+So **one sequence of stages per building serves four situations**: building up, being damaged, being repaired, being
+dismantled. That is the most important rule for the art: design the stages once, as parts that can be added and
+removed in order.
+
+### The stages
+
+| Stage | When | What it should show |
+|---|---|---|
+| Plan | ground being flattened, before any wood is built in | a marked outline on the ground (pegs, cords, a drawn line), the first wood pile by the door |
+| 0 | the first piece | the bare frame: corner posts, main beams, the door posts |
+| 1 | about a third | frame complete, walls started |
+| 2 | about two thirds | walls closed, roof frame or half the roof |
+| 3 | all but the last piece | almost finished, roof covering incomplete |
+| Complete | all wood in | the finished building, tribe colour, details, door |
+
+The game shows stage `= (wood × 4 − 1) / (cost − 1)`, clamped to 0-3: a hut (3 pieces) only goes through stages 0,
+1 and 2 before being complete; a 5-piece building or more through all four. Design 4 stages; a hut uses the first three.
+Wood not yet built in lies **as a pile of logs by the door** (the same wood-piece look as elsewhere in the game).
+
+## 3. Telling damage apart from construction [ours]
+
+The original draws a damaged building exactly like an unfinished one. We keep the same stages (it is the same
+mechanic, and it keeps the art affordable) but add **overlays** so the player can tell "being built" from "being
+hurt":
+
+| Situation | Base | Overlay |
+|---|---|---|
+| Under construction / being repaired | stage 0-3 | clean new timber, braves working, wood pile at the door |
+| Damaged | stage 0-3 | broken edges on the missing parts, scorch marks, a few fallen pieces; **dark damage smoke** puffs when a piece is lost |
+| Being attacked | current stage | the building **shakes** briefly at each blow |
+| Burning | current stage | a fire at the door and smoke over the building for its burn time; people run out; it loses pieces as it burns |
+| Dismantling | stage 0-3 | tidy removal: no scorch, logs stacked by the door |
+| Destroyed | — | ashes: a dark charred patch on the terrain (drawn by the terrain system), fading over time; nothing can be built there until it fades |
+
+Also seen in the game, drawn by the engine from the finished model (the art only needs a model that can be split
+into its faces/parts):
+- **Exploding**: the building flies apart in pieces (earthquake, ground too steep after a spell).
+- **Sinking**: a flooded building sinks and tilts into the water.
+
+## 4. Which buildings this applies to
+
+- Built by braves (all the states above): hut (3 sizes), guard tower, temple, warrior, fire warrior and spy training
+  huts, boat hut, balloon hut.
+- Never built nor dismantled (only the finished look, plus whatever their own mechanics show): reincarnation site,
+  stone head, obelisk, vault of knowledge, totem. The vault never burns.
+
+## 5. Deliverables per universe
+
+- `<x>.building.hut.sizes`: the three hut sizes side by side, same style, with growth reading as one home.
+- `<x>.building.states`: one building (a training hut, 8 pieces) through plan, stages 0-3 and complete, then the same
+  building damaged at stage 2, burning, and ashes.
+- Every building sheet (`<x>.building.<kind>`) already includes frame / half built / complete; the stage parts must
+  be **separable** for production (a model made of parts added in order, not one fused mesh).
+
+Production note (for later): the game draws construction from parts keyed to the wood count; Tripo3D outputs one
+fused mesh, so stage parts are cut in cleanup (or each stage generated and aligned) — see
+[generation-pipeline.md](generation-pipeline.md).

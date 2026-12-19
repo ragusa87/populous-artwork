@@ -87,6 +87,10 @@ frame, then mats and leaves.
   knowledge = a spiral-shell-shaped stone mound; totem = stacked lacquered gourds with painted faces; campfire =
   basalt ring with crossed logs.
 
+**Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
+three hut sizes that read as one home growing; construction stages as lashed pole frame, then woven mats, then giant leaves, the same stages showing damage
+(torn leaves, snapped poles, scorch marks, dark smoke), burning at the door, ashes on the ground when destroyed.
+
 ## 8. Magic
 Flat painted shapes with outlines, animated on held frames like cel animation: spirals, petals, starbursts, ribbons,
 leaves; flare coral and lime with white cores; a strong graphic shadow on the ground. Effects are bold and big,

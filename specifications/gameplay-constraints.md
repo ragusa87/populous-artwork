@@ -36,7 +36,7 @@ Each specialist must be identifiable by silhouette, clothing, equipment and anim
 colour on a recolourable area.
 
 ## Buildings
-Gameplay buildings: Hut (three sizes as it grows), Warrior Training Hut, Temple (Preacher training), Fire Warrior
+Gameplay buildings: Hut (three sizes: it grows by itself), Warrior Training Hut, Temple (Preacher training), Fire Warrior
 Training Hut, Spy Training Hut, Guard Tower, Boat Hut, Balloon Hut. Also present in the game: walls/gates, prison,
 reconversion site (lower priority).
 
@@ -44,6 +44,8 @@ reconversion site (lower priority).
   readable empty / partial / complete state and a door the units walk into.
 - Primitive, tribal, practical. Not ruins, not monuments.
 - Footprints are fixed by the game (a cell grid); the art fits them, not the reverse.
+- Hut sizes, and construction, damage, repair, dismantling, fire and ashes (one mechanic: the wood a building
+  holds): [building-states.md](building-states.md).
 
 ## World structures and landmarks
 Reincarnation Site (where the Shaman is reborn), Stone Head (worshipped for a spell), Obelisk, Vault of Knowledge

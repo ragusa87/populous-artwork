@@ -87,6 +87,10 @@ shingles.
   in a hillside; obelisk = a basalt column carved with spirals; vault of knowledge = a turf-covered stone mound with
   a slab door; totem = a tall post of stacked antlers and bone rings; campfire = slate ring, log teepee.
 
+**Sizes and states** ([specifications/building-states.md](../../../specifications/building-states.md)):
+three hut sizes that read as one home growing; construction stages as squared post-and-beam frame, then planks, then bark shingles, the same stages showing damage
+(split planks, missing shingles, scorch marks, dark smoke), burning at the door, ashes on the ground when destroyed.
+
 ## 8. Magic
 Frost-white core, cyan edge, thin sharp branching lines and wisps, small crystalline sparks, rime spreading on the
 ground; ink-dark smoke under and around every effect to give contrast against the muted world. Cold light that
