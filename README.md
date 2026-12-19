@@ -12,46 +12,60 @@ We are exploring **three distinct visual universes** (A, B, C) side by side. **N
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
-| Universe | Name | One line | Board |
-|---|---|---|---|
-| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, molten-gold magic | [board](concept/universes/universe-a/board/universe-a-master-board.png) |
-| [B](concept/universes/universe-b/README.md) | Mistwood | cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic | [board](concept/universes/universe-b/board/universe-b-master-board.png) |
-| [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic | [board](concept/universes/universe-c/board/universe-c-master-board.png) |
+| Universe | Name | One line |
+|---|---|---|
+| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, molten-gold magic |
+| [B](concept/universes/universe-b/README.md) | Mistwood | cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic |
+| [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
+
+## How visuals get here
+
+This repository does not draw the concepts itself. It holds, per universe, the **direction** (a written brief),
+the **prompts** for external tools, and the **outputs** dropped back with a metadata sidecar:
+
+1. Read the universe's `README.md` and pick a prompt in `prompts/nano-banana.md` (2D) or `prompts/tripo3d.md` (3D).
+2. Run it in **Nano Banana** (Google AI Studio) or **Tripo3D**, with the universe's style preamble first.
+3. Drop the output in the universe's `generated/images/` or `generated/models/`, named after the prompt id, with a
+   sidecar from [templates/asset-sidecar.md](templates/asset-sidecar.md) (tool, model, date, full prompt,
+   settings, status, rationale).
+4. Curate: the best outputs are assembled (or generated) into the master board in `board/`.
+
+The full rules (naming, sizes, Tripo3D settings, clean-room rules for prompts, licence check):
+[specifications/generation-pipeline.md](specifications/generation-pipeline.md). Binary files go through Git LFS
+(`.gitattributes`): run `git lfs install` once before committing outputs.
 
 ## Layout
 
 ```
-ART_BIBLE.md                  project-wide principles (not a final art direction)
+ART_BIBLE.md                    project-wide principles (not a final art direction)
 specifications/
-  gameplay-constraints.md     what the art must not change or contradict
-  visual-evaluation.md        how the universes are judged
+  gameplay-constraints.md       what the art must not change or contradict
+  visual-evaluation.md          how the universes are judged
+  generation-pipeline.md        tools, naming, sizes, sidecars, prompt rules
+templates/                      sidecar and prompt-entry templates
 references/
-  gameplay/                   gameplay facts the art must serve (written by us, no original art)
-  existing-concepts/          earlier concepts and decisions carried into this phase
+  gameplay/                     gameplay facts the art must serve (written by us, no original art)
+  existing-concepts/            earlier concepts and decisions carried into this phase
 concept/
-  universes/universe-<x>/     one folder per universe: direction (README), prompts, master board
-  comparisons/                cross-universe comparison (no winner)
-  selected-direction/         empty until the decision is made
-production/                   locked until a direction is selected
+  universes/universe-<x>/
+    README.md                   the direction: manifesto ... things to avoid
+    prompts/                    nano-banana.md, tripo3d.md
+    generated/images/           Nano Banana outputs + sidecars
+    generated/models/           Tripo3D outputs + sidecars
+    board/                      the curated master board
+  comparisons/                  cross-universe comparison (no winner)
+  selected-direction/           empty until the decision is made
+production/                     locked until a direction is selected
   models/ textures/ animations/ vfx/
-tools/                        scripts that draw the concept boards (Python 3 standard library)
 ```
 
 ## Inspecting a universe
 
-1. Read `concept/universes/universe-<x>/README.md` (manifesto to "avoid" list).
-2. Open `concept/universes/universe-<x>/board/universe-<x>-master-board.png` (or the `.svg` source).
-3. `prompts.md` in the same folder holds the image-generation briefs for richer concepts later, and the rationale
-   for the board.
-
-Regenerate the boards (needs Python 3; the PNG previews also need Node with Playwright and Chromium):
-
-```sh
-python3 tools/build_boards.py            # writes every board's SVG
-node tools/render_png.js                 # renders each SVG to its PNG preview
-```
+1. `concept/universes/universe-<x>/README.md`: the direction.
+2. `board/`: the master board, once generated.
+3. `generated/`: every output with its sidecar (prompt, tool, rationale).
 
 ## Clean room
 

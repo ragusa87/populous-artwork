@@ -27,6 +27,7 @@ only after the tests below; the decision itself is taken by the project owner an
 7. **Construction test**: plan / frame / complete for one building read as three states.
 
 ## Rules for comparing
-- Compare boards made with the same means (here: the same vector-board generator), so the comparison is about
+- Compare boards made with the same means (the same tool and model, the same board prompt structure), so the
+  comparison is about
   direction, not rendering effort.
 - Record weaknesses as plainly as strengths. Do not average criteria into a single winner number.
