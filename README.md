@@ -1,5 +1,7 @@
 # Open Populous 3 — artwork
 
+**[See the gallery: every image, by universe →](GALLERY.md)**
+
 Original visual identity and asset library for [Open Populous 3](https://github.com/ragusa87/open-populous3), an
 open-source reimplementation of the gameplay of *Populous: The Beginning*.
 

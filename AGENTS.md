@@ -13,6 +13,8 @@ Guidance for agents working in this repository.
 - Read [README.md](README.md), [ART_BIBLE.md](ART_BIBLE.md) and [specifications/](specifications/) before changing anything.
 
 ## Rules
+- The images matter most: every filed image appears in [GALLERY.md](GALLERY.md) (its universe's section, newest
+  first), in its sidecar and in its universe's gallery, in the same commit.
 - Clean room: never commit, trace or use as a reference any art from the original game; never name it in prompts
   (README "Clean room").
 - Keep [specifications/gameplay-constraints.md](specifications/gameplay-constraints.md) true in every brief and prompt.

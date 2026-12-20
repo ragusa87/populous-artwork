@@ -1,0 +1,138 @@
+# Gallery
+
+Every image generated so far, by universe. Click an image for full size, its name for how it was made (prompt,
+tool, review). Newest first in each universe. No direction is chosen yet ([comparison](concept/comparisons/comparison.md)).
+
+Jump to: [A — Sunfired Clay](#a--sunfired-clay) · [B — Mistwood](#b--mistwood) · [C — Reef Lacquer](#c--reef-lacquer) · [D — Windloom](#d--windloom) · [E — Mycelia](#e--mycelia) · [F — Hidepaint](#f--hidepaint) · [G — Snowdrift](#g--snowdrift) · [H — Cascade](#h--cascade) · [I — Starfallen](#i--starfallen) · [J — Paperfold](#j--paperfold)
+
+## A — Sunfired Clay
+
+Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shockwave magic.
+
+[direction](concept/universes/universe-a/README.md) · [prompts](concept/universes/universe-a/prompts/nano-banana.md) · [lessons](concept/universes/universe-a/prompts/lessons.md) · [3D inputs](concept/universes/universe-a/prompts/tripo3d.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.md"><b>a_env_overview_v01</b></a><br>candidate</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.md"><b>a_env_overview_v05</b></a><br>candidate (the best Universe A scene so far)</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.md"><b>a_env_overview_v04</b></a><br>candidate (style reference for Universe A)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.md"><b>a_env_overview_v03</b></a><br>candidate</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.md"><b>a_env_overview_v02</b></a><br>rejected</td>
+</tr>
+</table>
+
+## B — Mistwood
+
+Cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic.
+
+[direction](concept/universes/universe-b/README.md) · [prompts](concept/universes/universe-b/prompts/nano-banana.md) · [lessons](concept/universes/universe-b/prompts/lessons.md) · [3D inputs](concept/universes/universe-b/prompts/tripo3d.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-b/generated/images/b_env_overview_v01.jpg"><img src="concept/universes/universe-b/generated/images/b_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-b/generated/images/b_env_overview_v01.md"><b>b_env_overview_v01</b></a><br>candidate (terrain and building language only; not for units, temple or style)</td>
+</tr>
+</table>
+
+## C — Reef Lacquer
+
+Graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic.
+
+[direction](concept/universes/universe-c/README.md) · [prompts](concept/universes/universe-c/prompts/nano-banana.md) · [3D inputs](concept/universes/universe-c/prompts/tripo3d.md)
+
+_No images yet._
+
+## D — Windloom
+
+Retro late-90s low-poly with pixel textures, a windswept plateau of wind-weavers, rotors and streamers, magic that stops the wind.
+
+[direction](concept/universes/universe-d/README.md) · [prompts](concept/universes/universe-d/prompts/nano-banana.md) · [lessons](concept/universes/universe-d/prompts/lessons.md) · [3D inputs](concept/universes/universe-d/prompts/tripo3d.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-d/generated/images/d_env_overview_v01.jpg"><img src="concept/universes/universe-d/generated/images/d_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-d/generated/images/d_env_overview_v01.md"><b>d_env_overview_v01</b></a><br>rejected (owner: "too medieval"); kept for its layout and unit designs</td>
+</tr>
+</table>
+
+## E — Mycelia
+
+A sunken cavern open to the sky, homes grown from fungus shells over timber, dim glow only on terrain plants, magic that wakes the mycelium.
+
+[direction](concept/universes/universe-e/README.md) · [prompts](concept/universes/universe-e/prompts/nano-banana.md) · [lessons](concept/universes/universe-e/prompts/lessons.md) · [3D inputs](concept/universes/universe-e/prompts/tripo3d.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-e/generated/images/e_env_overview_v01.jpg"><img src="concept/universes/universe-e/generated/images/e_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-e/generated/images/e_env_overview_v01.md"><b>e_env_overview_v01</b></a><br>candidate (the idea that started Universe E; not on our rules yet)</td>
+</tr>
+</table>
+
+## F — Hidepaint
+
+Braided rivers, raw logs and stretched hides painted in four mineral pigments, colourful and near-isometric, glowing violet pigment magic.
+
+[direction](concept/universes/universe-f/README.md) · [prompts](concept/universes/universe-f/prompts/nano-banana.md) · [lessons](concept/universes/universe-f/prompts/lessons.md) · [3D inputs](concept/universes/universe-f/prompts/tripo3d.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-f/generated/images/f_env_overview_v01.jpg"><img src="concept/universes/universe-f/generated/images/f_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-f/generated/images/f_env_overview_v01.md"><b>f_env_overview_v01</b></a><br>candidate (the idea that started Universe F; not on our rules yet)</td>
+</tr>
+</table>
+
+## G — Snowdrift
+
+A snowy valley, soft toy-like shapes, one short prompt as a test.
+
+[direction](concept/universes/universe-g/README.md) · [prompts](concept/universes/universe-g/prompts/nano-banana.md) · [lessons](concept/universes/universe-g/prompts/lessons.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-g/generated/images/g_env_overview_v01.jpg"><img src="concept/universes/universe-g/generated/images/g_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-g/generated/images/g_env_overview_v01.md"><b>g_env_overview_v01</b></a><br>candidate</td>
+</tr>
+</table>
+
+## H — Cascade
+
+Polished warm highlands of waterfalls and cliffs, a giant stone face, violet magic (started in ChatGPT).
+
+[direction](concept/universes/universe-h/README.md) · [prompts](concept/universes/universe-h/prompts/chatgpt.md) · [lessons](concept/universes/universe-h/prompts/lessons.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-h/generated/images/h_env_overview_v02.jpg"><img src="concept/universes/universe-h/generated/images/h_env_overview_v02.jpg" width="440"></a><br><a href="concept/universes/universe-h/generated/images/h_env_overview_v02.md"><b>h_env_overview_v02</b></a><br>candidate (the most readable H scene)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-h/generated/images/h_env_overview_v01.png"><img src="concept/universes/universe-h/generated/images/h_env_overview_v01.png" width="440"></a><br><a href="concept/universes/universe-h/generated/images/h_env_overview_v01.md"><b>h_env_overview_v01</b></a><br>rejected as an image (owner: nothing usable as is); kept for its ideas: the pool, the vegetation, the tower and the huts</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-h/generated/images/h_buildings_v01.jpg"><img src="concept/universes/universe-h/generated/images/h_buildings_v01.jpg" width="440"></a><br><a href="concept/universes/universe-h/generated/images/h_buildings_v01.md"><b>h_buildings_v01</b></a><br>candidate (start of the buildings iteration)</td>
+</tr>
+</table>
+
+## I — Starfallen
+
+An alien world: descendants of crashed space travellers build with salvage and alien stalk-trees.
+
+[direction](concept/universes/universe-i/README.md) · [prompts](concept/universes/universe-i/prompts/gemini.md) · [lessons](concept/universes/universe-i/prompts/lessons.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-i/generated/images/i_buildings_v01.jpg"><img src="concept/universes/universe-i/generated/images/i_buildings_v01.jpg" width="440"></a><br><a href="concept/universes/universe-i/generated/images/i_buildings_v01.md"><b>i_buildings_v01</b></a><br>candidate (the first image that leaves the earth)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v02.png"><img src="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v02.png" width="440"></a><br><a href="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v02.md"><b>i_buildings_chatgpt_v02</b></a><br>candidate (second choice)</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v01.png"><img src="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v01.png" width="440"></a><br><a href="concept/universes/universe-i/generated/images/i_buildings_chatgpt_v01.md"><b>i_buildings_chatgpt_v01</b></a><br>candidate (the best Starfallen buildings so far)</td>
+</tr>
+</table>
+
+## J — Paperfold
+
+A world made of folded and cut paper, like a pop-up book.
+
+[direction](concept/universes/universe-j/README.md) · [prompts](concept/universes/universe-j/prompts/chatgpt.md) · [lessons](concept/universes/universe-j/prompts/lessons.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_v01.png"><img src="concept/universes/universe-j/generated/images/j_buildings_v01.png" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_v01.md"><b>j_buildings_v01</b></a><br>candidate</td>
+</tr>
+</table>
