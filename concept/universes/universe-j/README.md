@@ -4,6 +4,13 @@
 owner's decision of 2026-12-20 to leave the earth ([ART_BIBLE](../../../ART_BIBLE.md) section 3). Short, like G to I.
 Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
+## J2 — paper buildings on a real terrain (variant, 2026-12-20)
+
+The owner's variant: the buildings stay folded paper and card, as in section 7, but the terrain is **not** paper:
+the land and water are there and rendered as a normal game world (grass, earth, rock, sand, water). Paper is the
+tribe's craft, not the world's matter. Prompt: `j2.buildings.short` in [prompts/chatgpt.md](prompts/chatgpt.md);
+images `j_buildings_j2_v<nn>`. Sections 2 to 5 below describe J; for J2 they hold for the buildings only.
+
 ## 1. Manifesto
 A world made entirely of folded and cut paper and card, like a pop-up book: creased hills, layered cut-paper trees
 (cut into sheets for wood), a river of paper strips, paper boats. Its people fold their homes.

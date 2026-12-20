@@ -23,3 +23,22 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 
 - **Check:** invented paper shapes, no cottages or columns; one door each; faceless totems; eight stones in a ring;
   no corner mark.
+
+## J2 — paper buildings on a real terrain
+
+The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper
+ground and layout.
+
+### `j2.buildings.short`
+- **Shows:** paper-craft buildings on a terrain rendered normally; new conversation, nothing attached; 16:9
+- **Prompt:**
+
+  ```
+  Isometric video game view, stylised 3D. Buildings only, no people. The land is an ordinary rendered game terrain, not paper: green grass, brown earth, grey rock, sand banks, a blue-green river and a sea. Only the buildings are made of paper: folded and cut card with crisp creases, soft matte paper colours, like pop-up models placed on the land.
+  Buildings, all folded paper shapes, none copied from real architecture: three family homes of growing size (a small folded dome, a larger fan of folds, a large pleated dome), a warrior hall, a temple (the largest building, a tall pleated fan-dome, no columns), a guard tower (a solid folded tower, its door at its foot), a boat hut on the river bank with a short jetty and a folded paper boat, the vault of knowledge (a paper pyramid), four totems of stacked folded shapes with no faces, each on open ground, and a ring of exactly eight paper standing stones around an empty centre, all facing it.
+  Rules for every building: it stands directly on the ground, no stairs, steps, platforms, legs or stilts; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; no windows; a blue paper banner on it, and no other blue on the buildings. No mark or logo in the corners.
+  ```
+
+- **Check:** the terrain not paper (no creases or paper strips on land or water); every building paper, folded, no
+  cottages, columns or windows; one door each; faceless totems; eight stones in a ring; blue only on banners.
+
