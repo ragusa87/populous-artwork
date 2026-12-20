@@ -45,7 +45,10 @@ Buildings prompts ask for them (generation-pipeline.md "The full building list")
 
 One image cannot hold every family: after six tries the training buildings were always folded into the other
 buildings' row (short v02 to v06). One sheet per family, in the same conversation: units, training buildings,
-other buildings, spells (20, in one sheet or two).
+other buildings, spells (20, in one sheet or two). **The current set (2026-12-20):**
+[short v06](generated/images/ui_icons_short_v06.md) (units, other buildings, spells) +
+[training v01](generated/images/ui_icons_training_v01.md) + [ground spells v01](generated/images/ui_icons_spells_ground_v01.md)
+(erosion, earthquake, flatten, ghost army, replacing v06's).
 
 ## Rules
 

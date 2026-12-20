@@ -69,6 +69,12 @@ The conversation keeps its layout and does not add a row (v04): ask for the miss
   Now a separate small sheet in the same style: three ground spells that must not look alike: erosion (a hillside crumbling away), earthquake (the ground split by one deep crack), flatten (bumpy ground pressed into a flat line). And ghost army: several translucent armed warriors, no wings, halo or flames.
   ```
 
+### `ui.icons.training.fix` (next, a follow-up after training v01)
+
+  ```
+  Same four icons, change only the buildings' shapes: each its own invented tribal shape, no Greek temple, no columns, no steps: warrior hut low and wide, fire warrior hut with a roof rising like flames, temple tall and pointed, spy hut narrow and slanted. Keep each symbol and the style.
+  ```
+
 ### `ui.icons.short.fix` (not sent: the owner chose flat two-colour icons, `ui.icons.flat`)
 
   ```

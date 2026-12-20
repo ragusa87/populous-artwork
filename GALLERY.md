@@ -165,6 +165,10 @@ built).
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_training_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_training_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_training_v01.md"><b>ui_icons_training_v01</b></a><br>candidate: the four training buildings, each with its unit's symbol; the temple to fix</td>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_spells_ground_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_spells_ground_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_spells_ground_v01.md"><b>ui_icons_spells_ground_v01</b></a><br>candidate: erosion, earthquake, flatten and ghost army, to complete v06</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v06.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v06.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v06.md"><b>ui_icons_short_v06</b></a><br>candidate (the best flat sheet: 20 spells); training buildings still missing</td>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v05.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v05.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v05.md"><b>ui_icons_short_v05</b></a><br>rejected (training buildings still missing); a step</td>
 </tr>
