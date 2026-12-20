@@ -41,7 +41,7 @@ reference for each subject.
 
   ```
   Video game view from high above, graphic style: flat colours, thick dark outlines, two-tone shading. Buildings only, no people. An invented tribal village on a tropical island: white sand, a turquoise lagoon, palms, black volcanic rocks.
-  Buildings: three family huts of growing size (one round leaf dome, two joined, three joined), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the sand with a short jetty and a canoe, the vault of knowledge (an ancient stone pyramid), four totems each with open ground around it (stacks of painted stones and shells, no carved faces), and a ring of exactly eight standing stones around an empty centre.
+  Buildings: three family huts of growing size (one round leaf dome, two joined, three joined), a temple (the largest building, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut on the sand with a short jetty and a canoe, a balloon hut with a balloon, the vault of knowledge (an ancient stone pyramid), four totems each with open ground around it (stacks of painted stones and shells, no carved faces), and a ring of exactly eight standing stones around an empty centre.
   Rules for every building: it stands directly on the sand, its floor on the ground: no stilts, legs, decks, ladders or steps; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; no fences; a blue banner on it, and no other blue except the water.
   Avoid: tiki or moai statues, Polynesian or Hawaiian carvings, feather war bonnets, food, fruit, fish, nets, pots and baskets.
   ```
@@ -78,7 +78,9 @@ prompt was not recorded. Each is the owner's summary; paste the exact wording wh
 #### Next additions, one message each, in this order
 - `c.env.overview.add-boat`: `Edit the image: add a boat hut on the sand next to the canoe, its floor on the ground, one door in the middle of its front, a blue banner; keep everything else.`
 - `c.env.overview.add-temple`: `Edit the image: add a temple, the largest building, on the open sand at the bottom left, its floor on the ground, one door in the middle of its front, no steps, blue marks like the huts; keep everything else.`
-- `c.env.overview.add-hall-tower`: `Edit the image: add a warrior hall and a guard tower, both standing on the ground with one door at ground level in the middle of the front, blue marks like the huts; keep everything else.`
+- `c.env.overview.add-hall-tower`: `Edit the image: add a warrior training hut and a guard tower, both standing on the ground with one door at ground level in the middle of the front, blue marks like the huts; keep everything else.`
+- `c.env.overview.add-training`: `Edit the image: add a fire warrior training hut and a spy training hut, each its own shape, standing on the ground with one door at ground level in the middle of the front, blue marks like the huts; keep everything else.`
+- `c.env.overview.add-balloon`: `Edit the image: add a balloon hut with a leaf-and-cloth balloon tethered beside it, standing on the ground with one door at ground level in the middle of the front, a blue banner; keep everything else.`
 - `c.env.overview.add-vault-totems`: `Edit the image: add an ancient stone pyramid on the right, and four totems of stacked painted stones and shells with no faces, each on open ground; keep everything else.`
 - `c.env.overview.hut-sizes`: `Edit the image: make the huts three sizes: one small round leaf dome, two huts joined, three huts joined, each with exactly one door; keep everything else.`
 

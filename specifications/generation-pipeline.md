@@ -54,6 +54,18 @@ conversation**, one change per message, adding the people later. Each message is
 previous image as its parent. A follow-up redraws the whole image and usually keeps its layout: good for refining,
 not for changing a single detail.
 
+### The full building list for short prompts
+
+The short prompts of C, G, H, I and J (as sent on 2026-12-20) left out the Fire Warrior and Spy training huts and the
+Balloon Hut, and did not say the temple trains the preachers ([gameplay-constraints.md](gameplay-constraints.md)
+"Buildings"). Every buildings prompt from now on lists them all, with this wording or close to it:
+
+```
+three family huts of growing size (small, medium, large), a temple (the largest building, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut by the water with a boat, a balloon hut with a balloon, the vault of knowledge (an ancient pyramid), four totems each with open ground around it, and a ring of exactly eight standing stones around an empty centre
+```
+
+Prompts already sent stay as they were sent; a follow-up adds the missing buildings.
+
 ## References and attachments
 
 Nano Banana treats an attached image as the picture to **edit**, not as a style example. So each prompt entry has an

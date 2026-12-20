@@ -30,11 +30,12 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 - **Prompt:**
 
   ```
-  Same paper world, change only the buildings: every building folded from the same plain cream card, one colour and one material for all, simple folded forms with no painted details, each building with its own distinct shape so it can be told apart from the others, windows allowed, exactly one door each at ground level in the middle of the front. The only colour on the buildings is a blue paper banner. Keep the paper terrain, the river and everything else.
+  Same paper world, change only the buildings, and add any that are missing so there are: three family huts of growing size, a temple (the largest, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut by the river with a paper boat, a balloon hut with a paper balloon, the paper pyramid vault, four faceless totems, and exactly eight standing stones in a ring. Every building folded from the same plain cream card, one colour and one material for all, simple folded forms with no painted details, each building with its own distinct shape so it can be told apart from the others, windows allowed, exactly one door each at ground level in the middle of the front. The only colour on the buildings is a blue paper banner. Keep the paper terrain, the river and everything else.
   ```
 
-- **Check:** all buildings one colour and material; simple forms, but every building its own shape (homes, the
-  training buildings, temple, tower, boat hut, vault: none alike); blue only on banners; the paper terrain kept.
+- **Check:** every building present (the full list in generation-pipeline.md "The full building list"); all one
+  colour and material; simple forms, but every building its own shape (homes, the four training buildings, tower,
+  boat and balloon huts, vault: none alike); blue only on banners; the paper terrain kept.
   No example shapes are named on purpose (owner): a short list of shapes would make the buildings alike and leave
   them no identity. Windows are allowed.
 
