@@ -1,0 +1,105 @@
+# Iconography: prompts (ChatGPT)
+
+The direction and rules: [../README.md](../README.md). One family per image, **all in the same conversation**, in
+this order, so the style carries from one family to the next (generation-pipeline.md "Short prompts"). Start with
+`ui.icons.units` in a new conversation; send the others as follow-ups. Fix details one per message afterwards.
+Style: v02's carved wood, stone and parchment, until a universe is chosen.
+
+Four families, told apart by their frame:
+
+| Family | What it says | Frame |
+|---|---|---|
+| Units | who is trained | round medallion, a portrait |
+| Training buildings | where a unit is trained | round medallion, the building with its unit's sign |
+| Other buildings | what can be built (no unit trained) | a square plan sheet on parchment |
+| Spells | what the Shaman casts | a diamond (a square on its point) of carved stone |
+
+### `ui.icons.units`
+- **Shows:** the six units the player commands; new conversation, nothing attached; 3:2
+- **Prompt:**
+
+  ```
+  A sheet of six game icons for a tribal strategy game, in a row, on a plain dark background. Each icon is a round medallion with a carved wood rim, a portrait of one unit on a plain neutral warm grey ground, readable at small size, the same style for all. Every person wears one small blue element, the tribe colour, and no other blue; no other strong colour in the backgrounds.
+  1. Brave: a humble worker, adult, carrying a cut log on the shoulder, empty other hand.
+  2. Warrior: broad and strong, a wooden club and a round wooden shield, no metal armour or helmet.
+  3. Fire warrior: a fireball held between empty hands, no weapon at all.
+  4. Preacher: a long robe, arms open, speaking; a cross on the chest.
+  5. Spy: slim, hooded, half the face hidden, an open eye sign on the cloak.
+  6. Shaman: a young woman, the most distinctive of all, a half-mask over her eyes and nose that leaves her mouth and chin visible, tall upright feathers, a carved staff.
+  No crowns, no bearded chief, no real-world armour.
+  ```
+
+- **Check:** six medallions; grey grounds; one blue element each; warrior wooden and tribal; fire warrior unarmed;
+  Shaman young, feminine, half-mask (mouth and chin visible), upright feathers.
+
+### `ui.icons.training`
+- **Shows:** the four training buildings, each with its unit's sign; a follow-up in the same conversation
+- **Prompt:**
+
+  ```
+  Same style, a new row of four icons: the training buildings, each a round medallion with a carved wood rim, on the same neutral warm grey ground. Each shows its building, invented and tribal (wood, thatch, hide; no stone Gothic arches, no church), with a blue banner carrying its unit's sign in a lighter tone, the same sign as on the unit's icon:
+  1. Warrior training hut: low, wide and heavy, like a shield; sign: a club crossed with a round shield.
+  2. Fire warrior training hut: folds rising like flames, a closed roof; sign: a flame.
+  3. Temple, where preachers train: the tallest, pointed and reaching upward; sign: a cross.
+  4. Spy training hut: narrow, slanted and half hidden; sign: an open eye.
+  Each building has one door, at ground level, in the middle of its front; no steps.
+  ```
+
+- **Check:** four medallions, each sign matching its unit's icon; tribal buildings, no church or Gothic arch; grey
+  grounds; blue only on the banners.
+
+### `ui.icons.buildings`
+- **Shows:** the buildings that train no unit, as blueprints; a follow-up in the same conversation
+- **Prompt:**
+
+  ```
+  Same style, a new row of five icons, a different frame for this family: each a square sheet of parchment with a plan grid and a carved wood edge, the building drawn on it in dark brown ink lines, like a builder's plan. Invented tribal buildings, not real-world ones:
+  1. Hut: a small round family hut with a thatched roof, one door.
+  2. Guard tower: a tall plain wooden tower with a lookout at the top, no battlements, its door at its foot.
+  3. Campfire: a ring of stones with crossed logs and a small fire, open ground around it.
+  4. Boat hut: a long boat shelter standing on the shore, a canoe beside it on the water.
+  5. Balloon hut: a round workshop with no roof, open to the sky, no balloon on it.
+  One door each, at ground level, in the middle of the front, no steps; a small blue banner, the only colour.
+  ```
+
+- **Check:** five plan sheets, clearly not medallions; no castle tower, cottage, sailing ship or basket balloon; the
+  balloon hut roofless.
+
+### `ui.icons.spells.1`
+- **Shows:** the first ten spells; a follow-up in the same conversation
+- **Prompt:**
+
+  ```
+  Same style, a new set of ten icons, a different frame for this family: each a diamond (a square standing on its point) of carved grey stone, the spell's effect drawn inside as a simple, bold picture, glowing. Magic only in these icons. Use the natural colours of each element; no flat blue, red, yellow or green fills, which are the tribes' colours. No people, no text, no real-world symbols.
+  1. Blast: a burst of force pushing outward in a ring.
+  2. Lightning: a jagged bolt striking the ground from a dark cloud.
+  3. Swarm: a cloud of tiny stinging insects.
+  4. Whirlwind: a tall twisting funnel of wind with debris.
+  5. Firestorm: burning stones falling from the sky.
+  6. Erosion: a piece of ground crumbling and sinking.
+  7. Swamp: a pool of dark bubbling mud.
+  8. Land bridge: a strip of land rising out of the water between two shores.
+  9. Flatten: rough ground pressed perfectly flat.
+  10. Earthquake: the ground splitting with a crack.
+  ```
+
+### `ui.icons.spells.2`
+- **Shows:** the other ten spells; a follow-up in the same conversation
+- **Prompt:**
+
+  ```
+  Same style and frame, ten more spell icons:
+  1. Volcano: a cone erupting with lava.
+  2. Angel of death: a dark winged spirit swooping down.
+  3. Hypnotism: concentric spiralling rings.
+  4. Invisibility: a figure's outline fading into air.
+  5. Convert: a hand of light turning a small figure toward it.
+  6. Shield: a glowing dome over a small figure.
+  7. Teleport: a figure vanishing in one ring of light and appearing in another.
+  8. Bloodlust: a fist surrounded by fierce red streaks.
+  9. Armageddon: the sky splitting with falling fire over the land.
+  10. Ghost army: pale translucent warriors marching.
+  ```
+
+- **Check (both spell sets):** diamonds, clearly not medallions or plan sheets; each spell distinct by shape; no flat
+  tribe-colour fills; no text.

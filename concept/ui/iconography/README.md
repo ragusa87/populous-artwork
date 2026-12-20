@@ -1,7 +1,11 @@
 # Iconography (UI, across universes)
 
 **Status:** exploration (2026-12-20). Icons for the build and training panels, not tied to one universe yet: the
-chosen universe will redraw them in its own style. Images: [gallery](generated/images/README.md).
+chosen universe will redraw them in its own style. Images: [gallery](generated/images/README.md). Prompts:
+[prompts/chatgpt.md](prompts/chatgpt.md).
+
+**Four families (owner, 2026-12-20):** units, training buildings, other buildings (hut, tower, campfire, boat and
+balloon huts), spells; each with its own frame (the table in the prompts file).
 
 ## Three families (owner, 2026-12-20; the third added with v02)
 
