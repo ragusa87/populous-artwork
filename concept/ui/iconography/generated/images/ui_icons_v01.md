@@ -27,7 +27,7 @@ building blueprint icons identify what can be constructed (Tower, House, Campfir
 - Pixel-art medallions in an earth frame: readable at small size.
 
 **Does not match:**
-- **A Christian cross** on the preacher: a real religious symbol.
+- **A Christian cross** on the preacher: a real religious symbol. *Correction (owner, 2026-12-20): the cross is fine; not a fault.*
 - **A fifth, unexplained portrait**: a bearded man with a crown of feathers, a spiral staff and a shield. If meant
   as the Shaman, it breaks her rules (young, feminine, half-mask); if a chief, the game has none.
 - **Tribe colours as backgrounds** (blue, red, yellow, green): they would say "owner", not "unit kind".

@@ -70,7 +70,7 @@ Since 2026-12-20 the training buildings also carry their unit's sign on their ba
 ([concept/ui/iconography/README.md](../concept/ui/iconography/README.md) "The unit signs"). Add after the list:
 
 ```
-Each training building's banner carries its unit's sign, in a lighter tone of the banner: an open eye on the spy training hut, a flame on the fire warrior training hut, an open hand with rays on the temple, a club crossed with a round shield on the warrior training hut. No other signs or symbols on any building.
+Each training building's banner carries its unit's sign, in a lighter tone of the banner: an open eye on the spy training hut, a flame on the fire warrior training hut, a cross on the temple, a club crossed with a round shield on the warrior training hut. No other signs or symbols on any building.
 ```
 
 ## References and attachments

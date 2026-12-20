@@ -104,7 +104,7 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 ### `j.buildings.symbols` (after `j.buildings.pyro-closed`, a follow-up in the same conversation)
 
   ```
-  Same image, change only the banners of the four training buildings: each blue banner carries its unit's sign, in a lighter tone of the banner: an open eye on the spy training hut, a flame on the fire warrior training hut, an open hand with rays on the temple, a club crossed with a round shield on the warrior training hut. No other signs on any building. Keep everything else.
+  Same image, change only the banners of the four training buildings: each blue banner carries its unit's sign, in a lighter tone of the banner: an open eye on the spy training hut, a flame on the fire warrior training hut, a cross on the temple, a club crossed with a round shield on the warrior training hut. No other signs on any building. Keep everything else.
   ```
 
 ### `j.people.add` (after the fixes, a follow-up in the same conversation)

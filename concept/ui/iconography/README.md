@@ -25,7 +25,7 @@ sign says what it trains. Proposed signs, invented, to confirm:
 |---|---|---|
 | Spy training hut | Spy | an open eye |
 | Fire warrior training hut | Fire Warrior | a flame |
-| Temple | Preacher | an open hand with rays (not a cross) |
+| Temple | Preacher | a cross (owner: a cross is fine) |
 | Warrior training hut | Warrior | a club crossed with a round shield |
 
 Buildings prompts ask for them (generation-pipeline.md "The full building list").
@@ -34,7 +34,8 @@ Buildings prompts ask for them (generation-pipeline.md "The full building list")
 
 - **The units follow gameplay-constraints.md "Units"**: the Fire Warrior with no weapon; the Shaman (if she gets an
   icon) young and feminine, half-mask with mouth and chin visible, upright feathers.
-- **No real-world religious or national symbols** (crosses, crescents and the like): the Preacher's sign is invented.
+- **The Preacher's sign is a cross** (owner, 2026-12-20: "a cross doesn't bother me"); no other religious or
+  national symbols.
 - **The tribe colours are not icon backgrounds**: blue, red, yellow and green say who owns something
   ([tribe-colour.md](../../../specifications/tribe-colour.md)). Icons use neutral grounds, or the player's own tribe
   colour on all of them at once, never one tribe colour per unit kind.

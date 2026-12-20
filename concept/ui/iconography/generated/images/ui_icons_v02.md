@@ -27,7 +27,7 @@ training building (where), construction blueprint (what can be built), all in ca
 - The unexplained fifth portrait of v01 is gone.
 
 **Does not match (still from v01, or new):**
-- **The cross** is now on two icons, the preacher and the temple: a real religious symbol.
+- **The cross** is now on two icons, the preacher and the temple: a real religious symbol. *Correction (owner, 2026-12-20): the cross is fine; not a fault.*
 - **Tribe colours as backgrounds**, now on the buildings too (blue, red, yellow, green).
 - **The temple is a church** (gable, cross, rays); **the spy's school a stone Gothic arch**.
 - **Crossed metal swords** on the warrior's hall, and the metal helmet: medieval, not tribal.
