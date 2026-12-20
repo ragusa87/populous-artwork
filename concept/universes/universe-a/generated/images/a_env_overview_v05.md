@@ -1,21 +1,26 @@
 # a_env_overview_v05.jpg
 
-- **Prompt id:** `a.env.overview` (text only, with the clay style preamble): v04's prompt edited by hand
+- **Prompt id:** none: a follow-up message in the same Nano Banana conversation as v04
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-20
 - **By:** to fill in
 - **Status:** candidate (the best Universe A scene so far)
-- **Parent:** none (text only, nothing attached)
-- **References given:** none
+- **Parent:** [a_env_overview_v04.jpg](a_env_overview_v04.md) (same conversation, v04's prompt still in its history)
+- **References given:** none attached; v04 was the conversation's last image
 - **Settings:** 1344 x 756 (16:9), JPEG as downloaded
 
 ## Prompt (exactly as sent)
 
-Not recorded word for word. It is [v04's prompt](a_env_overview_v04.md) with two edits by the owner: the large hut's
-yard wall removed and the temple's stepped platform removed (the open thatched pavilion on posts kept). It is
-**not** the corrected `a.env.overview.text` (that one asks for a round clay hall as the temple). Paste the exact text
-here if it differs.
+The owner's follow-up message, as they reported it (not kept word for word):
+
+```
+Edit the image: remove the fence and make all buildings accessible without stairs.
+```
+
+**What it did:** not an edit in place. The whole scene was redrawn with a new layout (the river now runs through the
+middle, buildings and people moved), from v04's prompt still in the conversation plus the two changes, and it added
+the Shaman that v04 had dropped. The two changes asked for were both made.
 
 ## Rationale / review
 

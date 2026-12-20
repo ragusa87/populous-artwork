@@ -10,7 +10,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [v02](../generated/images/a_env_overview_v02.md) | the all-in-one master board prompt, **v01 attached** "for style" | an edit of v01: nothing fixed; the spell a stream of liquid gold taller than the mesas |
 | [v03](../generated/images/a_env_overview_v03.md) | the text-only overview prompt, nothing attached | right gameplay (camera, tribe blue, 7 kinds, doors), but a **2D illustration**, not clay |
 | [v04](../generated/images/a_env_overview_v04.md) | v03 with the **clay preamble** | **clay diorama**: the style reference; Shaman missing, temple on steps, metal axes |
-| [v05](../generated/images/a_env_overview_v05.md) | v04 edited by hand: yard wall and temple steps removed | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
+| [v05](../generated/images/a_env_overview_v05.md) | a follow-up in v04's conversation: "edit the image, remove the fence, all buildings accessible without stairs" | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
 
 ## Lessons (kept in the prompts and specs)
 
@@ -28,6 +28,11 @@ outputs and their full prompts are in [../generated/images/](../generated/images
    blue", "small next to the huts", "no weapon of any kind" were all followed.
 7. **Our own designs can break our own rules** (v03, v04): the temple on a stepped platform came from the README,
    not from the model; fixed in all universes (temples stand on the ground).
+8. **A follow-up in the same conversation redraws the scene** (v05): asking to edit v04 in its own conversation gave
+   a new composition with both fixes and the missing Shaman, built from the earlier prompt still in the history. It
+   is not a pixel edit (unlike an attached image in a new conversation, v02): good for a fresh take with corrections,
+   useless for changing one thing while keeping the rest; record such a message as the prompt and the earlier image
+   as the parent.
 
 ## Still open (to check on the next try)
 
