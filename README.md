@@ -68,6 +68,7 @@ concept/
     generated/images/           Nano Banana outputs + sidecars
     generated/models/           Tripo3D outputs + sidecars
     board/                      the curated master board
+  ui/iconography/               unit and blueprint icons, across universes
   comparisons/                  cross-universe comparison (no winner)
   selected-direction/           empty until the decision is made
 production/                     locked until a direction is selected

@@ -1,0 +1,26 @@
+# Iconography (UI, across universes)
+
+**Status:** exploration (2026-12-20). Icons for the build and training panels, not tied to one universe yet: the
+chosen universe will redraw them in its own style. Images: [gallery](generated/images/README.md).
+
+## Two families (owner, 2026-12-20)
+
+- **Unit icons** say what a building trains: Spy, Fire Warrior (pyro), Preacher, Warrior. A portrait of the unit.
+- **Blueprint icons** say what can be built: a drawing of the building on a plan sheet. Tower, Hut, Campfire,
+  Balloon (hut), Boat (hut), and in time every building the player builds (the temple and the three training huts
+  included; [gameplay-constraints.md](../../../specifications/gameplay-constraints.md) "Buildings").
+
+The two families must be told apart at a glance (portrait versus plan sheet), and each icon within a family by its
+silhouette alone, at small size.
+
+## Rules
+
+- **The units follow gameplay-constraints.md "Units"**: the Fire Warrior with no weapon; the Shaman (if she gets an
+  icon) young and feminine, half-mask with mouth and chin visible, upright feathers.
+- **No real-world religious or national symbols** (crosses, crescents and the like): the Preacher's sign is invented.
+- **The tribe colours are not icon backgrounds**: blue, red, yellow and green say who owns something
+  ([tribe-colour.md](../../../specifications/tribe-colour.md)). Icons use neutral grounds, or the player's own tribe
+  colour on all of them at once, never one tribe colour per unit kind.
+- **Blueprints show our buildings, not real ones**: the balloon hut is roofless, the boat hut stands on land, the
+  tower has no battlements.
+- No magic in these icons; spell icons are a later, separate family.

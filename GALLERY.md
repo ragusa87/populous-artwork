@@ -4,7 +4,7 @@ Every image generated so far, by universe. Click an image for full size, its nam
 tool, review). Newest first in each universe. No direction is chosen yet; the owner's favourites so far are **J, then A, then C**
 ([comparison](concept/comparisons/comparison.md)).
 
-Jump to: [A — Sunfired Clay](#a--sunfired-clay) · [B — Mistwood](#b--mistwood) · [C — Reef Lacquer](#c--reef-lacquer) · [D — Windloom](#d--windloom) · [E — Mycelia](#e--mycelia) · [F — Hidepaint](#f--hidepaint) · [G — Snowdrift](#g--snowdrift) · [H — Cascade](#h--cascade) · [I — Starfallen](#i--starfallen) · [J — Paperfold](#j--paperfold)
+Jump to: [A — Sunfired Clay](#a--sunfired-clay) · [B — Mistwood](#b--mistwood) · [C — Reef Lacquer](#c--reef-lacquer) · [D — Windloom](#d--windloom) · [E — Mycelia](#e--mycelia) · [F — Hidepaint](#f--hidepaint) · [G — Snowdrift](#g--snowdrift) · [H — Cascade](#h--cascade) · [I — Starfallen](#i--starfallen) · [J — Paperfold](#j--paperfold) · [UI — Iconography](#ui--iconography)
 
 ## A — Sunfired Clay
 
@@ -153,5 +153,17 @@ A world made of folded and cut paper, like a pop-up book.
 <tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg"><img src="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.md"><b>j_buildings_j2_v01</b></a><br>J2 variant (paper buildings on a real terrain), not preferred: the owner prefers J's all-paper world; kept for its invented building shapes</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_v01.png"><img src="concept/universes/universe-j/generated/images/j_buildings_v01.png" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_v01.md"><b>j_buildings_v01</b></a><br>candidate</td>
+</tr>
+</table>
+
+## UI — Iconography
+
+Across universes: unit icons (what a building trains) and blueprint icons (what can be built).
+
+[direction and rules](concept/ui/iconography/README.md)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_v01.md"><b>ui_icons_v01</b></a><br>candidate for the idea (the two families); the details break several rules</td>
 </tr>
 </table>
