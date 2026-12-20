@@ -5,8 +5,8 @@ Outputs and prompts: [../generated/images/](../generated/images/), [chatgpt.md](
 | Version | Prompt | Result |
 |---|---|---|
 | [v01](../generated/images/h_env_overview_v01.png) | ChatGPT's own prompt (`h.env.overview.original`) | polished and lively, unusable: no tribe colour, stairs, palisades, glow everywhere |
-| [buildings v01](../generated/images/h_buildings_v01.md) | `h.buildings.short`: buildings and rules only | clear hut sizes, banners; vault and totems missing (not listed), temple steps, tower on legs, boat hut over water |
 | [v02](../generated/images/h_env_overview_v02.md) | `h.env.overview.gemini`, Nano Banana, new conversation | readable and on the owner's ideas (pool, tower, vegetation); several doors per building, steps at the temple |
+| [buildings v01](../generated/images/h_buildings_v01.md) | `h.buildings.short`: buildings and rules only | clear hut sizes, banners; vault and totems missing (not listed), temple steps, tower on legs, boat hut over water |
 
 ## Lessons
 
