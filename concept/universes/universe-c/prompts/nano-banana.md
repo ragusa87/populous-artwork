@@ -62,11 +62,25 @@ prompt was not recorded. Each is the owner's summary; paste the exact wording wh
 - **Result:** [c_env_overview_v03](../generated/images/c_env_overview_v03.md)
 - **Prompt (summary):** fix it by removing the stairs.
 
-#### Next fixes, one message each, in this order
-- `c.env.overview.fix-statues`: `Edit the image: remove the stone statue and the carved faces on the posts; keep everything else.`
-- `c.env.overview.fix-props`: `Edit the image: remove the baskets, the fruit, the pots, the straw bundles, the boulder and the hanging rack; keep everything else.`
-- `c.env.overview.fix-fences`: `Edit the image: remove all the fences; keep everything else.`
-- `c.env.overview.fix-pool`: `Edit the image: around the pool keep exactly eight grey standing stones, all facing it, with no glow, runes or torches; keep everything else.`
+#### `c.env.overview.cleanup`
+- **Result:** [c_env_overview_v04](../generated/images/c_env_overview_v04.md)
+- **Prompt (summary):** the four fixes proposed after v03, one message each, plus the people removed:
+
+  ```
+  Edit the image: remove the stone statue and the carved faces on the posts; keep everything else.
+  Edit the image: remove the baskets, the fruit, the pots, the straw bundles, the boulder and the hanging rack; keep everything else.
+  Edit the image: remove all the fences; keep everything else.
+  Edit the image: around the pool keep exactly eight grey standing stones, all facing it, with no glow, runes or torches; keep everything else.
+  ```
+
+  The flower garlands on the pool's stones were kept on purpose.
+
+#### Next additions, one message each, in this order
+- `c.env.overview.add-boat`: `Edit the image: add a boat hut on the sand next to the canoe, its floor on the ground, one door in the middle of its front, a blue banner; keep everything else.`
+- `c.env.overview.add-temple`: `Edit the image: add a temple, the largest building, on the open sand at the bottom left, its floor on the ground, one door in the middle of its front, no steps, blue marks like the huts; keep everything else.`
+- `c.env.overview.add-hall-tower`: `Edit the image: add a warrior hall and a guard tower, both standing on the ground with one door at ground level in the middle of the front, blue marks like the huts; keep everything else.`
+- `c.env.overview.add-vault-totems`: `Edit the image: add an ancient stone pyramid on the right, and four totems of stacked painted stones and shells with no faces, each on open ground; keep everything else.`
+- `c.env.overview.hut-sizes`: `Edit the image: make the huts three sizes: one small round leaf dome, two huts joined, three huts joined, each with exactly one door; keep everything else.`
 
 ## Step 1 — Palette and materials
 

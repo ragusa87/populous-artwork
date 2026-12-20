@@ -7,7 +7,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-20
 - **By:** to fill in
-- **Status:** candidate (the best C so far); the faults of v02 left are listed below, to fix one per message
+- **Status:** candidate (superseded by [v04](c_env_overview_v04.md))
 - **Parent:** [c_env_overview_v02](c_env_overview_v02.md) (same conversation)
 - **References given:** v02, through the conversation
 - **Settings:** 1344 x 756 (16:9), JPEG as downloaded
