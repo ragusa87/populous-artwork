@@ -45,6 +45,10 @@ Graphic tropical archipelago, flat colour and bold outlines, big-headed people, 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-c/generated/images/c_env_overview_v03.jpg"><img src="concept/universes/universe-c/generated/images/c_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-c/generated/images/c_env_overview_v03.md"><b>c_env_overview_v03</b></a><br>candidate (the best C so far)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-c/generated/images/c_env_overview_v02.jpg"><img src="concept/universes/universe-c/generated/images/c_env_overview_v02.jpg" width="440"></a><br><a href="concept/universes/universe-c/generated/images/c_env_overview_v02.md"><b>c_env_overview_v02</b></a><br>rejected (same faults as v01); kept for its reincarnation pool, its blue tribe marks and its ground grid</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-c/generated/images/c_env_overview_v01.jpg"><img src="concept/universes/universe-c/generated/images/c_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-c/generated/images/c_env_overview_v01.md"><b>c_env_overview_v01</b></a><br>rejected (breaks too many rules); kept for its style, which matches Universe C</td>
 </tr>
 </table>

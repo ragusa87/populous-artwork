@@ -49,6 +49,25 @@ reference for each subject.
 - **Check:** flat colour and outlines; no stilts, ladders or fences; one door each; blue only on banners; no tiki,
   moai or bonnet; no food, nets or pots; eight stones in a ring.
 
+### The v01 conversation (Gemini, 2026-12-20)
+
+Follow-ups sent in the conversation of [c_env_overview_v01](../generated/images/c_env_overview_v01.md), whose first
+prompt was not recorded. Each is the owner's summary; paste the exact wording when kept.
+
+#### `c.env.overview.variation`
+- **Result:** [c_env_overview_v02](../generated/images/c_env_overview_v02.md)
+- **Prompt (summary):** a variation with the reincarnation centre and tribe symbols on the buildings.
+
+#### `c.env.overview.fix-stairs`
+- **Result:** [c_env_overview_v03](../generated/images/c_env_overview_v03.md)
+- **Prompt (summary):** fix it by removing the stairs.
+
+#### Next fixes, one message each, in this order
+- `c.env.overview.fix-statues`: `Edit the image: remove the stone statue and the carved faces on the posts; keep everything else.`
+- `c.env.overview.fix-props`: `Edit the image: remove the baskets, the fruit, the pots, the straw bundles, the boulder and the hanging rack; keep everything else.`
+- `c.env.overview.fix-fences`: `Edit the image: remove all the fences; keep everything else.`
+- `c.env.overview.fix-pool`: `Edit the image: around the pool keep exactly eight grey standing stones, all facing it, with no glow, runes or torches; keep everything else.`
+
 ## Step 1 — Palette and materials
 
 Fixes the colours every later image follows, including the colours reserved for magic.
