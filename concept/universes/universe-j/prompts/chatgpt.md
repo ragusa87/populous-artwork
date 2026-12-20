@@ -39,6 +39,22 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   No example shapes are named on purpose (owner): a short list of shapes would make the buildings alike and leave
   them no identity. Windows are allowed.
 
+### `j.buildings.full`
+- **Shows:** J's all-paper world with every building, uniform and simple (the owner's choices after J2 v01); new
+  conversation, nothing attached; 16:9
+- **Prompt:**
+
+  ```
+  Isometric video game view, stylised 3D. Buildings only, no people. A world made entirely of folded and cut paper and card, like a pop-up book: paper hills with visible creases, trees with layered cut-paper crowns, a river and a sea of wavy pale paper strips, soft matte paper colours, crisp folded edges.
+  Buildings: three family huts of growing size (small, medium, large), a temple (the largest building, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut on the river bank with a short jetty and a paper boat, a balloon hut with a paper balloon tethered beside it, the vault of knowledge (an ancient paper pyramid), four totems of stacked folded paper with no faces, each with open ground around it, and a ring of exactly eight paper standing stones around an empty centre, all facing it.
+  Every building is folded from the same plain cream card: one colour and one material for all, simple folded forms with no painted details, each building its own distinct shape so it can be told apart from the others, invented, not copied from real architecture (no cottages, no columns, no castle battlements). Windows are allowed.
+  Rules for every building: it stands directly on the ground, no stairs, steps, platforms, legs or stilts; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; no fences; a blue paper banner on it, the only colour on the buildings, and no other blue anywhere. No mark or logo in the corners.
+  ```
+
+- **Check:** every building present (count them: 3 huts, temple, 3 training huts, tower, boat and balloon huts,
+  vault, 4 totems, 8 stones); all in one cream card; each its own shape, none real-world; one door each, no steps;
+  blue only on banners; no corner mark.
+
 ## J2 — paper buildings on a real terrain
 
 The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper
