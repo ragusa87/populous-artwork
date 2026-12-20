@@ -75,6 +75,20 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 
 - **Check:** no two buildings alike; each reads as its role; one pyramid; the rest of v02 kept.
 
+### `j.buildings.roles.fix` (next, follow-ups in v03's conversation, one message each)
+
+  ```
+  Same image, change only the temple: still the tallest and reaching upward, but not a church or cathedral: no spires and no pointed-arch windows; an invented folded paper shape. Keep everything else.
+  ```
+
+  ```
+  Same image, change only this: remove the low slanted house right of the centre, leave open grass there. Keep everything else.
+  ```
+
+  ```
+  Same image, change only the banners: put each building's blue banner in a different place that suits its shape (on the roof, a side, a pole, the top). Keep everything else.
+  ```
+
 ## J2 — paper buildings on a real terrain
 
 The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper

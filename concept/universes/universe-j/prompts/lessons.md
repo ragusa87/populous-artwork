@@ -7,6 +7,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 | [buildings v01](../generated/images/j_buildings_v01.md) | `j.buildings.short` in ChatGPT | a convincing paper world, boat hut on land; cottages and a Greek temple, faced totems, second doors |
 | [J2 buildings v01](../generated/images/j_buildings_j2_v01.md) | `j2.buildings.short` in ChatGPT | paper buildings on a real terrain read at once; invented folded shapes, one door each, faceless totems; twelve stones, a castle tower, a gabled boat hut |
 | [buildings v02](../generated/images/j_buildings_v02.md) | `j.buildings.full` in ChatGPT | every kind present and eight stones in a ring at last; the buildings are all alike (boxes, same windows and door), the vault twice |
+| [buildings v03](../generated/images/j_buildings_v03.md) | `j.buildings.roles` (follow-up) | each building its own identity from its role, one vault, the rest kept; the temple a Gothic cathedral, one extra building |
 
 ## Lessons
 
@@ -30,4 +31,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
    (its role), not from a short menu of shapes: `j.buildings.roles`.
 8. **The full list and "all facing it" got the count right** (v02): exactly eight stones in a ring, the first time
    in any universe. A long list can still double one item (two pyramids): count them.
+9. **Describing each building by its role gives it an identity** (v03): "low, wide and closed like a shield",
+   "folds rising like flames" came out as distinct, readable buildings in the same cream card. "Tallest, reaching
+   upward" alone gave a cathedral: name what to avoid for the temple.
 
