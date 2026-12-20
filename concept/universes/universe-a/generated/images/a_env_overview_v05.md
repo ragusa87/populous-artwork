@@ -1,5 +1,7 @@
 # a_env_overview_v05.jpg
 
+![a_env_overview_v05](a_env_overview_v05.jpg)
+
 - **Prompt id:** none: a follow-up message in the same Nano Banana conversation as v04
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

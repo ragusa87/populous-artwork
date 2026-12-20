@@ -1,5 +1,7 @@
 # i_buildings_v01.jpg
 
+![i_buildings_v01](i_buildings_v01.jpg)
+
 - **Prompt id:** `i.buildings.short` (text only, new conversation)
 - **Tool / model:** Nano Banana (Gemini; exact model to fill in)
 - **Plan / licence terms:** to fill in

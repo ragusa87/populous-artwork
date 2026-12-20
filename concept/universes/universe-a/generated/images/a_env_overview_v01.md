@@ -1,5 +1,7 @@
 # a_env_overview_v01.jpg
 
+![a_env_overview_v01](a_env_overview_v01.jpg)
+
 - **Prompt id:** `a.env.overview` (closest match: a village scene that also shows five unit kinds, four buildings
   and a spell)
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio? exact model)

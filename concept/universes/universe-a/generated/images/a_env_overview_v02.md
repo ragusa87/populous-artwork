@@ -1,5 +1,7 @@
 # a_env_overview_v02.jpg
 
+![a_env_overview_v02](a_env_overview_v02.jpg)
+
 - **Prompt id:** sent as `a.board.master` (the all-in-one board prompt, since removed); the result is an edit of
   `a_env_overview_v01.jpg`, so it is filed as `a.env.overview` v02
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)

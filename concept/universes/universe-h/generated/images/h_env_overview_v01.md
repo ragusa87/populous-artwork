@@ -1,5 +1,7 @@
 # h_env_overview_v01.png
 
+![h_env_overview_v01](h_env_overview_v01.png)
+
 - **Prompt id:** `h.env.overview.original`
 - **Tool / model:** ChatGPT image generation (exact model to fill in)
 - **Plan / licence terms:** to fill in (check OpenAI's terms for the plan used)

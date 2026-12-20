@@ -1,5 +1,7 @@
 # a_env_overview_v04.jpg
 
+![a_env_overview_v04](a_env_overview_v04.jpg)
+
 - **Prompt id:** `a.env.overview` (text only, with the clay style preamble)
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

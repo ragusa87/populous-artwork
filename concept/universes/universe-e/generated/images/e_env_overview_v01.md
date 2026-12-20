@@ -1,5 +1,7 @@
 # e_env_overview_v01.jpg
 
+![e_env_overview_v01](e_env_overview_v01.jpg)
+
 - **Prompt id:** none: the owner's brief "MYCELIA: Canopy & Tide", sent as a follow-up in Universe A's conversation
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

@@ -1,5 +1,7 @@
 # a_env_overview_v03.jpg
 
+![a_env_overview_v03](a_env_overview_v03.jpg)
+
 - **Prompt id:** `a.env.overview` (text-only version of the mixed scene, all decisions up to 2026-12-19 built in)
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

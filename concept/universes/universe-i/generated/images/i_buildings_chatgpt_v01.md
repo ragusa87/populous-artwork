@@ -1,5 +1,7 @@
 # i_buildings_chatgpt_v01.png
 
+![i_buildings_chatgpt_v01](i_buildings_chatgpt_v01.png)
+
 - **Prompt id:** `i.buildings.short` (text only, new conversation), sent to ChatGPT
 - **Tool / model:** ChatGPT image generation (exact model to fill in)
 - **Plan / licence terms:** to fill in

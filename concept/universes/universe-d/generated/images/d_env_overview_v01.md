@@ -1,5 +1,7 @@
 # d_env_overview_v01.jpg
 
+![d_env_overview_v01](d_env_overview_v01.jpg)
+
 - **Prompt id:** `d.env.overview.text` (text only, preamble and avoid list included)
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

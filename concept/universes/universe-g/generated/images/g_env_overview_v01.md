@@ -1,5 +1,7 @@
 # g_env_overview_v01.jpg
 
+![g_env_overview_v01](g_env_overview_v01.jpg)
+
 - **Prompt id:** `g.env.overview.short` (text only, new conversation)
 - **Tool / model:** to fill in (Nano Banana / Google AI Studio, exact model)
 - **Plan / licence terms:** to fill in

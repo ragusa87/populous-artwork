@@ -1,5 +1,7 @@
 # h_env_overview_v02.jpg
 
+![h_env_overview_v02](h_env_overview_v02.jpg)
+
 - **Prompt id:** `h.env.overview.gemini` (text only, new conversation)
 - **Tool / model:** Nano Banana (Gemini; exact model to fill in)
 - **Plan / licence terms:** to fill in

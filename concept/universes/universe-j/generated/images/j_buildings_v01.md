@@ -1,5 +1,7 @@
 # j_buildings_v01.png
 
+![j_buildings_v01](j_buildings_v01.png)
+
 - **Prompt id:** `j.buildings.short` (the Paperfold pitch), sent to ChatGPT (meant for Starfallen; kept for Paperfold)
 - **Tool / model:** ChatGPT image generation (exact model to fill in)
 - **Plan / licence terms:** to fill in

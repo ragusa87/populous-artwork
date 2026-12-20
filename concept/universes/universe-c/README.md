@@ -1,6 +1,6 @@
 # Universe C — Reef Lacquer
 
-**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/).
+**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md).
 Board: [board/](board/README.md).
 
 ## 1. Manifesto

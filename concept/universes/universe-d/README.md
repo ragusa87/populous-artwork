@@ -1,7 +1,7 @@
 # Universe D — Windloom
 
 **Status:** exploration. Not selected, not rejected. Added on 2026-12-19 by the owner's decision (a retro late-90s
-look), after A, B and C. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/). Board: [board/](board/README.md).
+look), after A, B and C. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## 1. Manifesto
 A high plateau where **the wind never stops**. The grass lies combed in one direction, the trees grow bent with flat
