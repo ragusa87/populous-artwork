@@ -8,7 +8,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **eight distinct visual universes** (A to H) side by side. **No direction is chosen yet.**
+We are exploring **nine distinct visual universes** (A to I), plus untried [pitches](concept/universes/pitches.md) side by side. **No direction is chosen yet.**
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
@@ -22,6 +22,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 | [F](concept/universes/universe-f/README.md) | Hidepaint | braided rivers, raw logs and stretched hides painted in four mineral pigments, colourful and near-isometric, glowing violet pigment magic |
 | [G](concept/universes/universe-g/README.md) | Snowdrift | a snowy valley, soft toy-like shapes, one short prompt as a test |
 | [H](concept/universes/universe-h/README.md) | Cascade | polished warm highlands of waterfalls and cliffs, a giant stone face, violet magic (started in ChatGPT) |
+| [I](concept/universes/universe-i/README.md) | Starfallen | an alien world: descendants of crashed space travellers build with salvage and alien stalk-trees |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
 

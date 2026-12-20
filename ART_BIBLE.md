@@ -25,6 +25,12 @@ chosen, in `concept/selected-direction/`, which then extends this file.
   buildings and wood stay legible on it.
 
 ## 3. The world
+**Owner's decision (2026-12-20):** universes may leave the earth: other worlds, other scales, other physics
+(Universe I onwards, [pitches](concept/universes/pitches.md)). For those, "ancient and tribal" and "no metal" below
+are relaxed (a forgotten-technology people may build with salvage), while sections 1, 2 and 4 and every rule of
+[gameplay-constraints.md](specifications/gameplay-constraints.md) still hold: wood from trees builds everything,
+the buildings and doors, the six units, the Shaman's mask and feathers, one tribe colour.
+
 - Ancient and tribal, but **invented** cultures. Do not copy the sacred dress, symbols or architecture of a real
   people; mix vocabulary from materials and function instead.
 - Buildings are primitive and practical: shelters someone built from local wood, earth, fibre and stone with
