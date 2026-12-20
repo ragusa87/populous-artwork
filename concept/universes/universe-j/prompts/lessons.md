@@ -5,9 +5,15 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 | Version | Prompt | Result |
 |---|---|---|
 | [buildings v01](../generated/images/j_buildings_v01.md) | `j.buildings.short` in ChatGPT | a convincing paper world, boat hut on land; cottages and a Greek temple, faced totems, second doors |
+| [J2 buildings v01](../generated/images/j_buildings_j2_v01.md) | `j2.buildings.short` in ChatGPT | paper buildings on a real terrain read at once; invented folded shapes, one door each, faceless totems; twelve stones, a castle tower, a gabled boat hut |
 
 ## Lessons
 
 1. **A new material keeps the old shapes** (v01): "folded from paper" gave paper cottages and a paper Greek temple.
    Describe invented shapes for the buildings (fans, pleats, domes), not only their material.
 2. Lessons from I apply: say "a ring around an empty centre" for the stones; ChatGPT keeps the boat hut on land.
+3. **Naming the invented shape for each building works** (J2 v01): every building given a shape (dome, fan, pleated
+   dome, pyramid) came out invented; the two left without one (the tower's top, the boat hut) came out as a castle
+   tower and a gabled house. Give every building its shape.
+4. **The stone count still fails** (J2 v01): "exactly eight ... in a ring" gave about twelve in an oval, as in every
+   universe. Fix it in a follow-up, alone.

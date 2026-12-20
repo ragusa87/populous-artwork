@@ -12,3 +12,4 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|
 | <a href="j_buildings_v01.png"><img src="j_buildings_v01.png" width="320"></a> | [j_buildings_v01](j_buildings_v01.md) | candidate | `j.buildings.short` (the Paperfold pitch), sent to ChatGPT (meant for Starfallen; kept for Paperfold) |
+| <a href="j_buildings_j2_v01.jpg"><img src="j_buildings_j2_v01.jpg" width="320"></a> | [j_buildings_j2_v01](j_buildings_j2_v01.md) | candidate (the best J so far: the J2 variant works) | `j2.buildings.short` (ChatGPT) |

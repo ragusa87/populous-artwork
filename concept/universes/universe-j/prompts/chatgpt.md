@@ -42,3 +42,17 @@ ground and layout.
 - **Check:** the terrain not paper (no creases or paper strips on land or water); every building paper, folded, no
   cottages, columns or windows; one door each; faceless totems; eight stones in a ring; blue only on banners.
 
+### `j2.buildings.fix` (next, follow-ups in J2 v01's conversation, one message each)
+
+  ```
+  Same image, change only this: the guard tower with a plain folded top, no battlements. Keep everything else.
+  ```
+
+  ```
+  Same image, change only this: the boat hut as a folded paper shape like the homes, not a house with a gabled roof. Keep everything else.
+  ```
+
+  ```
+  Same image, change only this: exactly eight standing stones, no more, in a circle around an empty centre. Keep everything else.
+  ```
+
