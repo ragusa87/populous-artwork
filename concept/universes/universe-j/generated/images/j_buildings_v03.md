@@ -31,8 +31,13 @@
 - Kept from v02: the paper world, one cream card for all, four faceless totems, **eight stones in a ring**, one door
   each at ground level, blue only on the banners and water.
 
+**Owner's choice:** the temple's pointed shape is liked and kept (its spires read as a Gothic cathedral; to watch,
+not to fix).
+
 **Does not match:**
-- **The temple reads as a Gothic cathedral**: spires and pointed-arch windows.
+- **The balloon hut has no room for the balloon**: in the game the balloon vehicle appears on top of the building
+  (gameplay-constraints.md "Buildings"); here a balloon is built into a narrow frame on a small drum, with no clear
+  top for it (owner).
 - **One building is unaccounted for**: the low slanted house right of centre, a second spy-like hut or an extra.
 - **The banners are still in the same place** on every front, a sameness left from v02.
 - 3:2, not 16:9.

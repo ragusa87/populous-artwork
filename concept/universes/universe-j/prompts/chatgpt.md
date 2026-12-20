@@ -75,10 +75,10 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 
 - **Check:** no two buildings alike; each reads as its role; one pyramid; the rest of v02 kept.
 
-### `j.buildings.roles.fix` (next, follow-ups in v03's conversation, one message each)
+### `j.buildings.roles.fix` (next, follow-ups in v03's conversation, one message each; the temple's pointed shape is kept, owner)
 
   ```
-  Same image, change only the temple: still the tallest and reaching upward, but not a church or cathedral: no spires and no pointed-arch windows; an invented folded paper shape. Keep everything else.
+  Same image, change only the balloon hut: no balloon on it; give it a wide, flat, empty top (a broad folded cradle or ring) where a whole balloon can land and sit later. Keep its door at ground level in the middle of the front, and keep everything else.
   ```
 
   ```

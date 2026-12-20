@@ -41,6 +41,10 @@ Gameplay buildings: Hut (three sizes: it grows by itself), Warrior Training Hut,
 Training Hut, Spy Training Hut, Guard Tower, Boat Hut, Balloon Hut. Also present in the game: walls/gates, prison,
 reconversion site (lower priority).
 
+**Balloon Hut (owner, 2026-12-20):** the balloon it makes is a separate vehicle that appears **on top of the
+building**. Its design leaves a wide, clear top (a flat roof, a cradle or a ring) for a whole balloon to sit on, and
+the building alone shows no balloon, or one only as decoration that does not take that room.
+
 Also buildings, placed by the level and never built from wood: the **Vault of Knowledge** (the pyramid; the Shaman
 goes in) and the **Totems**, the Stone Head being one of their looks (people pray around them). Their function and
 states: [landmarks.md](landmarks.md).

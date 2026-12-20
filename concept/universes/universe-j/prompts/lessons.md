@@ -33,5 +33,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
    in any universe. A long list can still double one item (two pyramids): count them.
 9. **Describing each building by its role gives it an identity** (v03): "low, wide and closed like a shield",
    "folds rising like flames" came out as distinct, readable buildings in the same cream card. "Tallest, reaching
-   upward" alone gave a cathedral: name what to avoid for the temple.
+   upward" gave a pointed, cathedral-like temple, which the owner likes.
+10. **Draw the building for its gameplay, not with its vehicle** (owner, v03): the balloon appears on top of the
+    balloon hut in the game, so the building needs a wide clear top, not a balloon of its own on a narrow frame.
 
