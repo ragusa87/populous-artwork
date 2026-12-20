@@ -14,6 +14,22 @@ Four families, told apart by their frame:
 | Other buildings | what can be built (no unit trained) | a square plan sheet on parchment |
 | Spells | what the Shaman casts | a diamond (a square on its point) of carved stone |
 
+### `ui.icons.short`
+- **Shows:** every icon in one image, the shortest prompt (owner); new conversation, nothing attached; 3:2
+- **Prompt:**
+
+  ```
+  Game icons for a tribal strategy game, same style, on a plain background, readable at small size.
+  Units: brave, warrior, fire warrior, preacher, spy, shaman.
+  Buildings that train a unit: warrior hut, fire warrior hut, temple (preacher), spy hut.
+  Other buildings: hut, guard tower, campfire, boat hut, balloon hut.
+  Spells: blast, lightning, swarm, whirlwind, firestorm, erosion, swamp, land bridge, flatten, earthquake, volcano, angel of death, hypnotism, invisibility, convert, shield, teleport, bloodlust, armageddon, ghost army.
+  Each unit has its own symbol, and the building that trains it shows the same symbol.
+  ```
+
+- **Check:** every item present; each trained unit and its building share one symbol; then fix details one per
+  message (the per-family prompts below hold the rules).
+
 ### `ui.icons.units`
 - **Shows:** the six units the player commands; new conversation, nothing attached; 3:2
 - **Prompt:**
