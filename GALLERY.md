@@ -41,9 +41,13 @@ Cool rainforest highlands, tall lean people, carved timber and antler, pale spir
 
 Graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic.
 
-[direction](concept/universes/universe-c/README.md) · [prompts](concept/universes/universe-c/prompts/nano-banana.md) · [3D inputs](concept/universes/universe-c/prompts/tripo3d.md)
+[direction](concept/universes/universe-c/README.md) · [prompts](concept/universes/universe-c/prompts/nano-banana.md) · [lessons](concept/universes/universe-c/prompts/lessons.md) · [3D inputs](concept/universes/universe-c/prompts/tripo3d.md)
 
-_No images yet._
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-c/generated/images/c_env_overview_v01.jpg"><img src="concept/universes/universe-c/generated/images/c_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-c/generated/images/c_env_overview_v01.md"><b>c_env_overview_v01</b></a><br>rejected (breaks too many rules); kept for its style, which matches Universe C</td>
+</tr>
+</table>
 
 ## D — Windloom
 

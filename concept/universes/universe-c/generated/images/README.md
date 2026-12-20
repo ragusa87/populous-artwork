@@ -7,4 +7,8 @@ version whose sidecar names its parent.
 
 ## Gallery
 
-No images yet.
+Sorted by name. Click an image for full size, its name for the sidecar (prompt and review).
+
+| Image | Sidecar | Status | Prompt |
+|---|---|---|---|
+| <a href="c_env_overview_v01.jpg"><img src="c_env_overview_v01.jpg" width="320"></a> | [c_env_overview_v01](c_env_overview_v01.md) | rejected (breaks too many rules); kept for its style, which matches Universe C | not recorded |

@@ -29,6 +29,26 @@ Original concept art for an original tribal god game. Bold graphic style: flat c
 Avoid: ladders, raised doors, buildings on stilts or legs, magenta or pink, Polynesian, Maori or Hawaiian tattoos, tiki carvings, moai statues, real sacred designs, cute or childish tone, thin outlines, gradients and glows on buildings, realistic textures, metal, photorealism, logos, text, watermarks, any existing game's characters or style, weapons in the fire warrior's hands, a full-face mask on the shaman, gold coins, food stores, stone blocks as resources.
 ```
 
+## Short start (2026-12-20)
+
+The way of working since G and H ([generation-pipeline.md](../../../../specifications/generation-pipeline.md) "Short
+prompts"): buildings and their rules first, people later in the same conversation. The steps below stay the
+reference for each subject.
+
+### `c.buildings.short`
+- **Shows:** the buildings alone and their hard rules; new conversation, nothing attached; 16:9
+- **Prompt:**
+
+  ```
+  Video game view from high above, graphic style: flat colours, thick dark outlines, two-tone shading. Buildings only, no people. An invented tribal village on a tropical island: white sand, a turquoise lagoon, palms, black volcanic rocks.
+  Buildings: three family huts of growing size (one round leaf dome, two joined, three joined), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the sand with a short jetty and a canoe, the vault of knowledge (an ancient stone pyramid), four totems each with open ground around it (stacks of painted stones and shells, no carved faces), and a ring of exactly eight standing stones around an empty centre.
+  Rules for every building: it stands directly on the sand, its floor on the ground: no stilts, legs, decks, ladders or steps; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; no fences; a blue banner on it, and no other blue except the water.
+  Avoid: tiki or moai statues, Polynesian or Hawaiian carvings, feather war bonnets, food, fruit, fish, nets, pots and baskets.
+  ```
+
+- **Check:** flat colour and outlines; no stilts, ladders or fences; one door each; blue only on banners; no tiki,
+  moai or bonnet; no food, nets or pots; eight stones in a ring.
+
 ## Step 1 — Palette and materials
 
 Fixes the colours every later image follows, including the colours reserved for magic.
