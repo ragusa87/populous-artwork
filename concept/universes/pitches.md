@@ -3,7 +3,7 @@
 Owner's direction (2026-12-20): worlds unlike the earth, other scales, other physics ([ART_BIBLE](../../ART_BIBLE.md)
 section 3). Each pitch keeps the game's rules; its first prompt is **buildings only** (people added later in the same
 conversation, [generation-pipeline.md](../../specifications/generation-pipeline.md) "Short prompts"). A pitch becomes
-a universe folder (next free letter) when its first image is filed. Tried: Starfallen = [Universe I](universe-i/README.md).
+a universe folder (next free letter) when its first image is filed. Tried: Starfallen = [Universe I](universe-i/README.md), Paperfold = [Universe J](universe-j/README.md).
 
 ## Sky Isles
 Weak gravity: a village on a floating island, a sea of clouds as its water, boats sail on clouds, trees curl upward.

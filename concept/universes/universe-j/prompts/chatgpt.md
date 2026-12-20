@@ -1,0 +1,25 @@
+# Universe J — Paperfold: prompts (ChatGPT, Nano Banana)
+
+The direction: [../README.md](../README.md). Short prompts, buildings first, then iterate in the **same conversation**
+one change per message ([generation-pipeline.md](../../../../specifications/generation-pipeline.md) "Short prompts").
+
+### `j.buildings.short`
+- **Shows:** the buildings alone and their hard rules; new conversation, nothing attached; 16:9
+- **Prompt:**
+
+  ```
+  Isometric video game view, stylised 3D. Buildings only, no people. A world made entirely of folded and cut paper and card, like a pop-up book: paper hills with visible creases, trees with layered cut-paper crowns, a river of wavy pale paper strips, soft matte paper colours, crisp folded edges.
+  Buildings, all folded from paper and card: three family homes of growing size (small, medium, large), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the river bank with a short jetty and a folded paper boat, the vault of knowledge (an ancient paper pyramid), four totems each with open ground around it, and a sacred site ringed by exactly eight standing stones.
+  Rules for every building: it stands directly on the ground, no stairs, steps, platforms, legs or stilts; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; a blue banner on it, and no other blue anywhere.
+  ```
+
+### `j.buildings.fix`
+- **Shows:** v01's fixes, as a follow-up in its ChatGPT conversation
+- **Prompt:**
+
+  ```
+  Same village, new version with these changes only: no real-world buildings: the homes as small folded paper domes and fans in three growing sizes, not cottages with windows; the temple a tall pleated paper fan-dome, not a Greek temple with columns; every building with exactly one door; the four totems as stacks of folded paper shapes, no carved faces; exactly eight standing stones in a ring around an empty centre, all facing it; no mark or logo in the corners. Keep the paper look, the river, the boat hut and everything else.
+  ```
+
+- **Check:** invented paper shapes, no cottages or columns; one door each; faceless totems; eight stones in a ring;
+  no corner mark.

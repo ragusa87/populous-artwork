@@ -8,7 +8,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **nine distinct visual universes** (A to I), plus untried [pitches](concept/universes/pitches.md) side by side. **No direction is chosen yet.**
+We are exploring **ten distinct visual universes** (A to J), plus untried [pitches](concept/universes/pitches.md) side by side. **No direction is chosen yet.**
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
@@ -23,6 +23,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 | [G](concept/universes/universe-g/README.md) | Snowdrift | a snowy valley, soft toy-like shapes, one short prompt as a test |
 | [H](concept/universes/universe-h/README.md) | Cascade | polished warm highlands of waterfalls and cliffs, a giant stone face, violet magic (started in ChatGPT) |
 | [I](concept/universes/universe-i/README.md) | Starfallen | an alien world: descendants of crashed space travellers build with salvage and alien stalk-trees |
+| [J](concept/universes/universe-j/README.md) | Paperfold | a world made of folded and cut paper, like a pop-up book |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
 
