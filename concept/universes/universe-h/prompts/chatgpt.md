@@ -95,3 +95,30 @@ Send each prompt in a **new conversation**, nothing attached.
   ```
 
 - **Check:** one door per building; round huts in three sizes; no step at any door; eight stones; the rest as v02.
+
+### `h.buildings.short`
+- **Shows:** the buildings alone and their hard rules, nothing else: the start of an iteration in one Gemini
+  conversation (owner's approach, 2026-12-20). People come later, as follow-ups in the same conversation.
+- **Tool:** Nano Banana (Gemini), new conversation
+- **Aspect / size:** 16:9, largest offered
+- **Attach:** none
+- **Prompt:**
+
+  ```
+  Isometric video game view of a tribal village, stylised 3D. Buildings only, no people.
+
+  Buildings: three family huts of growing size (small, medium, large), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the river bank, and a sacred pool ringed by exactly eight standing stones.
+
+  Rules for every building:
+  - it stands directly on flat ground: no stairs, no steps, no platform, no stilts;
+  - exactly one door, at ground level, in the middle of its front wall;
+  - open ground in front of the door, nothing blocking it;
+  - a blue banner on it, and no other blue;
+  - built from wood, nothing metal.
+
+  Setting: a green clearing by a turquoise river, trees around it.
+  ```
+
+- **Then:** iterate in the same conversation, one change per message ("make the huts round", "add the people:
+  ..."), and file each result with that message as its prompt and the previous image as its parent.
+- **Check:** each rule on each building; hut sizes read as one home growing; eight stones.

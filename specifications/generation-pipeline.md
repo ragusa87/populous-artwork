@@ -46,6 +46,14 @@ images: the style preamble, the palette with HEX values, and approved images tha
 A step's outputs are approved (sidecar `status: selected`) before the next step starts. All universes go
 through the same steps in the same order, so they are compared on equal terms.
 
+## Short prompts and iterating in one conversation (2026-12-20)
+Universes G and H showed that a short prompt keeps the gameplay rules better than a long one: the rules get lost among
+long material descriptions. The owner's way of working from there: start a new conversation with a short prompt that
+lists only the subjects and their hard rules (doors, no stairs, tribe colour), then iterate **in the same
+conversation**, one change per message, adding the people later. Each message is filed as its image's prompt and the
+previous image as its parent. A follow-up redraws the whole image and usually keeps its layout: good for refining,
+not for changing a single detail.
+
 ## References and attachments
 
 Nano Banana treats an attached image as the picture to **edit**, not as a style example. So each prompt entry has an
