@@ -61,7 +61,7 @@ Balloon Hut, and did not say the temple trains the preachers ([gameplay-constrai
 "Buildings"). Every buildings prompt from now on lists them all, with this wording or close to it:
 
 ```
-three family huts of growing size (small, medium, large), a temple (the largest building, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut by the water with a boat, a balloon hut with a balloon, the vault of knowledge (an ancient pyramid), four totems each with open ground around it, and a ring of exactly eight standing stones around an empty centre
+three family huts of growing size (small, medium, large), a temple (the largest building, where preachers train), a warrior training hut, a fire warrior training hut, a spy training hut, a guard tower, a boat hut by the water with a boat, a roofless balloon hut open to the sky, the vault of knowledge (an ancient pyramid), four totems each with open ground around it, and a ring of exactly eight standing stones around an empty centre
 ```
 
 Prompts already sent stay as they were sent; a follow-up adds the missing buildings.

@@ -205,7 +205,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a balloon hut: a shell workshop dome on the ground with a timber frame behind it holding a balloon made of a dried puffball skin with flat-blue felt panels, a flat-blue felt band around the wall and a flat-blue banner on top, dark windows that do not glow. One door at ground level, in the middle of the front wall, framed in dull amber resin with a felt curtain, open ground in front of it, no steps. Show front, three-quarter and top views.
+  Building design sheet for a balloon hut: a round shell workshop on the ground with no roof, open to the sky, a balloon made of a dried puffball skin with flat-blue felt panels being made inside it, ready to rise out through the open top, a flat-blue felt band around the wall and a flat-blue banner on its rim, dark windows that do not glow. One door at ground level, in the middle of the front wall, framed in dull amber resin with a felt curtain, open ground in front of it, no steps. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.

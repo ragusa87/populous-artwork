@@ -205,7 +205,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a balloon hut: a hide workshop dome on the ground with a raw-log frame behind it holding a balloon of stitched painted hides with flat-blue panels, a big flat-blue dyed hide banner on a pole on the roof and a flat-blue band around the wall; all other paint in chalk white, charcoal, ochre and malachite. One door at ground level, in the middle of the front wall, open ground in front of it, no steps. Show front, three-quarter and top views.
+  Building design sheet for a balloon hut: a round hide workshop on the ground with no roof, open to the sky, a balloon of stitched painted hides with flat-blue panels being made inside it, ready to rise out through the open top, a big flat-blue dyed hide banner on a pole at its rim and a flat-blue band around the wall; all other paint in chalk white, charcoal, ochre and malachite. One door at ground level, in the middle of the front wall, open ground in front of it, no steps. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; painted only in white, charcoal, ochre and malachite besides its blue banner and band; one ground-level door in the middle of the front wall; function guessable.

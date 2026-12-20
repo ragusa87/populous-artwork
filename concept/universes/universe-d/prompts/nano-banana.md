@@ -205,7 +205,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a balloon hut, as low-polygon faceted game models with small chunky-pixel textures: a round woven workshop on the ground with a timber gantry behind it holding a stitched sailcloth balloon with flat-blue panels and long streamers, a flat-blue band on the workshop. One door at ground level, in the middle of the front wall, with open ground in front of it; the guy ropes run only from the sides and back. Show front, three-quarter and top views.
+  Building design sheet for a balloon hut, as low-polygon faceted game models with small chunky-pixel textures: a round woven workshop on the ground with no roof, open to the sky, a stitched sailcloth balloon with flat-blue panels and long streamers being made inside it, ready to rise out through the open top, a flat-blue band on the workshop. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.

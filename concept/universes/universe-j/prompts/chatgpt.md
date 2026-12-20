@@ -68,7 +68,7 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   - the spy training hut: narrow, half hidden, slanted and secretive, few windows;
   - the guard tower: tall and slim with a lookout at the top;
   - the boat hut: long and open toward the water, like an upturned hull;
-  - the balloon hut: an open frame or ring holding its balloon above;
+  - the balloon hut: an open frame or ring holding its balloon above (sent as is; since v04 the balloon hut is roofless, open to the sky);
   - only one vault of knowledge, the paper pyramid: remove the second pyramid.
   Keep one door each at ground level in the middle of the front, the banners, the totems, the eight stones and everything else.
   ```
@@ -89,7 +89,13 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   Same image, change only the banners: put each building's blue banner in a different place that suits its shape (on the roof, a side, a pole, the top). Keep everything else.
   ```
 
-### `j.people.add` (next, a follow-up in v04's conversation)
+### `j.buildings.balloon-open` (next, a follow-up in v04's conversation, before the people)
+
+  ```
+  Same image, change only the balloon hut: no roof at all, a round folded paper workshop open to the sky, its inside visible from above, empty; keep its door at ground level in the middle of the front. Keep everything else.
+  ```
+
+### `j.people.add` (after the balloon hut, a follow-up in v04's conversation)
 - **Shows:** the people added to the finished buildings board
 - **Prompt:**
 

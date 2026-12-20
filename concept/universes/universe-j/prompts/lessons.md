@@ -36,5 +36,6 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
    "folds rising like flames" came out as distinct, readable buildings in the same cream card. "Tallest, reaching
    upward" gave a pointed, cathedral-like temple, which the owner likes.
 10. **Draw the building for its gameplay, not with its vehicle** (owner, v03): the balloon appears on top of the
-    balloon hut in the game, so the building needs a wide clear top, not a balloon of its own on a narrow frame.
+    balloon hut in the game, so the building needs a clear top, not a balloon of its own on a narrow frame. Then
+    (owner, after v04): the balloon hut has **no roof**, so the balloon rises out of it with no trapdoor to animate.
 

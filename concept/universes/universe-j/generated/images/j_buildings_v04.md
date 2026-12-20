@@ -20,8 +20,9 @@ messages were sent one by one or together is not recorded).
 ## Rationale / review
 
 **Fixed from v03:**
-- **The balloon hut** is a folded drum with a wide, flat, empty rimmed top where the balloon can land
-  (gameplay-constraints.md "Buildings").
+- **The balloon hut** is a folded drum with a wide, empty rimmed top. Since the owner's decision after v04 the
+  balloon hut is **roofless** (gameplay-constraints.md "Buildings"): the rim reads as open, but whether the top is
+  open or a flat roof is unclear; say "no roof, open to the sky" in the next fix.
 - **The extra slanted house is gone**, leaving open grass.
 - **The banners vary**: a flag on the temple's spire, banners on the huts' roofs, on the tower's side, on the
   warrior hut's roof.
