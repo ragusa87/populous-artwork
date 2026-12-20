@@ -3,7 +3,7 @@
 **Status:** exploration. Not selected, not rejected. Added on 2026-12-20 at the owner's request for a **simpler,
 shorter prompt** with fewer material details: a test of whether a short prompt keeps the gameplay rules better than
 the long ones. The direction is written as briefly as the prompt; the step prompts are written only if G goes on.
-Prompts: [prompts/](prompts/). Outputs: [generated/](generated/). Board: [board/](board/README.md).
+Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## 1. Manifesto
 A tribe wintering in a snowy valley of dark pines and a half-frozen lake. Soft rounded toy-like shapes, bright winter

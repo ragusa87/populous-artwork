@@ -2,7 +2,7 @@
 
 **Status:** exploration. Not selected, not rejected. The first universe off the earth, after the owner's decision of
 2026-12-20 ([ART_BIBLE](../../../ART_BIBLE.md) section 3; other pitches: [../pitches.md](../pitches.md)). Short, like
-G and H. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/). Board: [board/](board/README.md).
+G and H. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## 1. Manifesto
 Centuries ago a ship of space travellers crashed on an alien world. Their descendants have forgotten its technology:

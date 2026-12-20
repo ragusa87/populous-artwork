@@ -2,7 +2,7 @@
 
 **Status:** exploration. Not selected, not rejected. From the pitches ([../pitches.md](../pitches.md)), after the
 owner's decision of 2026-12-20 to leave the earth ([ART_BIBLE](../../../ART_BIBLE.md) section 3). Short, like G to I.
-Prompts: [prompts/](prompts/). Outputs: [generated/](generated/). Board: [board/](board/README.md).
+Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## 1. Manifesto
 A world made entirely of folded and cut paper and card, like a pop-up book: creased hills, layered cut-paper trees

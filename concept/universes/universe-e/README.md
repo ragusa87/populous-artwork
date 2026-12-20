@@ -2,7 +2,7 @@
 
 **Status:** exploration. Not selected, not rejected. Added on 2026-12-20 from the owner's brief "MYCELIA: Canopy &
 Tide" (working title), adapted below to the repository's fixed rules. Prompts: [prompts/](prompts/). Outputs:
-[generated/](generated/). Board: [board/](board/README.md).
+[generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## From the owner's brief (what was kept, what was adapted)
 

@@ -1,6 +1,8 @@
 <!-- Copy next to the output as <same-stem>.md and fill every field. -->
 # <file name>
 
+![<stem>](<file name>)
+
 - **Prompt id:** `<universe>.<category>.<subject>[.<variant>]`
 - **Tool / model:** e.g. Google AI Studio, <exact image model name> | Tripo3D web, <model version>
 - **Plan / licence terms:** e.g. free tier, paid plan (see specifications/generation-pipeline.md "Licence check")

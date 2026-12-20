@@ -7,7 +7,7 @@ version whose sidecar names its parent.
 
 ## Gallery
 
-Oldest first. Click an image for full size, its name for the sidecar (prompt and review).
+Sorted by name. Click an image for full size, its name for the sidecar (prompt and review).
 
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|

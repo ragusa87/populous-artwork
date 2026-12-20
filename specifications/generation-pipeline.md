@@ -82,6 +82,8 @@ concept/universes/universe-<x>/
 production/{models,textures,animations,vfx}/   locked until a direction is selected
 ```
 
+Every filed image is shown: embedded at the top of its sidecar (`![stem](file)`) and listed in its universe's
+`generated/images/README.md` gallery (thumbnail, sidecar, status, prompt id), in the same commit as the image.
 Raw outputs are never edited in place: an edited image is a new file whose sidecar names its parent. Rejected
 outputs may stay (they document the exploration) but are marked `status: rejected` in their sidecar.
 

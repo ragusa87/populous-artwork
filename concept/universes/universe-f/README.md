@@ -2,7 +2,7 @@
 
 **Status:** exploration. Not selected, not rejected. Added on 2026-12-20 from the owner's request: "totally
 different, more isometric, colourful, with raw tribal materials". Prompts: [prompts/](prompts/). Outputs:
-[generated/](generated/). Board: [board/](board/README.md).
+[generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## 1. Manifesto
 A sunny land of **braided rivers**: wide shallow turquoise water splitting around pale gravel bars, flower meadows,

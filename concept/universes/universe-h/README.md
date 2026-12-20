@@ -2,7 +2,7 @@
 
 **Status:** exploration. Not selected, not rejected. Added on 2026-12-20 from an image the owner made with ChatGPT
 (prompt kept in [prompts/chatgpt.md](prompts/chatgpt.md)). Written short, like Universe G; the step prompts come only
-if H goes on. Outputs: [generated/](generated/). Board: [board/](board/README.md).
+if H goes on. Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md). Board: [board/](board/README.md).
 
 ## Owner's review of v01 (2026-12-20)
 Nothing in v01 is usable as is, but kept as ideas: **the reincarnation site as a magical water pool**, **the
