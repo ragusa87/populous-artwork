@@ -158,12 +158,14 @@ A world made of folded and cut paper, like a pop-up book.
 
 ## UI — Iconography
 
-Across universes: unit icons (what a building trains) and blueprint icons (what can be built).
+Across universes: unit icons (who is trained), training building icons (where) and blueprint icons (what can be
+built).
 
 [direction and rules](concept/ui/iconography/README.md)
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_v02.png"><img src="concept/ui/iconography/generated/images/ui_icons_v02.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_v02.md"><b>ui_icons_v02</b></a><br>candidate for the three families; the details still break the rules</td>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_v01.md"><b>ui_icons_v01</b></a><br>candidate for the idea (the two families); the details break several rules</td>
 </tr>
 </table>

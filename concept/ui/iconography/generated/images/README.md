@@ -9,3 +9,4 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|
 | <a href="ui_icons_v01.png"><img src="ui_icons_v01.png" width="320"></a> | [ui_icons_v01](ui_icons_v01.md) | candidate for the idea (the two families); the details break several rules | not recorded |
+| <a href="ui_icons_v02.png"><img src="ui_icons_v02.png" width="320"></a> | [ui_icons_v02](ui_icons_v02.md) | candidate for the three families; the details still break the rules | not recorded (follow-up) |

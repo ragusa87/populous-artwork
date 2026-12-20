@@ -3,15 +3,17 @@
 **Status:** exploration (2026-12-20). Icons for the build and training panels, not tied to one universe yet: the
 chosen universe will redraw them in its own style. Images: [gallery](generated/images/README.md).
 
-## Two families (owner, 2026-12-20)
+## Three families (owner, 2026-12-20; the third added with v02)
 
 - **Unit icons** say what a building trains: Spy, Fire Warrior (pyro), Preacher, Warrior. A portrait of the unit.
+- **Training building icons** say where a unit is trained: the building's silhouette carrying its unit's sign (the
+  spy's eye, the fire warrior's flame, the preacher's sign, the warrior's sign), so each pair reads together.
 - **Blueprint icons** say what can be built: a drawing of the building on a plan sheet. Tower, Hut, Campfire,
   Balloon (hut), Boat (hut), and in time every building the player builds (the temple and the three training huts
   included; [gameplay-constraints.md](../../../specifications/gameplay-constraints.md) "Buildings").
 
-The two families must be told apart at a glance (portrait versus plan sheet), and each icon within a family by its
-silhouette alone, at small size.
+The families must be told apart at a glance (portrait, building, plan sheet), and each icon within a family by its
+silhouette alone, at small size. Open: whether a training building's icon also serves as its blueprint.
 
 ## Rules
 
