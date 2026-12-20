@@ -5,7 +5,7 @@
 - **Plan / licence terms:** to fill in (check OpenAI's terms for the plan used)
 - **Date:** 2026-12-20
 - **By:** to fill in
-- **Status:** candidate (the idea that started Universe H; not on our rules)
+- **Status:** rejected as an image (owner: nothing usable as is); kept for its ideas: the pool, the vegetation, the tower and the huts
 - **Parent:** none
 - **References given:** none known
 - **Settings:** 1672 x 941, PNG as downloaded

@@ -1,4 +1,4 @@
-# Universe H — Cascade: ChatGPT prompts
+# Universe H — Cascade: prompts (ChatGPT and Nano Banana)
 
 The direction these prompts serve: [../README.md](../README.md). H started from ChatGPT's image generation, not Nano
 Banana: record the tool and model in each sidecar. One short prompt, as in Universe G (its lessons:
@@ -53,3 +53,34 @@ Send each prompt in a **new conversation**, nothing attached.
 - **Check:** blue the only tribe colour, on every person and building; no stairs, platforms or palisades; the
   Shaman's half-mask; the stone face plain; one spell and nothing else glowing; the interface shows only wood and
   mana; small people still readable among the detail.
+
+### `h.env.overview.gemini`
+- **Shows:** the variation after the owner's v01 review (2026-12-20): kept the vegetation, the tower, the huts and the
+  reincarnation site as a pool; every other building in the huts' style; no interface
+- **Tool:** Nano Banana (Gemini), new conversation
+- **Aspect / size:** 16:9, largest offered
+- **Attach:** none
+- **Prompt:** complete as below
+
+  ```
+  A polished stylised 3D strategy game scene with painterly textures, seen from high above at about 50 degrees, warm late-afternoon light. Not a flat painting. No interface, no text.
+
+  A tribal village in lush tropical highlands: green hills, a winding turquoise river, a waterfall over rocky cliffs, palms and broad trees, dense undergrowth of big-leaved plants and ferns in many greens with a few orange and purple flowers. Calm open ground around the buildings, so the small people stand out.
+
+  Buildings in one style: wooden walls and thick thatched roofs on low stone footings flush with the ground. Each has one door at ground level in the middle of its front, open ground in front of it, and a blue banner. No stairs, no platforms, no fences or palisades.
+  - three family huts of growing size: one hut, two joined, three joined;
+  - a tall guard tower of timber posts on a solid stone base, a thatched roof on top, its door at its foot;
+  - a warrior hall: a long thatched hall;
+  - a temple: a big round thatched hall, the largest building.
+
+  The tribe's sacred place, in a clearing: a round pool of clear turquoise water with a faint violet shimmer, ringed by eight standing stones facing it.
+
+  Small readable people, every one of them wearing something bright blue: workers cutting trees and carrying logs, a broad warrior with a club and a shield, a fire warrior with a flame above each open hand and no weapon, a preacher in a long robe, a hooded spy, and the shaman, a young woman with a half-mask that leaves her mouth and chin visible and upright feathers above her head.
+
+  No spell. Nothing glows except the faint shimmer of the pool.
+
+  Avoid: red, orange or yellow banners or clothing, war bonnets, a full-face mask, glowing runes, portals, torches, stairs, palisades, spiked or monumental buildings, metal weapons, text, logos, any existing game's style.
+  ```
+
+- **Check:** the pool ringed by eight stones, a faint shimmer only; tower and huts like v01's; temple and hall in the
+  same style, no spikes or steps; blue on every person and banner; nothing else glows.
