@@ -22,6 +22,10 @@
 paper models; in J, where the whole world is paper, the paper reads as the world's matter and looks more real.
 Keep J's all-paper world; reuse J2's invented shapes (domes, fans, pleated temple) in J.
 
+**What the owner found interesting:** the buildings are **uniform in colour and material** (one cream card) and
+**very simple shapes**. Worth exploring: they read at a glance, the tribe colour is the only accent and stands out,
+and they are easy to model, texture and recolour per tribe.
+
 
 **Works:**
 - **The J2 idea reads at once**: a normal rendered terrain (grass, earth, rock, sand, river, sea, trees) with

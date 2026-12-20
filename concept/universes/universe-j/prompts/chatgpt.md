@@ -24,6 +24,17 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
 - **Check:** invented paper shapes, no cottages or columns; one door each; faceless totems; eight stones in a ring;
   no corner mark.
 
+### `j.buildings.simple`
+- **Shows:** J's paper world with uniform, simple buildings (the quality the owner liked in J2 v01); a follow-up in
+  J v01's conversation, after or instead of `j.buildings.fix`
+- **Prompt:**
+
+  ```
+  Same paper world, change only the buildings: every building folded from the same plain cream card, one colour and one material for all, very simple shapes (domes, fans, pyramids, a plain tower), no painted details, no windows, exactly one door each at ground level in the middle of the front. The only colour on the buildings is a blue paper banner. Keep the paper terrain, the river and everything else.
+  ```
+
+- **Check:** all buildings one colour and material; simple shapes; blue only on banners; the paper terrain kept.
+
 ## J2 — paper buildings on a real terrain
 
 The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper

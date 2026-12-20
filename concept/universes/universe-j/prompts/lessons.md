@@ -20,3 +20,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 5. **Paper looks right when the whole world is paper** (owner, J2 v01): paper buildings on a realistic terrain read
    as models placed on a map; in J's all-paper world they read as the world itself. Keep the terrain and the
    buildings in the same material language.
+6. **One material, one colour, simple shapes** (owner, J2 v01): the J2 buildings were all the same cream card in
+   plain folded forms, and that was their strength: readable, the tribe blue the only accent, simple to model and
+   recolour. To try in J: `j.buildings.simple`.
+

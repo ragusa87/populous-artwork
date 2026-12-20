@@ -37,7 +37,8 @@ The six kinds, to come: folded or cut-paper people; the Shaman with a half-mask 
 To invent in folded forms (v01 made paper cottages and a Greek temple): homes as folded domes and fans in three
 growing sizes, a pleated fan-dome temple, a solid folded tower (door at its foot), a paper pyramid vault (v01's is
 right), the boat hut on the bank (v01's is right). Doors centred at ground level, one each. Totems: stacks of folded
-shapes, no faces.
+shapes, no faces. To explore (owner, after J2 v01): every building in **one plain card of one colour**,
+in **simple folded shapes**, the tribe blue the only accent.
 
 ## 8. Magic
 To design.

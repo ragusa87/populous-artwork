@@ -31,3 +31,11 @@ Isometric video game view, stylised 3D. Buildings only, no people. A world made 
 Buildings, all folded from paper and card: three family homes of growing size (small, medium, large), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the river bank with a short jetty and a folded paper boat, the vault of knowledge (an ancient paper pyramid), four totems each with open ground around it, and a sacred site ringed by exactly eight standing stones.
 Rules for every building: it stands directly on the ground, no stairs, steps, platforms, legs or stilts; exactly one door, at ground level, in the middle of its front wall, open ground in front of it; a blue banner on it, and no other blue anywhere.
 ```
+
+## Idea across universes: one material, simple shapes (2026-12-20)
+
+Not a universe but a property any of them could take, seen in [J2 v01](universe-j/generated/images/j_buildings_j2_v01.md):
+all buildings in **one material and one colour**, in **very simple shapes**. They read at a glance, the tribe colour
+is the only accent and stands out, and they are simple to model, texture and recolour per tribe. First try: J
+(`j.buildings.simple`).
+
