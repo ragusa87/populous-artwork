@@ -8,7 +8,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **five distinct visual universes** (A, B, C, D, E) side by side. **No direction is chosen yet.**
+We are exploring **six distinct visual universes** (A to F) side by side. **No direction is chosen yet.**
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
@@ -19,6 +19,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 | [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic |
 | [D](concept/universes/universe-d/README.md) | Windloom | retro late-90s low-poly with pixel textures, a windswept plateau of wind-weavers, rotors and streamers, magic that stops the wind |
 | [E](concept/universes/universe-e/README.md) | Mycelia | a sunken cavern open to the sky, homes grown from fungus shells over timber, dim glow only on terrain plants, magic that wakes the mycelium |
+| [F](concept/universes/universe-f/README.md) | Hidepaint | braided rivers, raw logs and stretched hides painted in four mineral pigments, colourful and near-isometric, glowing violet pigment magic |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
 
