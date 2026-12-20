@@ -13,4 +13,8 @@ Outputs: [../generated/images/](../generated/images/); prompts: [gemini.md](gemi
 2. **Alien colours still compete with the tribes** (v01): "blue-green grass" took the blue tribe's place. Choose the
    terrain hue away from blue, red, yellow and green, low in saturation (`i.buildings.fix`: pale silver-green).
 3. **"Stylised 3D" alone gives a drawing** (v01, as before): say "a 3D render".
-4. **The boat hut lands on posts over water in every universe**: always say "its floor on land".
+4. **The boat hut lands on posts over water** (Gemini, every universe): always say "its floor on land". ChatGPT
+   put it on land with the same prompt (both tries, and the Paperfold image).
+5. **Same prompt, different tools, different strengths** (v01 vs chatgpt v01): ChatGPT followed the door and boat-hut
+   rules better here; Gemini gave a stranger world. Try a new prompt in both when it matters.
+6. **"Standing stones" become rows** (chatgpt v01, v02): say "a ring around an empty centre, all facing it".

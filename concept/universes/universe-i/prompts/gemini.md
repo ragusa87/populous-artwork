@@ -1,4 +1,4 @@
-# Universe I — Starfallen: prompts (Nano Banana / Gemini)
+# Universe I — Starfallen: prompts (Nano Banana / Gemini, and ChatGPT)
 
 The direction: [../README.md](../README.md). Short prompts, buildings first, then iterate in the **same conversation**
 one change per message ([generation-pipeline.md](../../../../specifications/generation-pipeline.md) "Short prompts").
@@ -22,3 +22,11 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   ```
 
 - **Check:** a 3D render; grass not blue; one door per building; boat hut floor on land; no carved faces; eight stones.
+
+### `i.buildings.chatgpt.fix`
+- **Shows:** `i_buildings_chatgpt_v01`'s fixes, as a follow-up in its ChatGPT conversation
+- **Prompt:**
+
+  ```
+  Same village, new version with these changes only: the alien grass pale silver-green, not blue-green, so the blue banners stand out; the vault of knowledge an ancient alien stone pyramid with faint carved glyphs, clearly older than the salvaged huts; exactly eight standing stones in a ring around an empty centre, all facing the centre. Keep everything else.
+  ```
