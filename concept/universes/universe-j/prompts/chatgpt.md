@@ -89,6 +89,17 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   Same image, change only the banners: put each building's blue banner in a different place that suits its shape (on the roof, a side, a pole, the top). Keep everything else.
   ```
 
+### `j.people.add` (next, a follow-up in v04's conversation)
+- **Shows:** the people added to the finished buildings board
+- **Prompt:**
+
+  ```
+  Same image, add people folded from paper, in the same cream card, adult proportions: about twelve braves, some carrying cut paper logs; one warrior with a folded shield; one fire warrior with empty hands and a paper flame between them, no weapon; one preacher in a long robe, arms open; one spy, slim and hooded; and the shaman: a young woman, the tallest and most distinctive, with a half-mask over her eyes and nose that leaves her mouth and chin visible, and tall upright paper feathers. Each of these wears a blue paper sash, their only blue. Add three wild people with no blue at the edge of the forest. No food, no tools but the logs, no other weapons. Keep the buildings and everything else.
+  ```
+
+- **Check:** six kinds told apart by silhouette; the shaman young, feminine, half-mask (mouth and chin visible),
+  upright feathers; blue sash on everyone but the wild people; the fire warrior unarmed; buildings unchanged.
+
 ## J2 — paper buildings on a real terrain
 
 The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper

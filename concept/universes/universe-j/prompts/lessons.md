@@ -8,6 +8,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 | [J2 buildings v01](../generated/images/j_buildings_j2_v01.md) | `j2.buildings.short` in ChatGPT | paper buildings on a real terrain read at once; invented folded shapes, one door each, faceless totems; twelve stones, a castle tower, a gabled boat hut |
 | [buildings v02](../generated/images/j_buildings_v02.md) | `j.buildings.full` in ChatGPT | every kind present and eight stones in a ring at last; the buildings are all alike (boxes, same windows and door), the vault twice |
 | [buildings v03](../generated/images/j_buildings_v03.md) | `j.buildings.roles` (follow-up) | each building its own identity from its role, one vault, the rest kept; the temple a Gothic cathedral, one extra building |
+| [buildings v04](../generated/images/j_buildings_v04.md) | `j.buildings.roles.fix` (follow-ups) | balloon hut with a clear top, the extra house gone, banners varied; nothing else moved: the buildings board is done |
 
 ## Lessons
 

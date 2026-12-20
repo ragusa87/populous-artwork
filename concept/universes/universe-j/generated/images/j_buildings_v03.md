@@ -7,7 +7,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-20
 - **By:** to fill in
-- **Status:** candidate (the best J so far; owner: "better")
+- **Status:** candidate (superseded by [v04](j_buildings_v04.md))
 - **Parent:** [j_buildings_v02](j_buildings_v02.md) (same conversation)
 - **References given:** v02, through the conversation
 - **Settings:** 1536 x 1024 (3:2), PNG as downloaded
