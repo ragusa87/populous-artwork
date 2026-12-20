@@ -165,7 +165,7 @@ built).
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v01.md"><b>ui_icons_short_v01</b></a><br>candidate (the best so far): complete, each unit's symbol on its building</td>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v01.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v01.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v01.md"><b>ui_icons_short_v01</b></a><br>candidate for its symbols; too detailed (owner wants flat, two colours)</td>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v02.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v02.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v02.md"><b>ui_icons_short_v02</b></a><br>rejected (three training buildings missing)</td>
 </tr>
 <tr>

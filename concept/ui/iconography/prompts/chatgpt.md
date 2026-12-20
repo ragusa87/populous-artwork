@@ -14,6 +14,22 @@ Four families, told apart by their frame:
 | Other buildings | what can be built (no unit trained) | a square plan sheet on parchment |
 | Spells | what the Shaman casts | a diamond (a square on its point) of carved stone |
 
+### `ui.icons.flat`
+- **Shows:** every icon, flat in two colours (owner, after short v01); new conversation, nothing attached; 3:2
+- **Prompt:**
+
+  ```
+  Flat game icons in two colours only: a cream symbol on a dark brown shape, the same two colours for every icon. Bold simple silhouettes, no shading, no gradient, no texture, no border decoration, no text. Readable at very small size.
+  Units, in circles: brave, warrior, fire warrior, preacher, spy, shaman.
+  Buildings that train a unit, in circles: warrior hut, fire warrior hut, temple (preacher), spy hut.
+  Other buildings, in squares: hut, guard tower, campfire, boat hut, balloon hut.
+  Spells, in diamonds: blast, lightning, swarm, whirlwind, firestorm, erosion, swamp, land bridge, flatten, earthquake, volcano, angel of death, hypnotism, invisibility, convert, shield, teleport, bloodlust, armageddon, ghost army.
+  Each unit has its own symbol, and the building that trains it shows the same symbol.
+  ```
+
+- **Check:** two colours only, flat; every item present; each trained unit and its building share one symbol;
+  circles, squares and diamonds as listed.
+
 ### `ui.icons.short`
 - **Shows:** every icon in one image, the shortest prompt (owner); new conversation, nothing attached; 3:2
 - **Prompt:**
@@ -30,7 +46,7 @@ Four families, told apart by their frame:
 - **Check:** every item present; each trained unit and its building share one symbol; then fix details one per
   message (the per-family prompts below hold the rules).
 
-### `ui.icons.short.fix` (next, follow-ups in short v01's conversation, one message each)
+### `ui.icons.short.fix` (not sent: the owner chose flat two-colour icons, `ui.icons.flat`)
 
   ```
   Same icons, change only the backgrounds: one neutral warm grey behind every icon, no blue, red, yellow, green or purple.

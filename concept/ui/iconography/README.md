@@ -7,6 +7,13 @@ chosen universe will redraw them in its own style. Images: [gallery](generated/i
 **Four families (owner, 2026-12-20):** units, training buildings, other buildings (hut, tower, campfire, boat and
 balloon huts), spells; each with its own frame (the table in the prompts file).
 
+## Style: flat, two colours (owner, 2026-12-20)
+
+After short v01: the medallions have too much detail and too many visuals. Icons are **flat, in two colours**: one
+light symbol on one dark ground, the same two colours for every icon, bold silhouettes, no shading, texture,
+gradient or ornament. Families are told apart by the outline of the ground (circle, square, diamond), not by
+decoration. The tribe colour is not one of the two.
+
 ## Three families (owner, 2026-12-20; the third added with v02)
 
 - **Unit icons** say what a building trains: Spy, Fire Warrior (pyro), Preacher, Warrior. A portrait of the unit.

@@ -7,7 +7,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-20
 - **By:** to fill in
-- **Status:** candidate (the best iconography so far: complete, and each unit's symbol on its building)
+- **Status:** candidate for its symbols and pairing; too detailed (owner: flat, two colours)
 - **Parent:** none known
 - **References given:** none known
 - **Settings:** 1536 x 1024 (3:2), PNG as downloaded
@@ -17,6 +17,10 @@
 `ui.icons.short`, as written in the prompt file.
 
 ## Rationale / review
+
+**Owner's verdict:** too much detail and too many visuals; icons should be flat, in two colours
+([../../README.md](../../README.md) "Style"). Kept for its symbols and the unit-and-building pairing.
+
 
 **Works:**
 - **All 35 icons**, grouped under four headings: units, training buildings, other buildings, spells.
