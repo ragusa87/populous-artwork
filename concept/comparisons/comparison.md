@@ -6,6 +6,10 @@ through the same steps with the same tool and model (generation-pipeline.md "Ord
 `<x>.unit.lineup`, the mixed scene `<x>.env.overview`, then the assembled master board). Scores are left
 blank on purpose until then.
 
+**Owner's favourites (2026-12-20), from the images so far:** 1. [J — Paperfold](../universes/universe-j/README.md),
+2. [A — Sunfired Clay](../universes/universe-a/README.md), 3. [C — Reef Lacquer](../universes/universe-c/README.md).
+A preference, not a decision: these three go first through the remaining steps.
+
 | | A — Sunfired Clay | B — Mistwood | C — Reef Lacquer | D — Windloom | E — Mycelia | F — Hidepaint | G — Snowdrift | H — Cascade | I — Starfallen | J — Paperfold |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Look | warm, rounded clay and thatch, hand-sculpted | cool, angular timber and slate, painterly | flat colour, thick outlines, cel-shaded | late-90s low-poly, faceted, chunky pixel textures, dithered palette | matte miniature diorama, fungus shells over timber, dim terrain glow | colourful diorama of raw logs and painted hides, near-isometric | snowy valley, soft toy-like shapes (short prompt) | polished painterly 3D, warm highlands, waterfalls | alien world, salvage on stalk-tree frames | folded and cut paper, pop-up book |

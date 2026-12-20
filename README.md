@@ -10,7 +10,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **ten distinct visual universes** (A to J), plus untried [pitches](concept/universes/pitches.md) side by side. **No direction is chosen yet.**
+We are exploring **ten distinct visual universes** (A to J), plus untried [pitches](concept/universes/pitches.md) side by side. **No direction is chosen yet**; the owner's favourites so far are J, then A, then C.
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 

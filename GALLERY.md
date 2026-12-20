@@ -1,7 +1,8 @@
 # Gallery
 
 Every image generated so far, by universe. Click an image for full size, its name for how it was made (prompt,
-tool, review). Newest first in each universe. No direction is chosen yet ([comparison](concept/comparisons/comparison.md)).
+tool, review). Newest first in each universe. No direction is chosen yet; the owner's favourites so far are **J, then A, then C**
+([comparison](concept/comparisons/comparison.md)).
 
 Jump to: [A — Sunfired Clay](#a--sunfired-clay) · [B — Mistwood](#b--mistwood) · [C — Reef Lacquer](#c--reef-lacquer) · [D — Windloom](#d--windloom) · [E — Mycelia](#e--mycelia) · [F — Hidepaint](#f--hidepaint) · [G — Snowdrift](#g--snowdrift) · [H — Cascade](#h--cascade) · [I — Starfallen](#i--starfallen) · [J — Paperfold](#j--paperfold)
 
