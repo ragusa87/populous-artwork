@@ -41,6 +41,12 @@ sign says what it trains. Proposed signs, invented, to confirm:
 
 Buildings prompts ask for them (generation-pipeline.md "The full building list").
 
+## Sheets (2026-12-20)
+
+One image cannot hold every family: after six tries the training buildings were always folded into the other
+buildings' row (short v02 to v06). One sheet per family, in the same conversation: units, training buildings,
+other buildings, spells (20, in one sheet or two).
+
 ## Rules
 
 - **The units follow gameplay-constraints.md "Units"**: the Fire Warrior with no weapon; the Shaman (if she gets an

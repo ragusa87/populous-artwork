@@ -57,7 +57,7 @@ Four families, told apart by their frame:
   Same two-colour icons, only add back what is missing: the warrior unit (crossed axes); the four buildings that train a unit, each a building showing the same symbol as its unit (warrior hut: crossed axes, fire warrior hut: torch, temple: ankh, spy hut: Eye of Horus); the flatten spell (rough ground pressed flat). Ghost army as a row of pale marching figures, not an angel. One symbol per unit: the spy is the Eye of Horus only.
   ```
 
-### `ui.icons.short.training-sheet` (next, a follow-up in the same conversation)
+### `ui.icons.short.training-sheet` (next, after short v06: one separate sheet per family, in the same conversation)
 
 The conversation keeps its layout and does not add a row (v04): ask for the missing icons as a **separate sheet**.
 
@@ -66,7 +66,7 @@ The conversation keeps its layout and does not add a row (v04): ask for the miss
   ```
 
   ```
-  Now a separate small sheet in the same style: the missing and replaced spells: flatten (rough ground pressed flat), earthquake (the ground splitting), ghost army (a row of pale marching figures, no wings or halo), teleport (a figure between two rings, no spiral).
+  Now a separate small sheet in the same style: three ground spells that must not look alike: erosion (a hillside crumbling away), earthquake (the ground split by one deep crack), flatten (bumpy ground pressed into a flat line). And ghost army: several translucent armed warriors, no wings, halo or flames.
   ```
 
 ### `ui.icons.short.fix` (not sent: the owner chose flat two-colour icons, `ui.icons.flat`)

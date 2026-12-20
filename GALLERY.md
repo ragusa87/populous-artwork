@@ -165,6 +165,10 @@ built).
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v06.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v06.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v06.md"><b>ui_icons_short_v06</b></a><br>candidate (the best flat sheet: 20 spells); training buildings still missing</td>
+<td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v05.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v05.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v05.md"><b>ui_icons_short_v05</b></a><br>rejected (training buildings still missing); a step</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v04.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v04.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v04.md"><b>ui_icons_short_v04</b></a><br>candidate for the units row and the style; training buildings still missing</td>
 <td width="50%" valign="top"><a href="concept/ui/iconography/generated/images/ui_icons_short_v03.png"><img src="concept/ui/iconography/generated/images/ui_icons_short_v03.png" width="440"></a><br><a href="concept/ui/iconography/generated/images/ui_icons_short_v03.md"><b>ui_icons_short_v03</b></a><br>candidate for the style (flat, two colours); icons missing</td>
 </tr>
