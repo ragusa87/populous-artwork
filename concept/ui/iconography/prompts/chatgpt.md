@@ -15,7 +15,8 @@ Four families, told apart by their frame:
 | Spells | what the Shaman casts | a diamond (a square on its point) of carved stone |
 
 ### `ui.icons.flat`
-- **Shows:** every icon, flat in two colours (owner, after short v01); new conversation, nothing attached; 3:2
+- **Shows:** every icon, flat in two colours (owner, after short v01); new conversation, nothing attached; 3:2.
+  **Not sent:** the owner asked for the two-colour change in the existing conversation instead (short v03)
 - **Prompt:**
 
   ```
@@ -45,6 +46,16 @@ Four families, told apart by their frame:
 
 - **Check:** every item present; each trained unit and its building share one symbol; then fix details one per
   message (the per-family prompts below hold the rules).
+
+### `ui.icons.short.two-colour`
+- **Result:** [ui_icons_short_v03](../generated/images/ui_icons_short_v03.md)
+- **Prompt (summary):** a follow-up asking only for two colours.
+
+### `ui.icons.short.restore` (next, a follow-up in the same conversation)
+
+  ```
+  Same two-colour icons, only add back what is missing: the warrior unit (crossed axes); the four buildings that train a unit, each a building showing the same symbol as its unit (warrior hut: crossed axes, fire warrior hut: torch, temple: ankh, spy hut: Eye of Horus); the flatten spell (rough ground pressed flat). Ghost army as a row of pale marching figures, not an angel. One symbol per unit: the spy is the Eye of Horus only.
+  ```
 
 ### `ui.icons.short.fix` (not sent: the owner chose flat two-colour icons, `ui.icons.flat`)
 
