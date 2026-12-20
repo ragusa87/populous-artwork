@@ -15,6 +15,21 @@ chosen universe will redraw them in its own style. Images: [gallery](generated/i
 The families must be told apart at a glance (portrait, building, plan sheet), and each icon within a family by its
 silhouette alone, at small size. Open: whether a training building's icon also serves as its blueprint.
 
+## The unit signs, shared with the buildings (2026-12-20)
+
+Each training building carries its unit's sign in the world too, so the building on the map, its icon and the unit's
+icon all match (owner). The sign sits **on the building's tribe banner**: the banner's colour says who owns it, the
+sign says what it trains. Proposed signs, invented, to confirm:
+
+| Building | Unit | Sign |
+|---|---|---|
+| Spy training hut | Spy | an open eye |
+| Fire warrior training hut | Fire Warrior | a flame |
+| Temple | Preacher | an open hand with rays (not a cross) |
+| Warrior training hut | Warrior | a club crossed with a round shield |
+
+Buildings prompts ask for them (generation-pipeline.md "The full building list").
+
 ## Rules
 
 - **The units follow gameplay-constraints.md "Units"**: the Fire Warrior with no weapon; the Shaman (if she gets an
