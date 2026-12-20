@@ -35,7 +35,9 @@ Rules for every building: it stands directly on the ground, no stairs, steps, pl
 ## Idea across universes: one material, simple shapes (2026-12-20)
 
 Not a universe but a property any of them could take, seen in [J2 v01](universe-j/generated/images/j_buildings_j2_v01.md):
-all buildings in **one material and one colour**, in **very simple shapes**. They read at a glance, the tribe colour
-is the only accent and stands out, and they are simple to model, texture and recolour per tribe. First try: J
+all buildings in **one material and one colour**, in **simple forms**. They read at a glance, the tribe colour
+is the only accent and stands out, and they are simple to model, texture and recolour per tribe. Each building
+still needs its own shape and identity (the training buildings included), so prompts don't list a few example
+shapes; windows are allowed. First try: J
 (`j.buildings.simple`).
 

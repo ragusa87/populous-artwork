@@ -38,7 +38,8 @@ To invent in folded forms (v01 made paper cottages and a Greek temple): homes as
 growing sizes, a pleated fan-dome temple, a solid folded tower (door at its foot), a paper pyramid vault (v01's is
 right), the boat hut on the bank (v01's is right). Doors centred at ground level, one each. Totems: stacks of folded
 shapes, no faces. To explore (owner, after J2 v01): every building in **one plain card of one colour**,
-in **simple folded shapes**, the tribe blue the only accent.
+in **simple folded forms**, the tribe blue the only accent, yet each building with **its own shape and identity**
+(the training buildings included); windows allowed.
 
 ## 8. Magic
 To design.
@@ -47,7 +48,7 @@ To design.
 To design (cut-paper panels).
 
 ## 10. Avoid
-Real-world buildings in paper (cottages with windows, columns); carved-face totems; second doors; watermarks.
+Real-world buildings in paper (cottages, columns); carved-face totems; second doors; watermarks.
 
 ## Tribe colour
 The blue card banner on every building; for people, to fix with the units ([specifications/tribe-colour.md](../../../specifications/tribe-colour.md)).
