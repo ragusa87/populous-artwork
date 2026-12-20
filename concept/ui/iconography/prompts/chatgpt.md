@@ -30,6 +30,24 @@ Four families, told apart by their frame:
 - **Check:** every item present; each trained unit and its building share one symbol; then fix details one per
   message (the per-family prompts below hold the rules).
 
+### `ui.icons.short.fix` (next, follow-ups in short v01's conversation, one message each)
+
+  ```
+  Same icons, change only the backgrounds: one neutral warm grey behind every icon, no blue, red, yellow, green or purple.
+  ```
+
+  ```
+  Same icons, change only the four training buildings: each a different building shape that suits its unit (warrior: low and heavy; fire warrior: rising like flames; temple: tall and pointed; spy: narrow and slanted), each keeping its symbol.
+  ```
+
+  ```
+  Same icons, change only these: guard tower a plain wooden tower with a lookout, no battlements; boat hut a long shelter on the shore with a canoe beside it; balloon hut a round workshop with no roof and no balloon.
+  ```
+
+  ```
+  Same icons, change only these spells: flatten, rough ground pressed flat, no machine; land bridge, a strip of land rising out of the water, no stone bridge; convert, a hand of light turning a small figure toward it, no arrows; shield, a glowing dome over a figure, no metal shield; teleport, a figure between two rings of light, no spiral.
+  ```
+
 ### `ui.icons.units`
 - **Shows:** the six units the player commands; new conversation, nothing attached; 3:2
 - **Prompt:**
