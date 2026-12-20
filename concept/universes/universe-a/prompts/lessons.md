@@ -10,6 +10,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [v02](../generated/images/a_env_overview_v02.md) | the all-in-one master board prompt, **v01 attached** "for style" | an edit of v01: nothing fixed; the spell a stream of liquid gold taller than the mesas |
 | [v03](../generated/images/a_env_overview_v03.md) | the text-only overview prompt, nothing attached | right gameplay (camera, tribe blue, 7 kinds, doors), but a **2D illustration**, not clay |
 | [v04](../generated/images/a_env_overview_v04.md) | v03 with the **clay preamble** | **clay diorama**: the style reference; Shaman missing, temple on steps, metal axes |
+| [v05](../generated/images/a_env_overview_v05.md) | v04 edited by hand: yard wall and temple steps removed | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
 
 ## Lessons (kept in the prompts and specs)
 
@@ -30,12 +31,16 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 
 ## Still open (to check on the next try)
 
-- **The Shaman**: missing in v04, bonnet-like feathers in v01-v03. Next: her own turnaround,
-  `a.unit.shaman.turnaround`, nothing attached.
-- **Temple** on the ground, round clay hall (fixed in the prompts, not yet generated).
-- **Stone axes** on wooden hafts for braves (in the avoid list and README).
-- **No wall or fence in front of doors** (v04's large hut yard).
-- **Boat hut** on land: right in v04, wrong in v03: keep checking.
+- **Shaman's colours**: v05's mask and staff stone are turquoise, which section 3 reserves for magic. To decide:
+  keep turquoise on her alone (an exception written in the README) or change the mask to bone cream with blue
+  painted lines and the stone to plain river jade. Her feather fan must stand above the head, not frame the face like
+  a real headdress.
+- **Temple**: the README's round clay hall has not been generated yet (v05 used v04's pavilion, without steps).
+- **Stone axes** on wooden hafts for braves: still metal in v05 (the prompt sent did not ask for stone yet).
+- **Boat hut** floor on land: right in v04, wrong in v03 and v05: keep checking.
+- **Warrior's tribe blue** too small in v05: chest sash, crest and club binding.
 - **People near the camera** look large next to huts (perspective): acceptable for concepts, check in the mixed scene.
+
+Done: no wall or fence in front of doors (v05); the Shaman in the scene (v05).
 
 The corrected text-only prompt with these fixes: `a.env.overview.text` in [nano-banana.md](nano-banana.md).
