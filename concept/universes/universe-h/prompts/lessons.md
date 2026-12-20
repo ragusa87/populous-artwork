@@ -5,6 +5,7 @@ Outputs and prompts: [../generated/images/](../generated/images/), [chatgpt.md](
 | Version | Prompt | Result |
 |---|---|---|
 | [v01](../generated/images/h_env_overview_v01.png) | ChatGPT's own prompt (`h.env.overview.original`) | polished and lively, unusable: no tribe colour, stairs, palisades, glow everywhere |
+| [buildings v01](../generated/images/h_buildings_v01.md) | `h.buildings.short`: buildings and rules only | clear hut sizes, banners; vault and totems missing (not listed), temple steps, tower on legs, boat hut over water |
 | [v02](../generated/images/h_env_overview_v02.md) | `h.env.overview.gemini`, Nano Banana, new conversation | readable and on the owner's ideas (pool, tower, vegetation); several doors per building, steps at the temple |
 
 ## Lessons
@@ -15,6 +16,11 @@ Outputs and prompts: [../generated/images/](../generated/images/), [chatgpt.md](
 3. **"Joined" buildings get one door each** (v02): say "exactly one door, even on joined huts".
 4. **A stone footing becomes a step** (v02): say "every door level with the ground outside, no step".
 5. **Numbers drift** (v02): "eight stones" gave about ten; say "exactly eight".
+
+6. **What the prompt does not list does not exist** (buildings v01): the vault and the totems are buildings too
+   ([gameplay-constraints.md](../../../../specifications/gameplay-constraints.md)); `h.buildings.short` now lists them.
+7. **Rules on each building stay weaker than a shape** (buildings v01): "no stilts" still gave a tower on legs and a
+   boat hut on posts; name the shape ("solid from the ground", "floor on land") as in `h.buildings.fix`.
 
 ## Still open
 

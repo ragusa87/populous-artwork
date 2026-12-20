@@ -107,7 +107,7 @@ Send each prompt in a **new conversation**, nothing attached.
   ```
   Isometric video game view of a tribal village, stylised 3D. Buildings only, no people.
 
-  Buildings: three family huts of growing size (small, medium, large), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the river bank, and a sacred pool ringed by exactly eight standing stones.
+  Buildings: three family huts of growing size (small, medium, large), a warrior hall, a temple (the largest building), a guard tower, a boat hut on the river bank, a sacred pool ringed by exactly eight standing stones, the vault of knowledge (an ancient stone pyramid with one door at ground level), and four totems each with open ground around it (a stack of stones, a stone head, a carved wooden pole, a dark standing stone).
 
   Rules for every building:
   - it stands directly on flat ground: no stairs, no steps, no platform, no stilts;
@@ -122,3 +122,19 @@ Send each prompt in a **new conversation**, nothing attached.
 - **Then:** iterate in the same conversation, one change per message ("make the huts round", "add the people:
   ..."), and file each result with that message as its prompt and the previous image as its parent.
 - **Check:** each rule on each building; hut sizes read as one home growing; eight stones.
+
+### `h.buildings.add-landmarks`
+- **Shows:** v01's village plus the vault and the four totems (follow-up in `h.buildings.short`'s conversation)
+- **Prompt:**
+
+  ```
+  Add to the village, keeping everything else: the vault of knowledge, an ancient stone pyramid older than the village, with one stone door at ground level in the middle of its front; and four totems, each standing alone with a ring of open ground around it: a stack of stones, a big stone head, a carved wooden pole without faces, and a dark standing stone.
+  ```
+
+### `h.buildings.fix`
+- **Shows:** the rules v01 broke (next follow-up in the same conversation)
+- **Prompt:**
+
+  ```
+  Same village, with these changes only: the temple's door level with the ground, no steps and no stone base; the guard tower built solid from the ground, its door at its foot, no legs; the boat hut standing on the bank, its floor on land, only a short jetty over the water; exactly eight standing stones around the pool.
+  ```
