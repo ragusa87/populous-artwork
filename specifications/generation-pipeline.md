@@ -9,6 +9,7 @@ the **metadata** (how it was made), so any contributor can reproduce, extend or 
 | Stage | Tool | Used for | Output kept here |
 |---|---|---|---|
 | 2D concept | **Nano Banana** (Gemini image models in Google AI Studio, `aistudio.google.com`; record the exact model name shown, e.g. the Flash or Pro image model) | environments, character turnarounds, building sheets, spell keyframes, palette/material cards, UI mock-ups, master boards | PNG or JPEG, as downloaded |
+| 2D concept (also) | **ChatGPT image generation** (record the exact model) | the same uses; Universe H started there | PNG or JPEG, as downloaded |
 | 3D blockout / model | **Tripo3D** (`tripo3d.ai`, web studio or API) | image-to-3D and multiview-to-3D from our own turnarounds; auto-rig; quick readability tests | GLB (+ preview PNG) |
 | Cleanup, compositing | any (Blender, Krita, GIMP, Figma...) | assembling boards, splitting tribe-colour materials, retopology | the result, with its sidecar |
 

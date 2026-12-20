@@ -8,7 +8,7 @@ pictures are never copied, traced or recoloured (see "Clean room" below).
 
 ## Status: visual discovery
 
-We are exploring **seven distinct visual universes** (A to G) side by side. **No direction is chosen yet.**
+We are exploring **eight distinct visual universes** (A to H) side by side. **No direction is chosen yet.**
 Production (final models, textures, animations, VFX) does not start until one is selected and written up in
 [`concept/selected-direction/`](concept/selected-direction/README.md).
 
@@ -21,6 +21,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 | [E](concept/universes/universe-e/README.md) | Mycelia | a sunken cavern open to the sky, homes grown from fungus shells over timber, dim glow only on terrain plants, magic that wakes the mycelium |
 | [F](concept/universes/universe-f/README.md) | Hidepaint | braided rivers, raw logs and stretched hides painted in four mineral pigments, colourful and near-isometric, glowing violet pigment magic |
 | [G](concept/universes/universe-g/README.md) | Snowdrift | a snowy valley, soft toy-like shapes, one short prompt as a test |
+| [H](concept/universes/universe-h/README.md) | Cascade | polished warm highlands of waterfalls and cliffs, a giant stone face, violet magic (started in ChatGPT) |
 
 Side-by-side assessment: [`concept/comparisons/comparison.md`](concept/comparisons/comparison.md) (decision pending).
 
