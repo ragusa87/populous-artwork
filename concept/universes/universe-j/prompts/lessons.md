@@ -6,6 +6,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 |---|---|---|
 | [buildings v01](../generated/images/j_buildings_v01.md) | `j.buildings.short` in ChatGPT | a convincing paper world, boat hut on land; cottages and a Greek temple, faced totems, second doors |
 | [J2 buildings v01](../generated/images/j_buildings_j2_v01.md) | `j2.buildings.short` in ChatGPT | paper buildings on a real terrain read at once; invented folded shapes, one door each, faceless totems; twelve stones, a castle tower, a gabled boat hut |
+| [buildings v02](../generated/images/j_buildings_v02.md) | `j.buildings.full` in ChatGPT | every kind present and eight stones in a ring at last; the buildings are all alike (boxes, same windows and door), the vault twice |
 
 ## Lessons
 
@@ -24,4 +25,9 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
    plain folded forms, and that was their strength: readable, the tribe blue the only accent, simple to model and
    recolour. But each building needs its own identity (homes, the training buildings, temple...): don't list
    example shapes, which make them alike; windows are allowed. To try in J: `j.buildings.simple`.
+7. **One material and colour plus "its own shape" gives look-alike boxes** (owner, v02): with nothing said about
+   each building, ChatGPT varied only the roofs. Identity has to be described per building, by what it is for
+   (its role), not from a short menu of shapes: `j.buildings.roles`.
+8. **The full list and "all facing it" got the count right** (v02): exactly eight stones in a ring, the first time
+   in any universe. A long list can still double one item (two pyramids): count them.
 

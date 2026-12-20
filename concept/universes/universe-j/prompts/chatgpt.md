@@ -55,6 +55,26 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   vault, 4 totems, 8 stones); all in one cream card; each its own shape, none real-world; one door each, no steps;
   blue only on banners; no corner mark.
 
+### `j.buildings.roles`
+- **Shows:** v02's fix, as a follow-up in its ChatGPT conversation: each building given an identity by its role
+- **Prompt:**
+
+  ```
+  Same paper world and layout, change only the buildings so each one looks completely different and its silhouette tells what it is for. Keep them all in the same cream card. No two may share a body shape, roof, window pattern or banner position:
+  - the three family huts: low, rounded and soft, growing from one to three linked rooms;
+  - the temple, where preachers train: the tallest, reaching upward, open and welcoming at its front;
+  - the warrior training hut: low, wide, heavy and closed, like a shield;
+  - the fire warrior training hut: sharp folds rising like flames, a smoke opening on top;
+  - the spy training hut: narrow, half hidden, slanted and secretive, few windows;
+  - the guard tower: tall and slim with a lookout at the top;
+  - the boat hut: long and open toward the water, like an upturned hull;
+  - the balloon hut: an open frame or ring holding its balloon above;
+  - only one vault of knowledge, the paper pyramid: remove the second pyramid.
+  Keep one door each at ground level in the middle of the front, the banners, the totems, the eight stones and everything else.
+  ```
+
+- **Check:** no two buildings alike; each reads as its role; one pyramid; the rest of v02 kept.
+
 ## J2 — paper buildings on a real terrain
 
 The variant in [../README.md](../README.md) "J2". A **new conversation**: a follow-up in J's would keep its paper

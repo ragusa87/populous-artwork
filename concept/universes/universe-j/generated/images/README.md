@@ -13,3 +13,4 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 |---|---|---|---|
 | <a href="j_buildings_v01.png"><img src="j_buildings_v01.png" width="320"></a> | [j_buildings_v01](j_buildings_v01.md) | candidate | `j.buildings.short` (the Paperfold pitch), sent to ChatGPT (meant for Starfallen; kept for Paperfold) |
 | <a href="j_buildings_j2_v01.jpg"><img src="j_buildings_j2_v01.jpg" width="320"></a> | [j_buildings_j2_v01](j_buildings_j2_v01.md) | not preferred: the owner prefers J's all-paper world (buildings here look too much like paper); kept for its invented building shapes | `j2.buildings.short` (ChatGPT) |
+| <a href="j_buildings_v02.png"><img src="j_buildings_v02.png" width="320"></a> | [j_buildings_v02](j_buildings_v02.md) | candidate for the paper world and the rules; the buildings are too alike (owner) | `j.buildings.full` (ChatGPT) |
