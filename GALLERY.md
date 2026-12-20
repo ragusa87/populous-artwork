@@ -143,7 +143,7 @@ A world made of folded and cut paper, like a pop-up book.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg"><img src="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.md"><b>j_buildings_j2_v01</b></a><br>candidate (the best J so far: the J2 variant, paper buildings on a real terrain)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg"><img src="concept/universes/universe-j/generated/images/j_buildings_j2_v01.jpg" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_j2_v01.md"><b>j_buildings_j2_v01</b></a><br>J2 variant (paper buildings on a real terrain), not preferred: the owner prefers J's all-paper world; kept for its invented building shapes</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-j/generated/images/j_buildings_v01.png"><img src="concept/universes/universe-j/generated/images/j_buildings_v01.png" width="440"></a><br><a href="concept/universes/universe-j/generated/images/j_buildings_v01.md"><b>j_buildings_v01</b></a><br>candidate</td>
 </tr>
 </table>

@@ -42,7 +42,7 @@ ground and layout.
 - **Check:** the terrain not paper (no creases or paper strips on land or water); every building paper, folded, no
   cottages, columns or windows; one door each; faceless totems; eight stones in a ring; blue only on banners.
 
-### `j2.buildings.fix` (next, follow-ups in J2 v01's conversation, one message each)
+### `j2.buildings.fix` (not sent: the owner prefers J; kept in case J2 is reopened)
 
   ```
   Same image, change only this: the guard tower with a plain folded top, no battlements. Keep everything else.

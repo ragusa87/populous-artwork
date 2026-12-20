@@ -7,7 +7,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-20
 - **By:** to fill in
-- **Status:** candidate (the best J so far: the J2 variant works)
+- **Status:** not preferred: the owner prefers J's all-paper world (buildings here look too much like paper); kept for its invented building shapes
 - **Parent:** none (new conversation)
 - **References given:** none
 - **Settings:** 1344 x 756 (16:9), JPEG as downloaded
@@ -17,6 +17,11 @@
 `j2.buildings.short`, as written in the prompt file (the owner did not report changes).
 
 ## Rationale / review
+
+**Owner's verdict (2026-12-20): J is preferred over J2.** On a realistic terrain the buildings look too much like
+paper models; in J, where the whole world is paper, the paper reads as the world's matter and looks more real.
+Keep J's all-paper world; reuse J2's invented shapes (domes, fans, pleated temple) in J.
+
 
 **Works:**
 - **The J2 idea reads at once**: a normal rendered terrain (grass, earth, rock, sand, river, sea, trees) with

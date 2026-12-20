@@ -9,7 +9,9 @@ Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the 
 The owner's variant: the buildings stay folded paper and card, as in section 7, but the terrain is **not** paper:
 the land and water are there and rendered as a normal game world (grass, earth, rock, sand, water). Paper is the
 tribe's craft, not the world's matter. Prompt: `j2.buildings.short` in [prompts/chatgpt.md](prompts/chatgpt.md);
-images `j_buildings_j2_v<nn>`. Sections 2 to 5 below describe J; for J2 they hold for the buildings only.
+images `j_buildings_j2_v<nn>`. **Owner's verdict (2026-12-20): J is preferred.** Paper buildings on a realistic
+terrain look like paper models; in an all-paper world the paper is the world and reads as more real. J2 is not
+pursued; its invented shapes feed section 7. Sections 2 to 5 below describe J; for J2 they hold for the buildings only.
 
 ## 1. Manifesto
 A world made entirely of folded and cut paper and card, like a pop-up book: creased hills, layered cut-paper trees

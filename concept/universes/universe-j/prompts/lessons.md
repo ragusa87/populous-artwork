@@ -17,3 +17,6 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
    tower and a gabled house. Give every building its shape.
 4. **The stone count still fails** (J2 v01): "exactly eight ... in a ring" gave about twelve in an oval, as in every
    universe. Fix it in a follow-up, alone.
+5. **Paper looks right when the whole world is paper** (owner, J2 v01): paper buildings on a realistic terrain read
+   as models placed on a map; in J's all-paper world they read as the world itself. Keep the terrain and the
+   buildings in the same material language.
