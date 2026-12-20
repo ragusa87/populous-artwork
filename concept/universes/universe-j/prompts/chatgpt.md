@@ -64,7 +64,7 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   - the three family huts: low, rounded and soft, growing from one to three linked rooms;
   - the temple, where preachers train: the tallest, reaching upward, open and welcoming at its front;
   - the warrior training hut: low, wide, heavy and closed, like a shield;
-  - the fire warrior training hut: sharp folds rising like flames, a smoke opening on top;
+  - the fire warrior training hut: sharp folds rising like flames, a smoke opening on top (sent as is; since v05 no roof opening: only the balloon hut is open at the top);
   - the spy training hut: narrow, half hidden, slanted and secretive, few windows;
   - the guard tower: tall and slim with a lookout at the top;
   - the boat hut: long and open toward the water, like an upturned hull;
@@ -95,7 +95,13 @@ one change per message ([generation-pipeline.md](../../../../specifications/gene
   Same image, change only the balloon hut: no roof at all, a round folded paper workshop open to the sky, its inside visible from above, empty; keep its door at ground level in the middle of the front. Keep everything else.
   ```
 
-### `j.people.add` (after the balloon hut, a follow-up in v04's conversation)
+### `j.buildings.pyro-closed` (next, a follow-up in v05's conversation, before the people)
+
+  ```
+  Same image, change only the fire warrior training hut: close its top, no hole or opening in its roof; keep its flame-like folds and its door. Only the balloon hut stays open to the sky. Keep everything else.
+  ```
+
+### `j.people.add` (after the fixes, a follow-up in the same conversation)
 - **Shows:** the people added to the finished buildings board
 - **Prompt:**
 

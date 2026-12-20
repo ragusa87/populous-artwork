@@ -9,6 +9,7 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 | [buildings v02](../generated/images/j_buildings_v02.md) | `j.buildings.full` in ChatGPT | every kind present and eight stones in a ring at last; the buildings are all alike (boxes, same windows and door), the vault twice |
 | [buildings v03](../generated/images/j_buildings_v03.md) | `j.buildings.roles` (follow-up) | each building its own identity from its role, one vault, the rest kept; the temple a Gothic cathedral, one extra building |
 | [buildings v04](../generated/images/j_buildings_v04.md) | `j.buildings.roles.fix` (follow-ups) | balloon hut with a clear top, the extra house gone, banners varied; nothing else moved: the buildings board is done |
+| [buildings v05](../generated/images/j_buildings_v05.md) | `j.buildings.balloon-open` (follow-up) | roofless balloon hut; water now regular; the fire warrior hut has a roof hole too |
 
 ## Lessons
 
@@ -38,4 +39,6 @@ Outputs: [../generated/images/](../generated/images/); prompts: [chatgpt.md](cha
 10. **Draw the building for its gameplay, not with its vehicle** (owner, v03): the balloon appears on top of the
     balloon hut in the game, so the building needs a clear top, not a balloon of its own on a narrow frame. Then
     (owner, after v04): the balloon hut has **no roof**, so the balloon rises out of it with no trapdoor to animate.
+11. **Only the balloon hut may be open at the top** (owner, v05): the fire warrior hut's "smoke opening" made a
+    second open roof and blurred which building launches balloons. Don't give another building a roof opening.
 
