@@ -8,7 +8,8 @@ if H goes on. Outputs: [generated/](generated/). Board: [board/](board/README.md
 Nothing in v01 is usable as is, but kept as ideas: **the reincarnation site as a magical water pool**, **the
 vegetation** (palms, broad trees, dense big-leaved undergrowth), **the tower** (timber posts on a stone base, thatched
 top) and **the houses** (wooden walls, thick thatch). Not kept: the other buildings (the spiked temple, the
-monumental shapes). Next try: `h.env.overview.gemini` in [prompts/chatgpt.md](prompts/chatgpt.md).
+monumental shapes). Next try: `h.env.overview.gemini` in [prompts/chatgpt.md](prompts/chatgpt.md) (made v02; lessons in
+[prompts/lessons.md](prompts/lessons.md)).
 
 ## 1. Manifesto
 A warm, lively highland of green hills, waterfalls, cliffs and a turquoise river running to the coast; a polished

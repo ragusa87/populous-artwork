@@ -84,3 +84,14 @@ Send each prompt in a **new conversation**, nothing attached.
 
 - **Check:** the pool ringed by eight stones, a faint shimmer only; tower and huts like v01's; temple and hall in the
   same style, no spikes or steps; blue on every person and banner; nothing else glows.
+
+### `h.env.overview.gemini.fix`
+- **Shows:** v02's fixes, sent as a follow-up in v02's conversation (it redraws the scene, usually keeping the layout)
+- **Attach:** none (v02 is the conversation's last image)
+- **Prompt:**
+
+  ```
+  Same scene, new version with these changes only: every building has exactly one door, even the joined huts and the long hall; the family huts are round, a single round hut, two round huts joined and three round huts joined; every door is level with the ground outside, no step, not even on the temple; exactly eight standing stones around the pool. Keep everything else.
+  ```
+
+- **Check:** one door per building; round huts in three sizes; no step at any door; eight stones; the rest as v02.
