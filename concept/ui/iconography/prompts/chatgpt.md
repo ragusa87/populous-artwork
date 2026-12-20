@@ -51,10 +51,22 @@ Four families, told apart by their frame:
 - **Result:** [ui_icons_short_v03](../generated/images/ui_icons_short_v03.md)
 - **Prompt (summary):** a follow-up asking only for two colours.
 
-### `ui.icons.short.restore` (next, a follow-up in the same conversation)
+### `ui.icons.short.restore` (sent: [ui_icons_short_v04](../generated/images/ui_icons_short_v04.md))
 
   ```
   Same two-colour icons, only add back what is missing: the warrior unit (crossed axes); the four buildings that train a unit, each a building showing the same symbol as its unit (warrior hut: crossed axes, fire warrior hut: torch, temple: ankh, spy hut: Eye of Horus); the flatten spell (rough ground pressed flat). Ghost army as a row of pale marching figures, not an angel. One symbol per unit: the spy is the Eye of Horus only.
+  ```
+
+### `ui.icons.short.training-sheet` (next, a follow-up in the same conversation)
+
+The conversation keeps its layout and does not add a row (v04): ask for the missing icons as a **separate sheet**.
+
+  ```
+  Now a separate small sheet in exactly the same two-colour style: four icons, the buildings that train a unit, each a simple hut silhouette with its unit's symbol on it: warrior hut with crossed axes, fire warrior hut with a torch, temple with an ankh, spy hut with the Eye of Horus.
+  ```
+
+  ```
+  Now a separate small sheet in the same style: the missing and replaced spells: flatten (rough ground pressed flat), earthquake (the ground splitting), ghost army (a row of pale marching figures, no wings or halo), teleport (a figure between two rings, no spiral).
   ```
 
 ### `ui.icons.short.fix` (not sent: the owner chose flat two-colour icons, `ui.icons.flat`)
