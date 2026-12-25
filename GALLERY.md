@@ -190,10 +190,11 @@ built).
 
 Across universes: the game's menu screens.
 
-[about](concept/ui/menu/README.md) · [animated HTML prototype](concept/ui/menu/prototype/README.md)
+[about](concept/ui/menu/README.md) · [prompts](concept/ui/menu/prompts/chatgpt.md) · [animated HTML prototype](concept/ui/menu/prototype/README.md)
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="concept/ui/menu/generated/images/ui_menu_main_v01.png"><img src="concept/ui/menu/generated/images/ui_menu_main_v01.png" width="440"></a><br><a href="concept/ui/menu/generated/images/ui_menu_main_v01.md"><b>ui_menu_main_v01</b></a><br>candidate: the main menu, a god's hand over the valley</td>
+<td width="50%" valign="top"><a href="concept/ui/menu/references/ui_menu_current_v01.png"><img src="concept/ui/menu/references/ui_menu_current_v01.png" width="440"></a><br><a href="concept/ui/menu/references/ui_menu_current_v01.md"><b>ui_menu_current_v01</b></a><br>reference, not generated: the game's menu before the redesign</td>
 </tr>
 </table>
