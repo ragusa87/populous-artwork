@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Populous main menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="world">
+  <div class="scene">
+    <div class="layer" data-layer="sky" data-show="showSky"><img src="layers/sky.webp" alt=""><img class="drift" src="layers/sky.webp" alt=""></div>
+    <canvas class="layer" data-layer="light" data-show="showLight"></canvas>
+    <div class="layer" data-layer="valley" data-show="showValley"><img src="layers/valley.webp" alt=""><canvas class="water"></canvas><canvas class="falls"></canvas></div>
+    <div class="layer" data-layer="hand" data-show="showHand"><img src="layers/hand.webp" alt=""></div>
+    <div class="layer" data-layer="ledge" data-show="showLedge"><img src="layers/ledge.webp" alt=""></div>
+    <div class="layer" data-layer="tree" data-show="showTree"><img src="layers/tree.webp" alt=""></div>
+    <canvas class="layer" data-layer="air" data-show="showAir"></canvas>
+  </div>
+  <div class="vignette"></div>
+  <div class="ui" data-show="showUi"></div>
+</main>
+<button class="tweaks-toggle" aria-expanded="false">Tweaks (T)</button>
+<div class="tweaks" hidden></div>
+<script src="js/motion.js"></script>
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/tweaks.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

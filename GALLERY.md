@@ -190,7 +190,7 @@ built).
 
 Across universes: the game's menu screens.
 
-[about](concept/ui/menu/README.md)
+[about](concept/ui/menu/README.md) · [animated HTML prototype](concept/ui/menu/prototype/README.md)
 
 <table>
 <tr>

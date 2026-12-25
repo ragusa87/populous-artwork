@@ -23,7 +23,8 @@ A main menu mock-up: the god's hand over an inhabited valley, menu on the left, 
 **Works:**
 - The hand and the lit valley leave a clear centre between two dark sides that carry the panels.
 - One warm accent marks the selected entry.
-- The planes are well separated (sky, valley, ledge, tree, hand), so it can be cut into layers.
+- The planes are well separated (sky, valley, ledge, tree, hand), so it can be cut into layers
+  (done in the [prototype](../../prototype/README.md)).
 
 **To watch:**
 - The painting belongs to none of the universes A to J; it does not select a direction.
