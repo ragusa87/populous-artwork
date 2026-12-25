@@ -9,7 +9,6 @@
       <hr>${c.secondary.map(entry).join('')}
     </nav>
     <div class="corner">
-      <button class="panel" data-id="credits" aria-label="Credits">${icon('people')}</button>
       <button class="panel" data-id="quit" aria-label="Quit">${icon('power')}</button>
     </div>
     <aside class="side">

@@ -39,4 +39,4 @@ Every screen behind the entries.
 
 ## Changes from the mock-up
 
-The Featured and News panels are removed (owner, 2026-12-25).
+The Featured and News panels and the top right Credits button are removed (owner, 2026-12-25).
