@@ -18,18 +18,6 @@
         <img src="${c.resume.image}" alt="">
         <span><b>${c.resume.name}</b>${c.resume.lines.map((l) => `<small>${l}</small>`).join('')}</span>${icon('arrow')}
       </button>
-      <section class="panel featured">
-        <h2>${icon('star')}Featured</h2>
-        <div class="slide"></div>
-        <div class="pager"><button data-step="-1" aria-label="Previous">${icon('left')}</button>
-          ${c.featured.map(() => '<i></i>').join('')}
-          <button data-step="1" aria-label="Next">${icon('right')}</button></div>
-      </section>
-      <section class="panel news">
-        <h2>${icon('news')}News</h2>
-        <dl>${c.news.map(([d, t]) => `<div><dt>${d}</dt><dd>${t}</dd></div>`).join('')}</dl>
-        <button class="more" data-id="news">View all news ${icon('arrow')}</button>
-      </section>
     </aside>
     <footer>
       <div class="keys"><kbd>↑ ↓</kbd>Navigate<kbd>Enter</kbd>Select<kbd>Esc</kbd>Back</div>
@@ -40,22 +28,19 @@
 
   class Menu {
     constructor(root, content, onActivate) {
-      Object.assign(this, { root, content, onActivate, slide: 0 });
+      Object.assign(this, { root, content, onActivate });
       root.innerHTML = markup(content);
       this.entries = [...root.querySelectorAll('.entry')];
       this.screen = root.querySelector('.screen');
       this.select(0);
-      this.showSlide(0);
 
       this.entries.forEach((e, i) => {
         e.addEventListener('pointerenter', () => this.select(i));
         e.addEventListener('focus', () => this.select(i));
       });
       root.addEventListener('click', (ev) => {
-        const step = ev.target.closest('[data-step]');
         const target = ev.target.closest('[data-id]');
-        if (step) this.showSlide(this.slide + Number(step.dataset.step));
-        else if (target) this.open(target.dataset.id);
+        if (target) this.open(target.dataset.id);
         else if (ev.target.closest('.back')) this.close();
       });
       addEventListener('keydown', (ev) => this.key(ev));
@@ -66,17 +51,9 @@
       this.entries.forEach((e, k) => e.classList.toggle('selected', k === this.index));
     }
 
-    showSlide(i) {
-      const list = this.content.featured;
-      this.slide = (i + list.length) % list.length;
-      const { image, name, text } = list[this.slide];
-      this.root.querySelector('.slide').innerHTML = `<img src="${image}" alt=""><p><b>${name}</b>${text}</p>`;
-      this.root.querySelectorAll('.pager i').forEach((d, k) => d.classList.toggle('on', k === this.slide));
-    }
-
     open(id) {
       const found = [...this.content.primary, ...this.content.secondary].find((e) => e.id === id);
-      this.screen.querySelector('h2').textContent = found ? found.label : 'News';
+      this.screen.querySelector('h2').textContent = found.label;
       this.returnTo = document.activeElement;
       this.screen.hidden = false;
       this.root.classList.add('away');

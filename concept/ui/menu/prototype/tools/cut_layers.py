@@ -193,7 +193,6 @@ def main(lama_path):
         save(f"{name}-mask", np.full_like(fill, 255), cv2.GaussianBlur(cv2.erode(m.astype("float32"), np.ones((3, 3))), (0, 0), 1.6))
 
     save("thumb-valley", src, box=(1310, 175, 1685, 294))
-    save("thumb-fire", src, box=(1309, 474, 1482, 577))
     logo_svg(src)
 
 

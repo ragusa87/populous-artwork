@@ -12,11 +12,7 @@
     people: person(5, 8.5, 0.85) + person(19, 8.5, 0.85) + person(12, 7, 1.15),
     power: line('M12 2.500v9') + line('M6.800 5.800a8.200 8.200 0 1 0 10.400 0'),
     clock: '<circle cx="12" cy="12" r="9.500" fill="none" stroke="currentColor" stroke-width="2.200"/>' + line('M12 6.500V12l3.500 2'),
-    star: '<path d="M12 1.500l3.200 7 7.600.8-5.700 5.100 1.600 7.600L12 18.100 5.300 22l1.600-7.600L1.200 9.300l7.600-.8z"/>',
-    news: '<rect x="2.500" y="3" width="19" height="18" rx="2.500" fill="none" stroke="currentColor" stroke-width="2.200"/>' + line('M7 8.500h10M7 12.500h5M7 16.500h5') + '<rect x="14" y="12" width="4" height="5"/>',
     arrow: line('M3 12h17M13 5l7 7-7 7'),
-    left: line('M15 5l-7 7 7 7'),
-    right: line('M9 5l7 7-7 7'),
   };
   window.icon = (name) => `<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${SHAPES[name]}</svg>`;
 })();

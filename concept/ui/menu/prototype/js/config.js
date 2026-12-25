@@ -15,7 +15,7 @@
     panelBlur: range('Menu', 'Panel blur', 4, 0, 24, 1),
     radius: range('Menu', 'Corner radius', 14, 0, 40, 1),
     gap: range('Menu', 'Entry spacing', 9, 0, 28, 1),
-    sidePanels: toggle('Menu', 'Side panels', true),
+    sidePanels: toggle('Menu', 'Continue Playing', true),
 
     parallax: range('Motion', 'Parallax', 22, 0, 40, 1),
     hand: range('Motion', 'Hand float', 7, 0, 16, 0.5),

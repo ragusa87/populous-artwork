@@ -20,7 +20,7 @@ Open `index.html` in a browser: no build step, no server, no network.
 | Ledge | `ledge.webp` | parallax |
 | Tree | `tree.webp` | parallax, sway |
 | Motes and leaves | drawn | drift, fall |
-| Interface | HTML, `logo.svg` traced from the mock-up, `thumb-*.webp` | intro, selected entry |
+| Interface | HTML, `logo.svg` traced from the mock-up, `thumb-valley.webp` | intro, selected entry |
 
 All of them are cut from the mock-up by `tools/cut_layers.py` (SAM and Depth Anything for the cut-outs, LaMa to repaint
 what was hidden behind the interface, the hand, the ledge and the tree). The repainted parts, mostly under the panels,
@@ -35,4 +35,8 @@ are softer than the original.
 
 ## Placeholders
 
-The second and third featured maps, and every screen behind the entries.
+Every screen behind the entries.
+
+## Changes from the mock-up
+
+The Featured and News panels are removed (owner, 2026-12-25).

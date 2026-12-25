@@ -79,24 +79,6 @@ h1, h2, b { font-weight: 500; }
 .resume > .icon { transition: translate .25s; }
 .resume:hover, .corner button:hover { border-color: var(--accent); }
 .resume:hover > .icon { translate: .6rem 0; }
-.featured { height: 21.7rem; }
-.slide { display: grid; grid-template-columns: 18rem 1fr; gap: 1.9rem; }
-.slide img { width: 18rem; height: 11rem; }
-.slide p { font-size: 1.4rem; letter-spacing: -.05em; line-height: 1.5; color: var(--soft); }
-.slide b { letter-spacing: 0; color: var(--text); }
-.pager { display: flex; justify-content: center; align-items: center; gap: 1.1rem; margin-top: .9rem; }
-.pager button { margin-inline: 2rem; padding: .3rem; }
-.pager .icon { width: 2rem; height: 2rem; display: block; }
-.pager i { width: 1.2rem; height: 1.2rem; border-radius: 50%; background: rgb(255 255 255 / .16); }
-.pager i.on { background: var(--accent); box-shadow: 0 0 1rem var(--accent); }
-.news { height: 18.6rem; position: relative; }
-.news dl > div { display: flex; gap: 1.3rem; align-items: center; margin-bottom: .8rem; }
-.news dt { padding: .1rem .8rem; border-radius: .4rem; background: rgb(255 255 255 / .06); color: var(--soft); white-space: nowrap; }
-.news dl { font-size: 1.4rem; letter-spacing: -.05em; }
-.news dd { white-space: nowrap; }
-.more { position: absolute; right: 1.9rem; bottom: 1rem; font-size: 1.4rem; letter-spacing: -.05em; color: color-mix(in srgb, var(--accent) 45%, var(--text)); display: flex; align-items: center; gap: .7rem; }
-.more .icon { width: 1.6rem; height: 1.6rem; }
-.more:hover { color: #fff0cf; }
 
 .ui footer { inset: auto 2.6rem 1.3rem 5.2rem; display: flex; justify-content: space-between; align-items: center; }
 .keys { letter-spacing: -.05em; display: flex; align-items: center; gap: 1rem; }
@@ -116,8 +98,6 @@ kbd { font: inherit; padding: .1rem .8rem; border-radius: .4rem; background: rgb
 .enter .brand { animation: rise .8s both; }
 .enter .menu > * { animation: from-left .6s cubic-bezier(.2, .8, .2, 1) backwards; }
 .enter .side > *, .enter .corner { animation: from-right .7s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
-.enter .side > :nth-child(2) { animation-delay: .6s; }
-.enter .side > :nth-child(3) { animation-delay: .7s; }
 .enter footer { animation: rise .8s .9s both; }
 .enter .menu > :nth-child(2) { animation-delay: .2s; }
 .enter .menu > :nth-child(3) { animation-delay: .27s; }
