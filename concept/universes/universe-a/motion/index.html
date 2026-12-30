@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shaman motion stage</title>
+<meta name="claude:search" content="A 3D stage where a clay-style Shaman walks with her wooden staff. Pick one of 21 animations, slow it down, turn around her, see her at the game's tiny size, and make new poses joint by joint with keyframes to copy as text. Animation viewer, character rig viewer, pose editor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--ground:#2b170c;--raise:#43261a;--line:#6b4229;--ink:#f7ead2;--soft:#d3b893;--clay:#d9893b;--spirit:#3ce0d0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4vw,44px)}h2{font-size:23px}h3{font-size:15px;margin:18px 0 8px;color:var(--soft)}p{margin:6px 0;max-width:66ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 360px}
+#stage{position:relative;height:clamp(440px,82vh,860px);background:#e9b872;touch-action:pan-y}
+#view{display:block;width:100%;height:100%}
+#wait{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#3b1f0f;font-weight:700}
+#now{position:absolute;left:20px;top:16px;color:#3b1f0f;pointer-events:none}
+#now b{display:block;font:400 30px/1.05 "Lilita One","Arial Black",sans-serif}
+#game{position:absolute;right:16px;bottom:16px;background:#6fa543;padding:6px 8px 4px;border-radius:10px;color:#14230a;font-size:13px;font-weight:700}
+#tiny{display:block;width:256px;height:64px;image-rendering:pixelated}
+.bar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 20px;background:var(--raise)}
+aside{padding:22px 20px;overflow:auto;height:0;min-height:100%}
+button,select,textarea{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px}
+button{cursor:pointer}button:hover{border-color:var(--clay)}
+button[aria-pressed=true]{background:var(--spirit);border-color:var(--spirit);color:#07302c;font-weight:700}
+:focus-visible{outline:3px solid var(--spirit);outline-offset:2px}
+input[type=range]{accent-color:var(--spirit);height:32px;width:100%}
+.clips{display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.clips button{text-align:left;line-height:1.25;padding:8px 12px}.clips small{display:block;font-size:13px;opacity:.8;font-weight:400}
+.grow{flex:1 1 180px}
+label.tick{display:inline-flex;gap:8px;align-items:center;min-height:44px}input[type=checkbox]{width:20px;height:20px;accent-color:var(--spirit)}
+[hidden]{display:none!important}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 10px}
+.dial{display:grid;grid-template-columns:112px minmax(0,1fr) 54px;gap:10px;align-items:center}
+.dial output{text-align:right;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#keys button{font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace}
+select{width:100%}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}#stage{height:48vh;min-height:300px;position:sticky;top:0;z-index:2}main{display:contents}aside{height:auto}}
+@media(max-width:420px){#tiny{width:192px;height:48px}}
+</style>
+</head>
+<body>
+<div class="top">
+<main>
+<div id="stage"><canvas id="view" aria-label="The Shaman in 3D: drag to turn around her"></canvas>
+<div id="wait">Waking the Shaman… <span id="got">0%</span></div>
+<div id="now"><b id="name">Walk with staff</b><span id="from"></span></div>
+<div id="game"><canvas id="tiny" width="256" height="64"></canvas>At the game's size</div></div>
+<div class="bar"><button id="play">Pause</button>
+<label class="grow">Time <input type="range" id="time" min="0" max="1" step="0.001" value="0"></label>
+<label class="grow">Speed <span id="fast">1×</span><input type="range" id="speed" min="0.1" max="2" step="0.1" value="1"></label>
+<div class="row" id="cams"></div>
+<label class="tick"><input type="checkbox" id="staff" checked>Staff</label><label class="tick"><input type="checkbox" id="bones">Skeleton</label></div>
+</main>
+<aside>
+<h1>Shaman motion stage</h1>
+<div class="tabs"><button id="tab-play" aria-pressed="true">Play clips</button><button id="tab-make" aria-pressed="false">Make a pose</button></div>
+<section id="browse"><p>One skeleton of 20 joints, fitted to our Shaman. The game's six current characters share the same 17 clips, and all of them now play on her. The four staff poses are ours.</p>
+<p>The reused clips know nothing of the staff: it is put away there, tick Staff to see it follow the hand.</p>
+<h3>The six poses the game needs</h3><div class="clips" id="need"></div>
+<h3>Also free to reuse</h3><div class="clips" id="more"></div></section>
+<section id="maker" hidden>
+<h2>Make our own pose</h2>
+<p>Pause on a frame you like, take it, bend the joints, then save it as a key. Two keys or more make an animation.</p>
+<div class="make">
+<div>
+<div class="row"><button id="take">Take this frame</button><button id="rest">Start from the T-pose</button><button id="undo">Undo</button></div>
+<label>Joint <select id="joint"></select></label>
+<div id="dials"></div>
+<div class="row"><button id="mirror">Copy to the other side</button><button id="zero">Straighten joint</button></div>
+</div>
+<div>
+<label class="dial"><span>Key at</span><input type="range" id="at" min="0" max="3" step="0.05" value="0"><output id="atv">0.00 s</output></label>
+<div class="row"><button id="save">Save key</button><button id="drop">Remove key</button><button id="run">Play my animation</button></div>
+<div class="row" id="keys"></div>
+<label for="text">My animation as text: copy it to keep it or to send it to Claude, or paste one and load it.</label>
+<textarea id="text" spellcheck="false"></textarea>
+<div class="row"><button id="copy">Copy</button><button id="load">Load</button><span id="said" role="status"></span></div>
+</div></div>
+</section>
+</aside>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),R=Math.PI/180;
+const NEED=[['Walk_Staff','Walk with staff','walk'],['Idle_Staff','Stand with staff','idle'],['Cast_Staff','Cast a spell','cast'],['Pray_Staff','Pray, kneeling','pray'],['Death','Fall','fall'],['RecieveHit','Take a hit','drown']];
+const MORE=[['Walk','Walk, arms free'],['Walk_Carry','Walk, carrying'],['Run','Run'],['Run_Carry','Run, carrying'],['Idle','Stand, arms free'],['Victory','Victory, arms up'],['Defeat','Defeat'],['Jump','Jump'],['SitDown','Sit down'],['StandUp','Stand up'],['PickUp','Pick up'],['Punch','Punch'],['SwordSlash','Strike'],['Shoot_OneHanded','Point and shoot'],['Roll','Roll']];
+const LABEL=Object.fromEntries([...NEED,...MORE]),ONCE=['Death','SitDown','StandUp','Defeat'];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scene=new THREE.Scene();scene.background=new THREE.Color('#e9b872');scene.fog=new THREE.Fog('#e9b872',4,9);
+const cam=new THREE.PerspectiveCamera(30,1,.05,30),pen=new THREE.WebGLRenderer({canvas:$('view'),antialias:true});
+pen.outputEncoding=THREE.sRGBEncoding;pen.shadowMap.enabled=true;pen.shadowMap.type=THREE.PCFSoftShadowMap;
+const orbit=new THREE.OrbitControls(cam,$('view'));orbit.target.set(0,.5,0);orbit.minDistance=1;orbit.maxDistance=6;orbit.maxPolarAngle=1.56;orbit.enablePan=false;orbit.enableDamping=true;orbit.enableZoom=false;
+$('view').addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==$('view'))return;e.preventDefault();cam.position.sub(orbit.target).multiplyScalar(e.deltaY>0?1.08:.93).add(orbit.target)},{passive:false});
+const sky=new THREE.HemisphereLight('#fff3dc','#a4643c',.75);sky.layers.enableAll();scene.add(sky);
+const sun=new THREE.DirectionalLight('#fff1d6',1.15);sun.position.set(-1.6,3,2);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-1.2,right:1.2,top:1.4,bottom:-1});sun.layers.enableAll();scene.add(sun);
+const land=new THREE.Mesh(new THREE.CircleGeometry(12,48),new THREE.MeshStandardMaterial({color:'#8f5426',roughness:1}));land.rotation.x=-Math.PI/2;land.receiveShadow=true;scene.add(land);
+const stones=[];{let n=7;const r=()=>(n=n*16807%2147483647)/2147483647,g=new THREE.IcosahedronGeometry(1,1);
+for(let i=0;i<90;i++){const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:['#6e3518','#b97a3c','#7e3a20','#586f31'][i%4],roughness:1})),s=.008+r()*.03;m.scale.set(s*1.5,s*.6,s);let x=(r()-.5)*5;if(Math.abs(x)<.34)x+=.7*Math.sign(x||1);m.position.set(x,0,(r()-.5)*7);m.receiveShadow=true;scene.add(m);stones.push(m)}}
+const VIEWS={Front:[0,12],'Three-quarter':[35,14],Side:[90,8],Back:[180,12],'Game camera':[0,30]};
+const look=k=>{const [a,e]=VIEWS[k],d=Math.max(3.2,3.2*Math.min(1.5,.8/cam.aspect));cam.position.set(Math.sin(a*R)*Math.cos(e*R)*d,.5+Math.sin(e*R)*d,Math.cos(a*R)*Math.cos(e*R)*d)};
+$('cams').innerHTML=Object.keys(VIEWS).map(k=>`<button data-v="${k}">${k}</button>`).join('');$('cams').onclick=e=>e.target.dataset.v&&look(e.target.dataset.v);
+let mixer,act,clips={},bone={},staffMesh,root,spots=[],editing=false,playing=!calm,current='Walk_Staff',mine={keys:[]},pose=null,past=[];
+const tiny=new THREE.WebGLRenderer({canvas:$('tiny'),alpha:true,antialias:false});tiny.outputEncoding=THREE.sRGBEncoding;tiny.setPixelRatio(1);tiny.setSize(256,64,false);tiny.autoClear=false;
+const px=64/(34/(.88*Math.cos(30*R))),tc=new THREE.OrthographicCamera(-px/2,px/2,px/2,-px/2,.1,20);tc.layers.set(1);
+function small(){const bg=scene.background,f=scene.fog;scene.background=scene.fog=null;tiny.setScissorTest(false);tiny.clear();tiny.setScissorTest(true);
+[0,45,90,180].forEach((a,i)=>{tc.position.set(Math.sin(a*R)*Math.cos(30*R)*5,.5+2.5,Math.cos(a*R)*Math.cos(30*R)*5);tc.lookAt(0,.5,0);tiny.setViewport(i*64,0,64,64);tiny.setScissor(i*64,0,64,64);tiny.render(scene,tc)});scene.background=bg;scene.fog=f}
+const list=(id,a)=>$(id).innerHTML=a.map(([k,n,g])=>`<button data-c="${k}" aria-pressed="${k===current&&!editing}">${n}<small>${g?`game pose: ${g}`:k}</small></button>`).join('');
+const lists=()=>{list('need',NEED);list('more',MORE)};lists();
+const say=t=>{$('said').textContent=t;setTimeout(()=>$('said').textContent='',4000)};
+function start(k,clip){editing=false;current=k;mixer.stopAllAction();act=mixer.clipAction(clip||clips[k]);act.reset().play();act.setLoop(ONCE.includes(k)?THREE.LoopOnce:THREE.LoopRepeat);act.clampWhenFinished=true;$("staff").checked=k==="mine"||k.endsWith("_Staff");$("staff").onchange();
+$('name').textContent=k==='mine'?'My animation':LABEL[k];$('from').textContent=k==='mine'?'Made here':'Source: '+(clips[k].origin||'');lists();$('time').max=act.getClip().duration;marks()}
+$('browse').onclick=e=>{const b=e.target.closest('[data-c]');if(b&&mixer){start(b.dataset.c);if(!calm)go(true)}};
+const go=p=>{playing=p;$('play').textContent=p?'Pause':'Play'};go(playing);
+$('play').onclick=()=>{if(act&&!playing&&act.time>=act.getClip().duration)act.reset().play();if(editing){editing=false;start(current==='mine'&&mine.keys.length<2?'Walk_Staff':current,current==='mine'&&mine.keys.length>1?own():null);go(true)}else go(!playing)};
+$('time').oninput=()=>{if(!act)return;if(editing)start(current==='mine'?'Walk_Staff':current);go(false);act.time=+$('time').value;mixer.update(0)};
+$('speed').oninput=()=>$('fast').textContent=$('speed').value+'×';
+$('staff').onchange=()=>staffMesh&&(staffMesh.visible=$('staff').checked);$('bones').onchange=()=>marks();
+for(const k of ['play','make'])$('tab-'+k).onclick=()=>{$('browse').hidden=k!=='play';$('maker').hidden=k!=='make';for(const o of ['play','make'])$('tab-'+o).setAttribute('aria-pressed',o===k)};
+const JOINTS=[['Hips','Hips'],['Spine','Belly'],['Chest','Chest'],['Neck','Neck'],['Head','Head'],...['R','L'].flatMap(s=>[['UpperArm','upper arm'],['LowerArm','forearm'],['Hand','hand'],['Fingers','fingers'],['UpperLeg','thigh'],['LowerLeg','shin'],['Foot','foot']].map(([j,n])=>[j+'.'+s,(s==='R'?'Right ':'Left ')+n])),['Staff','Staff in the hand']];
+$('joint').innerHTML=JOINTS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');$('joint').value='UpperArm.R';
+const DIALS=[['rx','Forward, back',-180,180],['ry','Twist',-180,180],['rz','Sideways',-180,180],['px','Body left, right',-.5,.5],['py','Body height',.05,.9],['pz','Body front, back',-.5,.5]];
+$('dials').innerHTML=DIALS.map(([k,n,a,b])=>`<label class="dial" id="d-${k}"><span>${n}</span><input type="range" id="${k}" min="${a}" max="${b}" step="${k[0]==='r'?1:.005}"><output id="${k}v"></output></label>`).join('');
+const key=n=>n.replace('.',''),copy=o=>JSON.parse(JSON.stringify(o));
+function read(){const p={hips:bone.Hips.position.toArray().map(v=>+v.toFixed(4)),turn:{}};for(const [k] of JOINTS){const e=new THREE.Euler().setFromQuaternion(bone[k].quaternion,'XYZ');p.turn[k]=[e.x,e.y,e.z].map(v=>Math.round(v/R*10)/10)}return p}
+function apply(p){bone.Hips.position.fromArray(p.hips);for(const k in p.turn)if(bone[k])bone[k].rotation.set(...p.turn[k].map(v=>v*R),'XYZ')}
+function edit(p){if(pose)past.push(copy(pose));if(past.length>60)past.shift();pose=copy(p);if(!editing){editing=true;mixer.stopAllAction();go(false);$('name').textContent='Editing a pose';$('from').textContent='Tap a dot to choose a joint';lists()}apply(pose);dials();marks();keep()}
+function dials(){const j=$('joint').value,t=pose?pose.turn[j]:[0,0,0],h=pose?pose.hips:[0,.47,0];['rx','ry','rz'].forEach((k,i)=>{$(k).value=t[i];$(k+'v').textContent=Math.round(t[i])+'°'});['px','py','pz'].forEach((k,i)=>{$(k).value=h[i];$(k+'v').textContent=h[i].toFixed(2);$('d-'+k).hidden=j!=='Hips';$('d-'+k).style.display=j==='Hips'?'':'none'})}
+DIALS.forEach(([k],n)=>{let held=false;$(k).oninput=()=>{if(!mixer)return;const p=copy(editing?pose:read()),v=+$(k).value;if(n<3)p.turn[$('joint').value][n]=v;else p.hips[n-3]=v;if(held&&editing){pose=p;apply(p);dials();keep()}else{edit(p);held=true}};$(k).onchange=()=>held=false});
+$('joint').onchange=()=>{dials();marks()};
+$('take').onclick=()=>mixer&&edit(read());
+$('rest').onclick=()=>{if(!mixer)return;const p=read();p.hips=[0,.47,0];for(const k in p.turn)p.turn[k]=k==='Staff'?[90,0,0]:[0,0,0];edit(p)};
+$('undo').onclick=()=>{if(!past.length)return say('Nothing to undo');pose=past.pop();if(!editing){const p=pose;pose=null;edit(p)}else{apply(pose);dials();keep()}};
+$('zero').onclick=()=>{if(!mixer)return;const p=copy(editing?pose:read()),j=$('joint').value;p.turn[j]=j==='Staff'?[90,0,0]:[0,0,0];edit(p)};
+$('mirror').onclick=()=>{if(!mixer)return;const j=$('joint').value,o=j.endsWith('.R')?j.replace('.R','.L'):j.endsWith('.L')?j.replace('.L','.R'):null;if(!o)return say('Choose an arm or leg joint first');const p=copy(editing?pose:read()),[x,y,z]=p.turn[j];p.turn[o]=[x,-y,-z];edit(p);say('Copied')};
+$('at').oninput=()=>$('atv').textContent=(+$('at').value).toFixed(2)+' s';
+$('save').onclick=()=>{if(!mixer)return;const t=+$('at').value,p=copy(editing?pose:read());mine.keys=mine.keys.filter(k=>k.t!==t).concat({t,...p}).sort((a,b)=>a.t-b.t);$('at').value=Math.min(3,t+.25);$('at').oninput();show();keep();say('Key saved')};
+$('drop').onclick=()=>{const t=+$('at').value,n=mine.keys.length;mine.keys=mine.keys.filter(k=>k.t!==t);show();keep();say(n===mine.keys.length?'No key at this time':'Key removed')};
+function show(){$('keys').innerHTML=mine.keys.map((k,i)=>`<button data-k="${i}">${k.t.toFixed(2)} s</button>`).join('')||'No key yet';$('text').value=mine.keys.length?JSON.stringify(mine):''}
+$('keys').onclick=e=>{const k=mine.keys[e.target.dataset.k];if(k&&mixer){$('at').value=k.t;$('at').oninput();edit({hips:k.hips,turn:k.turn})}};
+function own(){const T=mine.keys.map(k=>k.t-mine.keys[0].t),e=new THREE.Euler(),q=new THREE.Quaternion();return new THREE.AnimationClip('mine',-1,[new THREE.VectorKeyframeTrack(bone.Hips.name+'.position',T,mine.keys.flatMap(k=>k.hips)),...JOINTS.map(([j])=>new THREE.QuaternionKeyframeTrack(bone[j].name+'.quaternion',T,mine.keys.flatMap(k=>q.setFromEuler(e.set(...k.turn[j].map(v=>v*R),'XYZ')).toArray())))])}
+$('run').onclick=()=>{if(!mixer)return;if(mine.keys.length<2)return say('Save two keys first');start('mine',own());go(true)};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('text').value);say('Copied')}catch{$('text').select();say('Press Ctrl+C to copy')}};
+const good=m=>m&&Array.isArray(m.keys)&&m.keys.every(k=>Number.isFinite(k.t)&&k.hips?.length===3&&k.hips.every(Number.isFinite)&&JOINTS.every(([j])=>k.turn?.[j]?.length===3&&k.turn[j].every(Number.isFinite)));
+$('load').onclick=()=>{let m;try{m=JSON.parse($('text').value)}catch{}if(!good(m))return say('This text is not an animation from this page');mine={keys:m.keys.sort((a,b)=>a.t-b.t)};show();keep();say('Loaded')};
+function keep(){try{localStorage.setItem('shaman-motion',JSON.stringify(mine))}catch{}}
+function marks(){const on=$('bones').checked||editing;for(const s of spots){s.visible=on;s.material.color.set(editing&&s.userData.j===$('joint').value?'#3ce0d0':'#fff6e0')}if(root?.lines)root.lines.visible=on}
+const ray=new THREE.Raycaster();let down=[0,0];$('view').addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+$('view').addEventListener('click',e=>{if(Math.hypot(e.clientX-down[0],e.clientY-down[1])>6||!spots.some(s=>s.visible))return;const b=$('view').getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),cam);const h=ray.intersectObjects(spots)[0];if(h){$('joint').value=h.object.userData.j;dials();marks()}});
+function fit(){const b=$('stage').getBoundingClientRect();pen.setPixelRatio(Math.min(devicePixelRatio,2));pen.setSize(b.width,b.height,false);cam.aspect=b.width/b.height;cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(fit);ro.observe($('stage'));fit();look('Three-quarter');
+const clock=new THREE.Clock();
+function draw(){const dt=Math.min(clock.getDelta(),.1)*$('speed').value;
+if(mixer&&act&&!editing){if(playing){mixer.update(dt);const p=clips[current]?.speed;if(p)for(const s of stones){s.position.z-=p*dt;if(s.position.z<-3.5)s.position.z+=7}}$('time').value=act.time}
+orbit.update();pen.render(scene,cam);if(mixer)small();requestAnimationFrame(draw)}
+draw();
+async function bring(){window.createImageBitmap=undefined;const r=await fetch('shaman.glb');if(!r.ok)throw Error(r.status);const all=2262652,bits=[],rd=r.body.getReader();let n=0;for(;;){const{done,value}=await rd.read();if(done)break;bits.push(value);n+=value.length;$('got').textContent=Math.min(99,Math.round(n/all*100))+'%'}
+const buf=await new Blob(bits).arrayBuffer();new THREE.GLTFLoader().parse(buf,'',g=>{root=g.scene;scene.add(root);
+root.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;o.frustumCulled=false;o.layers.enable(1)}});
+for(const [k] of JOINTS)bone[k]=root.getObjectByName(key(k));staffMesh=bone.Staff.isMesh?bone.Staff:bone.Staff.children.find(o=>o.isMesh);
+for(const [k] of JOINTS){const s=new THREE.Mesh(new THREE.SphereGeometry(k.startsWith('Fingers')?.007:.011,12,8),new THREE.MeshBasicMaterial({depthTest:false,transparent:true}));s.renderOrder=9;s.userData.j=k;bone[k].add(s);spots.push(s)}
+root.lines=new THREE.SkeletonHelper(bone.Hips);root.lines.material.linewidth=2;scene.add(root.lines);
+g.parser.json.animations.forEach((a,i)=>clips[a.name]=Object.assign(g.animations[i],a.extras));
+mixer=new THREE.AnimationMixer(root);start(current);dials();show();$('wait').hidden=true;$('wait').style.display='none';window.stage={start,go,look,act:()=>act,mixer,bone}},e=>{throw e})}
+const boot=d=>{let m=d?.mine;if(!m)try{m=JSON.parse(localStorage.getItem('shaman-motion'))}catch{}if(good(m))mine=m;bring().catch(e=>$('wait').textContent='The model did not load ('+e.message+'). Reload the page to try again.')};
+window.claude?.hot?.snapshot?.(()=>({mine}));window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
