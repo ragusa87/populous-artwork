@@ -53,7 +53,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
 | `fall` | falling onto its back, then lying dead | ready | `Death_A` or `Death_B` (KayKit) |
-| `drown` | flailing in deep water, one arm raised; each arm wholly above the water or wholly under it, never cut at the elbow | by hand | |
+| `drown` | flailing in deep water, head tipped back and face to the sky, one arm raised; each arm wholly above the water or wholly under it, never cut at the elbow | by hand | |
 | `flung` | thrown through the air, arms spread, spinning around the vertical axis | by hand | one held pose; the game can spin the body |
 | `tumble` | rolling down a slope | adapt | `Roll` (UAL1), looped |
 | `panic` | running in panic, or on fire | adapt | a run, with waving arms |
