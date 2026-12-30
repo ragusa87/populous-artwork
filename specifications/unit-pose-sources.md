@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 173 variations, at least 3 per pose (one for `victory`),
+Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 175 variations, at least 3 per pose (one for `victory`),
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -13,7 +13,7 @@ They play side by side, with a 2 against 2 fight, in the
 |---|---|---|---|---|
 | **KayKit**: [Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | Kay Lousberg | CC0 1.0 | 47 | npm package `@nice2dev/assets-3d-games` 1.1.0, whose notices state CC0 |
 | **UAL1**: [Universal Animation Library](https://quaternius.itch.io/universal-animation-library), free version | Quaternius | CC0 1.0 | 20 | GitHub copy `j-ponzo/gltf-universal-animation-library`, commit `e24c23cf` |
-| **ours** | keyframed for this project with Claude | no third-party material | 117 | |
+| **ours** | keyframed for this project with Claude | no third-party material | 119 | |
 
 Both packs came through copies, because their own pages could not be reached. Before shipping, download them again from the
 authors' pages and confirm the licence there. UAL2 has not been obtained, so none of its clips are here.
@@ -40,8 +40,8 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 (both moves stay kept on their own).
 
 **Still open:** only `taunt_hide`. The owner reads it and `taunt_wave` as combat transitions: from the guard, through one move,
-back to the same guard, with no wave and no hidden eyes. `taunt_wave` is `Switching feet, then back`; for `taunt_hide`, three
-versions are left to choose from. The theatre plays a whole fight, in the order of [unit-poses.md](unit-poses.md) "When the
+back to the same guard, with no wave and no hidden eyes. `taunt_wave` is `Switching feet, then back`. `taunt_hide` is
+only a bend of the knees that firms up the guard; the light or the lower version is still to be chosen. The theatre plays a whole fight, in the order of [unit-poses.md](unit-poses.md) "When the
 game plays each pose".
 The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
@@ -152,9 +152,11 @@ order, so it needs no extra drawing.
 | `taunt_hide` | Bob and weave, fists at the face | ours |  | made | ours | dropped |
 | `taunt_hide` | Rocking back behind the guard | ours |  | made | ours | dropped |
 | `taunt_hide` | Duck and weave, fists at the chest | ours |  | made | ours | dropped |
-| `taunt_hide` | Stamping the front foot | ours |  | made | ours | open |
-| `taunt_hide` | Step back, then lean in | ours |  | made | ours | open |
-| `taunt_hide` | Coiling up, fist drawn back | ours |  | made | ours | open |
+| `taunt_hide` | Stamping the front foot | ours |  | made | ours | dropped |
+| `taunt_hide` | Step back, then lean in | ours |  | made | ours | dropped |
+| `taunt_hide` | Coiling up, fist drawn back | ours |  | made | ours | dropped |
+| `taunt_hide` | Knees bend a little, firm on guard | ours |  | made | ours | open |
+| `taunt_hide` | Knees bend more, weight down | ours |  | made | ours | open |
 | `taunt_wave` | Switching feet, then back | ours |  | made | ours | **kept** |
 | `taunt_wave` | Rolling the shoulder, arm full circle | ours |  | made | ours | dropped |
 | `taunt_wave` | Sweeping the lead arm aside | ours |  | made | ours | dropped |
