@@ -451,6 +451,44 @@ Terrain, village and people together from the game camera, no magic: the coheren
 - **Check:** the fixes of [lessons.md](lessons.md) "Still open"; the Shaman present; temple on the ground; stone axes;
   nothing blocking a door.
 
+### `a.env.buildings.text`
+- **Shows:** every building of the universe in one village, no people, text only: a quick check, not a replacement for Step 3
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** `a.env.overview.text` and the Step 3 building entries
+- **Attach:** none
+- **Prompt:** complete as below (preamble and avoid list included, do not add them again)
+
+  ```
+  Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like a stop-motion claymation set photographed from above. Every building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes, soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; do not use golden light or bright turquoise anywhere. Invented culture of river-valley builders who use clay, reed, thatch and timber.
+
+  An empty village with no people and no animals: only buildings, terrain, water and trees. A wide view of a lush river valley, seen from a high strategy-game camera about 50 degrees down, far enough to show the whole village. Terrain: a winding jade river with deep blue water in the middle, a pale sand rim, bright valley grass, deep meadow with flat-topped umbrella trees and round trees, red-earth slopes and low ochre sandstone mesas in the distance with horizontal red and ochre strata on their cliffs. Calm, low-contrast ground so the buildings stand out.
+
+  Exactly twelve structures, well spaced, none hidden behind another, each with a clearly different silhouette.
+
+  Ten village buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall, facing the camera, with open ground in front of it. Each has a painted flat saturated blue band around its walls and a small blue pennant on its highest point:
+  1. a small family hut: one drum-shaped adobe hut with a thick thatch cone roof;
+  2. a medium family hut: the same hut with a second drum joined to it;
+  3. a large family hut: the same hut with three joined drums around a small open yard, a log pile at its side;
+  4. a warrior training hut: a long oval adobe hall with a low thatch roof, a row of padded wooden sparring posts to one side of the door;
+  5. a temple: a tall round clay hall under a high layered thatch roof, a ring of wooden posts holding the eaves, cream dash paintings on the walls, no platform, no steps;
+  6. a fire warrior training hut: a kiln-like clay dome with a short soot-blackened chimney giving off a thin wisp of smoke, one brazier post with small ember-red coals on each side of the door;
+  7. a spy training hut: a low, half-sunken clay dome with a low door level with the ground outside, a reed screen standing to one side of the door without blocking it, a few dark umber cloth hangings;
+  8. a guard tower: a squat tapering clay tower built solid from the ground, its door at its foot, a drum lookout under a small thatch hat at the top;
+  9. a boat hut: an open thatched shed on the river bank, its door and whole floor on dry land, only a short reed jetty on posts running into the water, two empty reed boats beside it;
+  10. a balloon hut: a round timber workshop with no roof at all, its open top showing a half-sewn woven balloon envelope with blue bands lying folded inside, its pennant on a tall post. It is the only building without a roof; no finished or flying balloon.
+
+  Two ancient landmarks at the edge of the village, older and stranger than the huts, in soft-edged sandstone, with no blue band and no pennant:
+  11. a vault of knowledge: a beehive-shaped stone dome, one closed stone slab door at ground level in the middle of its front, a crown of clay petals folded shut on its top;
+  12. a stone head totem: a weathered sandstone face on a low plinth, with a wide clear ring of flat ground all around it.
+
+  No spell, no magic effect, no people anywhere in the image.
+
+  Avoid: people, figures, villagers, animals, extra buildings, 2D illustration, drawn outlines, flat painting, temples on platforms or steps, walls or fences around doors, ladders, raised doors, buildings on stilts or legs, metal, stone castles, ruins, glowing buildings, neon colours, photorealism, fine noisy texture, real-world sacred symbols, turquoise paint, gold coins, food stores, stone blocks as resources, pottery piles that look like food storage, logos, text, labels, watermarks, any existing game's characters or style.
+  ```
+
+- **Check:** all twelve present and distinct; no people; one ground-level door each, nothing blocking it; only the balloon
+  hut open on top; boat hut floor on land. If some are missing or merged, split it into two images (1-6, then 7-12).
+
 ## Step 6 — Magic and UI
 
 Last, against the finished scene: a spell must be the loudest thing on screen.
