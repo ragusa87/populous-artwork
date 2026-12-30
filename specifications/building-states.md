@@ -150,6 +150,7 @@ roof, a tribe banner up on an occupied tower) is an option for each universe [ou
   - The guard tower is entered like the others, by a door at its foot; its occupant is inside it, not standing on
     top, and the tower's height is drawn as part of the building, not as a platform reached by a ladder.
   - The boat hut stands on the shore with its door and floor on land; only a jetty may stand on posts in the water.
+    In the game the jetty is on the side opposite the door, and the boat is launched from there: keep both sides open.
 
 ## 5. Which buildings this applies to
 

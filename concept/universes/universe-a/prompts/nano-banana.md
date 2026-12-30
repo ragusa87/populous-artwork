@@ -192,7 +192,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed standing on the shore, its door and floor on land, only a short reed jetty on posts running into the water, reed boats inside. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal boat hut in a village: an open thatched shed standing on the shore, its door and floor on land, only a short reed jetty on posts running into the water on the side opposite the door, an empty boat cradle inside, no boat. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.

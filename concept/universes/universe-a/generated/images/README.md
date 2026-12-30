@@ -11,6 +11,7 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|
+| <a href="a_building_boat_v01.jpg"><img src="a_building_boat_v01.jpg" width="320"></a> | [a_building_boat_v01](a_building_boat_v01.md) | candidate; the boat hut, open and empty, with a jetty | none: a follow-up from the boat hut, in the sidecar |
 | <a href="a_building_hut_large_v01.png"><img src="a_building_hut_large_v01.png" width="320"></a> | [a_building_hut_large_v01](a_building_hut_large_v01.md) | candidate; the large hut: a second floor on the medium hut | none: a follow-up from the double hut, in the sidecar |
 | <a href="a_building_hut_large_v02.png"><img src="a_building_hut_large_v02.png" width="320"></a> | [a_building_hut_large_v02](a_building_hut_large_v02.md) | candidate; the large hut with the medium hut's plank door | none: a composite |
 | <a href="a_building_hut_medium_v01.png"><img src="a_building_hut_medium_v01.png" width="320"></a> | [a_building_hut_medium_v01](a_building_hut_medium_v01.md) | candidate; the medium hut with a plank door | none: a follow-up from the double hut, in the sidecar |
