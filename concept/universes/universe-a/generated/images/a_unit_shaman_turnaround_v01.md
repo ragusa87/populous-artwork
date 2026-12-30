@@ -3,13 +3,13 @@
 ![a_unit_shaman_turnaround_v01](a_unit_shaman_turnaround_v01.jpg)
 
 - **Prompt id:** `a.unit.shaman.turnaround` (T-pose variant without the staff)
-- **Tool / model:** Nano Banana (to confirm; exact model to fill in)
-- **Plan / licence terms:** to fill in
+- **Tool / model:** Nano Banana 3 (as named by the owner)
+- **Plan / licence terms:** Pro plan (terms not checked yet)
 - **Date:** 2026-12-30
 - **By:** to fill in
 - **Status:** candidate (the owner likes it as it is)
-- **Parent:** to confirm
-- **References given:** to confirm
+- **Parent:** none (text only, nothing attached)
+- **References given:** none
 - **Settings:** 1024 x 1024 (1:1), JPEG as received
 
 ## Prompt (exactly as sent)
