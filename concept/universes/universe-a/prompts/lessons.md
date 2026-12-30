@@ -11,6 +11,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [v03](../generated/images/a_env_overview_v03.md) | the text-only overview prompt, nothing attached | right gameplay (camera, tribe blue, 7 kinds, doors), but a **2D illustration**, not clay |
 | [v04](../generated/images/a_env_overview_v04.md) | v03 with the **clay preamble** | **clay diorama**: the style reference; Shaman missing, temple on steps, metal axes |
 | [v05](../generated/images/a_env_overview_v05.md) | a follow-up in v04's conversation: "edit the image, remove the fence, all buildings accessible without stairs" | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
+| [shaman v01](../generated/images/a_unit_shaman_turnaround_v01.md) | T-pose turnaround without the staff (prompt to confirm) | the owner likes it as it is; T-pose and four matching views right; **full-face mask**, beaded braids, two-piece outfit: all against the README |
 
 ## Lessons (kept in the prompts and specs)
 
@@ -40,6 +41,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
   keep turquoise on her alone (an exception written in the README) or change the mask to bone cream with blue
   painted lines and the stone to plain river jade. Her feather fan must stand above the head, not frame the face like
   a real headdress.
+- **Shaman's mask**: the shaman sheet the owner likes has a full-face mask, against the half-mask rule. To decide: an
+  exception for this design, or a half-mask edit.
 - **Temple**: the README's round clay hall has not been generated yet (v05 used v04's pavilion, without steps).
 - **Stone axes** on wooden hafts for braves: still metal in v05 (the prompt sent did not ask for stone yet).
 - **Boat hut** floor on land: right in v04, wrong in v03 and v05: keep checking.
