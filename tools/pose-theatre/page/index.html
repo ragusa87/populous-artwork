@@ -37,7 +37,7 @@ section{padding-block:clamp(30px,4.5vw,60px)}section>.in{display:grid;gap:18px}
 .pose header{all:unset;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}
 .pose header p{color:#e6cfa8}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,184px),1fr));gap:12px}
-#og{grid-template-columns:minmax(0,520px)}
+
 .duo .grid,.grid.duo{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
 .card{background:var(--sand);color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .card canvas{width:100%;display:block;aspect-ratio:1;background:#dfc08a}.duo .card canvas{aspect-ratio:1.35}
@@ -55,11 +55,11 @@ textarea{width:100%;min-height:110px;font:16px/1.4 "Nunito Sans",sans-serif;bord
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.duo{grid-template-columns:minmax(0,1fr)}#stage{height:54vh}table{font-size:14px}}
 [hidden]{display:none!important}
 </style></head><body>
-<header><div class="in"><h1>Unit pose theatre</h1><p>Every pose now has at least one chosen version. Below, a whole fight plays in the order the game follows, from the first shove to the winner. “Like in the game” shows it as the game would: ready-made pictures, a few a second. Feet stay planted and step when a unit moves or changes pose.</p></div></header>
+<header><div class="in"><h1>Unit pose theatre</h1><p>Every pose has a chosen version. Below, a whole fight plays in the order the game follows, from the first shove to the winner. “Like in the game” shows only ready-made pictures, as the game would, with short returns to guard between the moves.</p></div></header>
 <div id="stage"><canvas id="big" aria-label="A fight between a blue and a red unit on a village green, from the approach to the winner"></canvas><div id="say" aria-hidden="true"><p id="s0"></p><p id="s1"></p></div><div id="load"><span id="lt">Loading the animations</span><i><b id="lb"></b></i></div></div>
 <div style="background:var(--um2)"><div class="in bar" id="ctl"></div></div>
-<nav><div class="in"><a href="#open">Last choice</a><a href="#combined">Combined</a><a href="#duels">Duels</a><a href="#basics">Basics</a><a href="#work">Work</a><a href="#fight">Fight</a><a href="#hurt">Hurt and dying</a><a href="#sermon">Sermon</a><a href="#other">Other</a><a href="#pick">Your choices</a><a href="#src">Sources</a></div></nav>
-<section id="open" class="duo"><div class="in"><h2>Last choice: taunt_hide</h2><p>The knees bend once, to stand firmer on guard. The blue unit was just shoved: it gets up, <b>bends at the red mark</b>, the attacker charges, and the first blow lands.</p><div class="bar" id="octl"></div><div class="grid duo" id="og"></div></div></section>
+<nav><div class="in"><a href="#open">Back to guard</a><a href="#combined">Combined</a><a href="#duels">Duels</a><a href="#basics">Basics</a><a href="#work">Work</a><a href="#fight">Fight</a><a href="#hurt">Hurt and dying</a><a href="#sermon">Sermon</a><a href="#other">Other</a><a href="#pick">Your choices</a><a href="#src">Sources</a></div></nav>
+<section id="open" class="duo"><div class="in"><h2>Back to guard</h2><p>Short extra animations for the moves that do not end on guard. <b>The return starts at the red mark.</b> Compare it with a straight cut. The other chosen moves already end on guard and need nothing.</p><div class="bar" id="octl"></div><div class="grid duo" id="og"></div></div></section>
 <section id="combined" class="duo" style="background:#6d2f1d"><div class="in"><h2>Combined moves</h2><p>Made by joining poses you kept. The spirit is the one you asked for; the others are suggestions.</p><div class="grid duo" id="cg"></div></div></section>
 
 <div style="background:var(--um2)"><div class="in bar" id="dctl"></div></div>

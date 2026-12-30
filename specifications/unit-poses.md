@@ -118,6 +118,13 @@ up at once.
   turn twice.
 - To draw: one held body, or a short loop of the limbs at 8 frames a second.
 
+### Returns to guard
+
+The game shows ready-made pictures and cannot blend two poses, so a move that does not end on guard needs a short extra pose:
+2 to 5 pictures at 12 a second, with real steps when the feet must move. Nothing is needed *into* a blow or a hit: they are
+sudden. A brave needs 21 such pictures in 8 directions, about 1.2 MB (estimate from today's files). The game's code would have
+to play them; it does not yet. The files: [tools/pose-theatre/export](../tools/pose-theatre/export/README.md).
+
 ### All poses
 
 | Pose | When | How long |

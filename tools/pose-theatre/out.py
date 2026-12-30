@@ -7,6 +7,7 @@ HELD={'club':'R','arm':'R','axe':'R','hammer':'R','staff':'R','torch':'R','fruit
 def _fx(o): return fix(o['clip'],HELD.get(o.get('prop'),''),o['kind']=='made')
 with ProcessPoolExecutor() as _e:
     for o,c in zip(OUT,_e.map(_fx,OUT,chunksize=6)): o['clip']=c
+import returns; OUT+=returns.make(OUT)
 def tip(o,which):
     c=o['clip']; P=fk(c.W,c.hip)
     if which=='W': # middle of the blade: .55 along the grip axis (+z of the hand)
