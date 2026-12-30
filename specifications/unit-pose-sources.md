@@ -49,7 +49,7 @@ no parry was kept or dropped.
 |---|---|---|
 | Spirit: out of the body, then spiralling up | `fall` Dramatic death, `spirit` Sitting up out of the body, `spirit` Spiralling up | asked for by the owner |
 | Sermon round: bowed, lift, held high | `preach_hold` Head bowed over it, `preach_raise` Slow lift, two hands, `preach_high` Both arms up, still | suggestion |
-| Thrown: spins, lands rolling, gets up | `flung` Upright spin, arms spread, `tumble` Forward rolls | suggestion |
+| Lands rolling, gets up | a short landing (ours), `tumble` Forward rolls | asked for by the owner |
 | Jump: leap, then two-foot stomp | `jump` Take-off and landing, `jump` Two-foot stomp to flatten | suggestion |
 | Pedalling: forward, stop, backward | `pedal` Racing, leaning in | asked for by the owner |
 
