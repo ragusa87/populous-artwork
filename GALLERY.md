@@ -14,6 +14,14 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_front.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, game version</b></a><br>candidate; 2,619 triangles, ready to try in the game</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_stages.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_stages.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, being built</b></a><br>scaffold, 1 and 2 pieces of wood of 3, roof off</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_back.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, game version, back</b></a><br>the same model</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_size.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_size.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, at its size in the game</b></a><br>default view, screen 1080 px high</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01 (3D model)</b></a><br>candidate; the medium hut by parts, Tripo3D (colours are ours)</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01, roof off</b></a><br>candidate; the same model, hollow inside</td>
 </tr>
