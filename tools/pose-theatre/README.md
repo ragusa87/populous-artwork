@@ -1,0 +1,41 @@
+# Pose theatre
+
+The page where the unit animations are judged and chosen, and the code that makes them. It plays a whole fight in the order
+of the game, every pose with its variations, and the duels. The owner prefers it to `tools/unit-motion` (2026-12-30).
+Private copy of the page on claude.ai: <https://claude.ai/artifact/AAfsuRc6TfwCWtjaexntoB>.
+
+The choices are in [unit-pose-sources.md](../../specifications/unit-pose-sources.md), what each pose is for in
+[unit-poses.md](../../specifications/unit-poses.md).
+
+## See it
+
+```sh
+python3 -m http.server -d tools/pose-theatre/page
+```
+
+Then open <http://localhost:8000>. It loads three.js from the internet.
+
+## Rebuild
+
+Needs Python with NumPy and SciPy (`all` also needs scikit-image and Pillow), and two CC0 clip libraries:
+
+- `UAL`: a clone of <https://github.com/J-Ponzo/gltf-universal-animation-library> (Quaternius);
+- `KAYKIT`: the folder `files/kaykit-animations` of the npm package `@nice2dev/assets-3d-games` 1.1.0 (Kay Lousberg).
+
+```sh
+UAL=<folder> KAYKIT=<folder> sh tools/pose-theatre/build.sh        # the animations
+UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh all   # and the bodies
+```
+
+`SHAMAN_TEX` holds the `*_part_<n>_basecolor.jpg` pictures of the Shaman's Tripo3D export.
+
+## Files
+
+- `poses.py`: every variation, as body positions at a few moments, or taken from a library.
+- `rig.py`, `arms.py`: the shared skeleton of 17 joints, arm and leg solving, moving library clips onto it.
+- `bodies.py`, `shaman.py`: the clay test figures and the Shaman, simplified, in `data/`.
+- `out.py`: writes `page/data/clips.json`.
+- `page/app.js`: the page: the fight, the duels, the cards, the choices, the "Like in the game" view.
+- `tests/`: pictures and checks with Playwright, for example `node tests/sim.js` (long fights, no errors) and
+  `node tests/sheet.js out.jpg taunt_hide,taunt_wave` (moments of each clip). `THREE` gives the path of `three.min.js`
+  0.147.

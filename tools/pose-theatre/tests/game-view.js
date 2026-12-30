@@ -1,0 +1,8 @@
+require('./shot')(async g=>{const t0=Date.now();const r=await g.evaluate(()=>{const el=document.getElementById('big'),cv=document.createElement('canvas');const S=[['close','4'],['game','1'],['game','2'],['game','4']],W=460,H=280;cv.width=W*4;cv.height=H*4;const x=cv.getContext('2d');__t.setPlay(false);let row=0,jumps={};
+let prev=null;const lab=a=>a.clip.pose+':'+a.clip.label;
+for(let i=0;i<24*24;i++){__fast(1/24);
+ // measure jump at every clip change, in game playback
+ for(const a of[__t.big.p[0].A,__t.big.p[0].B]){a.picture();a.g.updateMatrixWorld(true);const P=[4,7,10,13,16].map(j=>{const v=a.bones[j].getWorldPosition(new THREE.Vector3());return v});if(a._l&&a._l!==lab(a)){const m=Math.max(...P.map((p,k)=>p.distanceTo(a._P[k])));const k=a._l+' > '+lab(a);jumps[k]=Math.max(jumps[k]||0,m)}a._l=lab(a);a._P=P;a.mesh.rotation.y=0;a.apply(0)}
+ if([66,140,150,205].includes(i)){S.forEach(([v,d],c)=>{__t.opt.view=v;__t.opt.detail=d;__t.drawBig(0);x.imageSmoothingEnabled=d==='4';const w=el.width*.5,hh=w*H/W;x.drawImage(el,(el.width-w)/2,(el.height-hh)*.62,w,hh,c*W,row*H,W,H);x.fillText(v+' '+d+'x '+el.width+'x'+el.height,c*W+5,row*H+12)});row++;__t.opt.view='close';__t.drawBig(0)}}
+return[cv.toDataURL('image/jpeg',.9),Object.entries(jumps).sort((a,b)=>b[1]-a[1]).map(([k,v])=>(v*21*1).toFixed(1)+' base px  '+k)]});require('fs').writeFileSync('gv.jpg',Buffer.from(r[0].split(',')[1],'base64'));console.log(r[1].join('\n'));
+await g.click('#detail-2');console.log(await g.evaluate(()=>[__t.opt.view,__t.opt.detail,document.getElementById('stage').className,document.documentElement.scrollWidth].join()))})

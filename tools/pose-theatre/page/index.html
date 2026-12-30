@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit pose theatre</title>
+<meta name="claude:search" content="An animation viewer for tribal strategy-game units made of clay. A 2-against-2 fight plays on a village green, then every unit pose is shown in at least three moving variations, and attack and reaction pairs play in sync. Each clip shows its source and licence. People mark clips Keep or Drop and copy their choices. Also: animation library, pose gallery, motion catalogue.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--um:#2a1810;--um2:#3b2317;--sand:#ecd3a0;--straw:#d8b76a;--ochre:#d9893b;--ink:#2a1810;--cream:#f8ebd2;--blue:#2f62c9;--red:#c4392d;--jade:#2f7f73}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--um);color:var(--cream);color-scheme:dark;font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:22px}
+p{margin:0;max-width:68ch}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--ochre);color:var(--ink);padding-block:22px 18px}
+header .in{display:grid;gap:8px}
+#stage{position:relative;height:min(62vh,600px);min-height:360px;background:#f0c98a;overflow:hidden}
+#stage canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+#stage.px canvas{image-rendering:pixelated}
+#load{position:absolute;inset:0;display:grid;place-content:center;gap:10px;color:var(--ink);text-align:center;font-weight:700;background:#f0c98a}
+#load i{display:block;width:240px;height:10px;border-radius:9px;background:#0002;overflow:hidden}#load i b{display:block;height:100%;width:0;background:var(--ink)}
+#say{position:absolute;left:0;right:0;top:12px;display:grid;gap:6px;justify-items:center;pointer-events:none;padding-inline:12px}
+#say p{background:#2a1810e6;border-radius:99px;padding:5px 14px;font-size:14px;font-weight:600;text-align:center}
+#say p:empty{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;padding-block:14px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:5px}legend{padding:0;font-size:14px;font-weight:700;margin-bottom:5px}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+button,select{font:700 15px/1.1 "Nunito Sans",system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:12px;border:0;background:var(--um2);color:var(--cream);cursor:pointer}
+select{font-size:16px;width:100%}button:hover{filter:brightness(1.2)}
+button[aria-pressed=true]{background:var(--straw);color:var(--ink)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+input[type=range]{width:100%;min-height:44px;accent-color:var(--straw)}
+nav{position:sticky;top:0;z-index:5;background:var(--jade)}
+nav .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:14px 12px;font-weight:700;text-decoration:none;border-radius:10px}nav a:hover{background:#0002}
+section{padding-block:clamp(30px,4.5vw,60px)}section>.in{display:grid;gap:18px}
+.pose{display:grid;gap:12px;padding-top:22px;border-top:2px solid #ffffff1f}
+.pose header{all:unset;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}
+.pose header p{color:#e6cfa8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,184px),1fr));gap:12px}
+#og{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));max-width:1240px}
+.duo .grid,.grid.duo{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.card{background:var(--sand);color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card canvas{width:100%;display:block;aspect-ratio:1;background:#dfc08a}.duo .card canvas{aspect-ratio:1.35}
+.card>div{padding:10px 12px 12px;display:grid;gap:3px;flex:1;align-content:start}
+.card strong{line-height:1.2}.card small{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.bar button{background:#5a3a24}.bar button[aria-pressed=true]{background:var(--straw)}
+.card .v{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto;padding-top:8px}
+.card .v button{background:#c9a565;color:var(--ink);padding:0 6px;font-size:14px}
+.card .v button[data-v=keep][aria-pressed=true]{background:#23724f;color:#fff}.card .v button[data-v=drop][aria-pressed=true]{background:#a32c22;color:#fff}
+.card.drop canvas{opacity:.4}
+.tl{position:relative;height:8px;background:#0002;overflow:hidden}.tl b{position:absolute;inset:0 auto 0 0;width:0;background:var(--jade)}.tl i{position:absolute;top:0;bottom:0;width:4px;background:var(--red)}
+#pick{background:var(--straw);color:var(--ink)}#pick button{background:var(--ink);color:var(--cream);justify-self:start}
+textarea{width:100%;min-height:110px;font:16px/1.4 "Nunito Sans",sans-serif;border-radius:12px;border:0;padding:12px;background:var(--cream);color:var(--ink)}
+#src{background:var(--jade)}#src table{border-collapse:collapse;width:100%}#src th,#src td{text-align:start;padding:9px 10px 9px 0;border-bottom:1px solid #fff4;vertical-align:top}.scroll{overflow-x:auto}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.duo{grid-template-columns:minmax(0,1fr)}#stage{height:54vh}table{font-size:14px}}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div class="in"><h1>Unit pose theatre</h1><p>One pose is left to choose: see the three ideas under the fight. Below, a whole fight plays in the order the game follows, from the first shove to the winner. “Like in the game” shows it as the game would: ready-made pictures, a few a second, with no blending between poses.</p></div></header>
+<div id="stage"><canvas id="big" aria-label="A fight between a blue and a red unit on a village green, from the approach to the winner"></canvas><div id="say" aria-hidden="true"><p id="s0"></p><p id="s1"></p></div><div id="load"><span id="lt">Loading the animations</span><i><b id="lb"></b></i></div></div>
+<div style="background:var(--um2)"><div class="in bar" id="ctl"></div></div>
+<nav><div class="in"><a href="#open">Still to choose</a><a href="#combined">Combined</a><a href="#duels">Duels</a><a href="#basics">Basics</a><a href="#work">Work</a><a href="#fight">Fight</a><a href="#hurt">Hurt and dying</a><a href="#sermon">Sermon</a><a href="#other">Other</a><a href="#pick">Your choices</a><a href="#src">Sources</a></div></nav>
+<section id="open" class="duo"><div class="in"><h2>One pose left: taunt_hide</h2><p>Three new ideas. <b>No ducking, no wave, no hands at the face.</b> Each takes one second, and starts and ends on the same guard. The first three fights above use them, one each, just before the first blow.</p><div class="grid duo" id="og"></div></div></section>
+<section id="combined" class="duo" style="background:#6d2f1d"><div class="in"><h2>Combined moves</h2><p>Made by joining poses you kept. The spirit is the one you asked for; the others are suggestions.</p><div class="grid duo" id="cg"></div></div></section>
+
+<div style="background:var(--um2)"><div class="in bar" id="dctl"></div></div>
+<section id="duels" class="duo"><div class="in"><h2>Duels: one strikes, the other answers</h2><p>The red mark is the moment of contact. The answer is timed from it, and the distance between the two is set from the measured reach of the blow. “Fights back” means the defender attacks in the same breath.</p><div class="grid duo" id="dg"></div></div></section>
+<div id="lib"></div>
+<section id="pick"><div class="in"><h2>Your choices</h2><p id="cnt">Nothing marked yet. Use Keep and Drop on any card.</p><p>A duel you keep also keeps its attack and its reaction.</p><textarea id="ptxt" readonly aria-label="Your choices as text"></textarea><button id="copy">Copy my choices</button></div></section>
+<section id="src"><div class="in"><h2>Sources and licences</h2><p>Nothing here needs a credit or limits commercial use. The downloaded clips were moved onto one shared skeleton, so they differ slightly from the originals.</p><div class="scroll"><table><thead><tr><th>Source</th><th>Author</th><th>Licence</th><th>Clips used</th></tr></thead><tbody id="st"></tbody></table></div><p id="sn"></p></div></section>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -61,6 +61,7 @@ specifications/
   unit-pose-sources.md          every variation tried, with its source and licence
 templates/                      sidecar and prompt-entry templates
 tools/
+  pose-theatre/                 the unit animations, and the page to compare and choose them
   unit-motion/                  rig a unit, its poses, and a page to review and correct them
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)
