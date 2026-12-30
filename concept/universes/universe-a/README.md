@@ -1,6 +1,6 @@
 # Universe A — Sunfired Clay
 
-**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md).
+**Status:** exploration. Not selected, not rejected. Prompts: [prompts/](prompts/). Outputs: [generated/](generated/), images in the [gallery](generated/images/README.md), 3D in the [models](generated/models/README.md).
 Board: [board/](board/README.md).
 
 ## 1. Manifesto
