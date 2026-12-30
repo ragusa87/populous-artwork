@@ -20,6 +20,9 @@
 
 The images are Blender renders.
 
+Earlier generations of the same Shaman: `a_unit_shaman_v01.fbx` (shape only) and [a_unit_shaman_v02](a_unit_shaman_v02.md)
+(textured), 224,584 triangles each. **This GLB is the latest and the one we work from.**
+
 ## Prompt (exactly as sent)
 
 Image to 3D. Text hint, if any, to fill in.

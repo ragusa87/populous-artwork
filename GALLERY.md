@@ -34,6 +34,10 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01_back.png"><img src="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01.md"><b>a_unit_shaman_turnaround_v01, back</b></a><br>candidate; T-pose for Tripo3D</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v02_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_shaman_v02_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v02.md"><b>a_unit_shaman_v02</b></a><br>superseded (earlier 3D model)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_shaman_turnaround_v01.md"><b>a_unit_shaman_turnaround_v01, the sheet</b></a><br>candidate (the owner likes it as it is)</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_boat_back_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_building_boat_back_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_boat_back_v01.md"><b>a_building_boat_back_v01</b></a><br>candidate; the boat hut v02 from behind, open on the land side</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_boat_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_building_boat_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_boat_v02.md"><b>a_building_boat_v02</b></a><br>candidate; v01 open on the land side, no ladder, tribe blue added</td>
 </tr>

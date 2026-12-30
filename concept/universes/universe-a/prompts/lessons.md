@@ -55,6 +55,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
   keep turquoise on her alone (an exception written in the README) or change the mask to bone cream with blue
   painted lines and the stone to plain river jade. Her feather fan must stand above the head, not frame the face like
   a real headdress.
+- **Shaman's mask**: the shaman sheet the owner likes has a full-face mask, against the half-mask rule. To decide: an
+  exception for this design, or a half-mask edit.
 - **Temple**: the README's round clay hall has not been generated yet (v05 used v04's pavilion, without steps).
 - **Stone axes** on wooden hafts for braves: still metal in v05 (the prompt sent did not ask for stone yet).
 - **Boat hut** floor on land: right in v04, wrong in v03 and v05: keep checking.
