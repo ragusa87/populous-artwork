@@ -57,6 +57,8 @@ specifications/
   building-states.md            hut sizes; construction, damage, repair, fire, ashes (one mechanic)
   landmarks.md                  reincarnation site, totems and stone head, vault: function and states
   tribe-colour.md               one design for all tribes, told apart by a recoloured tribe element
+  unit-poses.md                 the 39 unit poses, when the game plays them, and where each animation could come from
+  unit-pose-sources.md          every variation tried, with its source and licence
 templates/                      sidecar and prompt-entry templates
 tools/
   unit-motion/                  rig a unit, its poses, and a page to review and correct them
