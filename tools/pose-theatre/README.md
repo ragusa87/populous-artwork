@@ -36,6 +36,24 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
 - `bodies.py`, `shaman.py`: the clay test figures and the Shaman, simplified, in `data/`.
 - `out.py`: writes `page/data/clips.json`.
 - `page/app.js`: the page: the fight, the duels, the cards, the choices, the "Like in the game" view.
+  Feet stay planted and step when the unit moves or changes pose (`feet` in `Actor`).
 - `tests/`: pictures and checks with Playwright, for example `node tests/sim.js` (long fights, no errors) and
   `node tests/sheet.js out.jpg taunt_hide,taunt_wave` (moments of each clip). `THREE` gives the path of `three.min.js`
   0.147.
+
+## Transitions, tested on sprites
+
+Sizes in base pixels: a unit is 34 high, drawn 4 times finer. Largest move of the head, a hand or a foot from one picture to
+the next, over the full fights (`tests/transitions.js`, 2026-12-30):
+
+| Change of pose | Typical | 1 in 10 is over |
+|---|---|---|
+| straight cut | 8.5 | 16.5 |
+| with transitions | 2.1 | 9.1 |
+
+- **Worth it:** one to three pictures between two poses, and feet that step instead of sliding (`tests/feet.js`). Feet near the
+  ground moved 57 to 129 m a minute before, 15 to 39 now, and what is left is steps, falls and getting up: a foot meant to be
+  planted moves 0.1 m a minute at most.
+- **Not worth it:** carrying each bone's speed over from one pose to the next. Compared with a plain blend it moved nothing by
+  more than 0.2 pixel in 9 moments out of 10 (1.6 at most), so it was removed.
+- In the game these pictures must be baked, as extra short poses; it has no skeleton at run time.

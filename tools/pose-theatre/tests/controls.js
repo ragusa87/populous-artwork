@@ -1,0 +1,1 @@
+const k=process.argv[2];require('./shot')(async g=>{await g.click('#view-game');await g.evaluate(()=>{for(let i=0;i<140;i++)__fast(1/24);__t.drawBig(0)});await g.screenshot({path:(process.argv[3]||'')+'c'+k+'.png'});console.log(await g.evaluate(()=>document.documentElement.scrollWidth))},{vp:k==='m'?{width:400,height:1100}:{width:1240,height:900}})
