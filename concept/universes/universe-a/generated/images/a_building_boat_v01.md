@@ -7,7 +7,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-30 (download date)
 - **By:** to fill in
-- **Status:** candidate
+- **Status:** candidate (superseded by v02)
 - **Parent:** the boat hut cut out of [a_buildings_v04.png](a_buildings_v04.md), enlarged, on a plain background
 - **References given:** that cut-out
 - **Settings:** 1024 x 1024 (1:1), JPEG. Original name `dock.jpeg`, unchanged.

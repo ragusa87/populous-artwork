@@ -19,6 +19,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [large hut v01](../generated/images/a_building_hut_large_v01.md) | a follow-up from the double hut alone: add a second floor, not a bigger area, door on the ground | **right the first time**: same footprint, door kept, same style; one building per image and one change works |
 | [medium hut v01](../generated/images/a_building_hut_medium_v01.md) | a follow-up from the double hut alone: "can you add a door to it" | the same hut with a plank door; its metal hinges, nails and ring are accepted (owner) |
 | [boat hut v01](../generated/images/a_building_boat_v01.md) | a follow-up from the boat hut alone: simpler, no boat, a dock outside, no water | **right shape**: empty cradle, jetty on one half of the sea side; land side walled, a ladder, no tribe blue |
+| [boat hut v02](../generated/images/a_building_boat_v02.md) | a follow-up from v01: "keep everything exactly the same", then a list of small changes | **every change made, nothing else moved**: several changes in one prompt work when each is named and placed |
 
 ## Lessons (kept in the prompts and specs)
 

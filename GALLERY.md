@@ -14,74 +14,75 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_boat_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_building_boat_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_boat_v01.md"><b>a_building_boat_v01</b></a><br>candidate; the boat hut, open and empty, with a jetty</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_boat_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_building_boat_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_boat_v02.md"><b>a_building_boat_v02</b></a><br>candidate; v01 open on the land side, no ladder, tribe blue added</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_boat_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_building_boat_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_boat_v01.md"><b>a_building_boat_v01</b></a><br>candidate (superseded by v02); the boat hut, open and empty, with a jetty</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_front.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game.md"><b>large hut, game version</b></a><br>candidate; 2,671 triangles, ready to try in the game</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_stages.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_stages.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game.md"><b>large hut, being built</b></a><br>scaffold, 1 and 2 pieces of wood of 3, roof off</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_back.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game.md"><b>large hut, game version, back</b></a><br>the same model</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_size.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game_size.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_game.md"><b>large hut, at its size in the game</b></a><br>default view, screen 1080 px high</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01.md"><b>a_building_hut_large_v01 (3D model)</b></a><br>candidate; the large hut by parts, Tripo3D</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_large_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_large_v01.md"><b>a_building_hut_large_v01, in parts</b></a><br>candidate; the same model, pulled apart</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v02.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_large_v02.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v02.md"><b>a_building_hut_large_v02</b></a><br>candidate; the large hut with the medium hut's plank door</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_front.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game.md"><b>small hut, game version</b></a><br>candidate; 2,457 triangles, ready to try in the game</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_stages.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_stages.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game.md"><b>small hut, being built</b></a><br>scaffold, 1 and 2 pieces of wood of 3, roof off</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_back.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game.md"><b>small hut, game version, back</b></a><br>the same model</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_size.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game_size.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_game.md"><b>small hut, at its size in the game</b></a><br>default view, screen 1080 px high</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01.md"><b>a_building_hut_small_v01 (3D model)</b></a><br>candidate; the small hut by parts, Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_small_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_small_v01.md"><b>a_building_hut_small_v01, in parts</b></a><br>candidate; the same model, pulled apart</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_small_v01.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_small_v01.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_small_v01.md"><b>a_building_hut_small_v01</b></a><br>candidate; the small hut: one drum of the medium hut, with its door</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_front.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, game version</b></a><br>candidate; 2,619 triangles, ready to try in the game</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_stages.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_stages.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, being built</b></a><br>scaffold, 1 and 2 pieces of wood of 3, roof off</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_back.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, game version, back</b></a><br>the same model</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_size.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game_size.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md"><b>medium hut, at its size in the game</b></a><br>default view, screen 1080 px high</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01 (3D model)</b></a><br>candidate; the medium hut by parts, Tripo3D (colours are ours)</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01, roof off</b></a><br>candidate; the same model, hollow inside</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01</b></a><br>candidate; the medium hut with a plank door</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v01.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_large_v01.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v01.md"><b>a_building_hut_large_v01</b></a><br>candidate; the large hut: a second floor on the medium hut</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v05.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v05.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v05.md"><b>a_buildings_v05</b></a><br>candidate; v04 with the small, medium and large round huts</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v04.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v04.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v04.md"><b>a_buildings_v04</b></a><br>candidate (superseded by v05); mix of v03 and v02: open boat hut, empty roofless balloon hut</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v03.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v03.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v03.md"><b>a_buildings_v03</b></a><br>candidate (superseded by v04); better boat hut, unwanted balloon</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v02.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v02.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v02.md"><b>a_buildings_v02</b></a><br>candidate; training huts, boat and balloon huts, pyramid, in v01's style</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_buildings_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v01.md"><b>a_buildings_v01</b></a><br>candidate; the image given to Tripo3D for the first model</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_buildings_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_buildings_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_buildings_v01.md"><b>a_buildings_v01 (3D model)</b></a><br>candidate; first 3D model: ten buildings, Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_buildings_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_buildings_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_buildings_v01.md"><b>a_buildings_v01, game camera</b></a><br>candidate; the same model from 30 degrees down</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.md"><b>a_env_overview_v01</b></a><br>candidate</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.md"><b>a_env_overview_v05</b></a><br>candidate (the best Universe A scene so far)</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.md"><b>a_env_overview_v04</b></a><br>candidate (style reference for Universe A)</td>
-<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.md"><b>a_env_overview_v03</b></a><br>candidate</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.md"><b>a_env_overview_v03</b></a><br>candidate</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.md"><b>a_env_overview_v02</b></a><br>rejected</td>
 </tr>
 </table>
