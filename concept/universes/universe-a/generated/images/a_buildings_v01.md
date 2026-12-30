@@ -11,7 +11,7 @@
 - **Parent:** to fill in (none known)
 - **References given:** to fill in
 - **Settings:** 1024 x 1024 (1:1), JPEG as downloaded. Original name `multiview_0_a04a0b8c-f2a4-4b78-87da-979f6119a27b.jpeg`
-- **Made from it:** [a_buildings_v01.glb](../models/a_buildings_v01.md) (Tripo3D)
+- **Made from it:** [a_buildings_v01.glb](../models/a_buildings_v01.md) (Tripo3D), [a_buildings_v02.png](a_buildings_v02.md)
 
 ## Prompt (exactly as sent)
 

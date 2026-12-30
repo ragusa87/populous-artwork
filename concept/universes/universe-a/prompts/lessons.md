@@ -11,6 +11,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [v03](../generated/images/a_env_overview_v03.md) | the text-only overview prompt, nothing attached | right gameplay (camera, tribe blue, 7 kinds, doors), but a **2D illustration**, not clay |
 | [v04](../generated/images/a_env_overview_v04.md) | v03 with the **clay preamble** | **clay diorama**: the style reference; Shaman missing, temple on steps, metal axes |
 | [v05](../generated/images/a_env_overview_v05.md) | a follow-up in v04's conversation: "edit the image, remove the fence, all buildings accessible without stairs" | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
+| [buildings v01](../generated/images/a_buildings_v01.md) | a twelve-structure village prompt | ten buildings on a plain background, not the prompt's list; good input for 3D: [first Tripo3D model](../generated/models/a_buildings_v01.md), which lost the tower's door and added doors on hidden ends |
+| [buildings v02](../generated/images/a_buildings_v02.md) | a short follow-up from v01's image: the missing training, boat and balloon huts and the pyramid | **all present, same style**; a boat in the boat hut, ladders, large flames, tribe blue on the pyramid |
 
 ## Lessons (kept in the prompts and specs)
 
@@ -33,6 +35,9 @@ outputs and their full prompts are in [../generated/images/](../generated/images
    is not a pixel edit (unlike an attached image in a new conversation, v02): good for a fresh take with corrections,
    useless for changing one thing while keeping the rest; record such a message as the prompt and the earlier image
    as the parent.
+
+9. **3D makes up what the image hides** (buildings v01): Tripo put a second door on the unseen end of two halls. Show the
+   front, side and back, and say the door is on the front only. White ghost trees come out as white trees: remove them.
 
 ## Still open (to check on the next try)
 

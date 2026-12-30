@@ -12,6 +12,7 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|
 | <a href="a_buildings_v01.jpg"><img src="a_buildings_v01.jpg" width="320"></a> | [a_buildings_v01](a_buildings_v01.md) | candidate; the image given to Tripo3D for the first model | none: the owner's village prompt, in the sidecar |
+| <a href="a_buildings_v02.png"><img src="a_buildings_v02.png" width="320"></a> | [a_buildings_v02](a_buildings_v02.md) | candidate; training huts, boat and balloon huts, pyramid, in v01's style | none: a follow-up from v01, in the sidecar |
 | <a href="a_env_overview_v01.jpg"><img src="a_env_overview_v01.jpg" width="320"></a> | [a_env_overview_v01](a_env_overview_v01.md) | candidate | `a.env.overview` (closest match: a village scene that also shows five unit kinds, four buildings |
 | <a href="a_env_overview_v02.jpg"><img src="a_env_overview_v02.jpg" width="320"></a> | [a_env_overview_v02](a_env_overview_v02.md) | rejected | sent as `a.board.master` (the all-in-one board prompt, since removed); the result is an edit of |
 | <a href="a_env_overview_v03.jpg"><img src="a_env_overview_v03.jpg" width="320"></a> | [a_env_overview_v03](a_env_overview_v03.md) | candidate | `a.env.overview` (text-only version of the mixed scene, all decisions up to 2026-12-19 built in) |
