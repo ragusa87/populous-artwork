@@ -56,7 +56,8 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
 - **Cloth**: coarse woven cotton, zig-zag and stepped bands carrying the tribe colour.
 - **Leather/hide**: hardened, rounded plates for warriors.
 - **Bone, shell**: small ornaments, cream accents.
-- **Stone**: sandstone only for landmarks and foundations, soft-edged. **Metal**: none.
+- **Stone**: sandstone only for landmarks and foundations, soft-edged. **Metal**: none, except small door fittings (hinges, nails, a ring; owner,
+  2026-12-30).
 
 ## 6. Characters
 - **Proportions**: stocky, about 5 heads tall, big hands and feet, rounded shoulders; readable chunky silhouettes.

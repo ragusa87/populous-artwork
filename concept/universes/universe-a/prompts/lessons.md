@@ -17,7 +17,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [buildings v04](../generated/images/a_buildings_v04.md) | none: composite of v03 and v02's balloon hut | hull still in the boat hut, pennant and stairs on the pyramid, ladders on the spy hut |
 | [buildings v05](../generated/images/a_buildings_v05.md) | none: composite of v04 and v01's round huts | the current buildings sheet: huts of one, two and three drums; v04's other points still to fix |
 | [large hut v01](../generated/images/a_building_hut_large_v01.md) | a follow-up from the double hut alone: add a second floor, not a bigger area, door on the ground | **right the first time**: same footprint, door kept, same style; one building per image and one change works |
-| [medium hut v01](../generated/images/a_building_hut_medium_v01.md) | a follow-up from the double hut alone: "can you add a door to it" | the same hut with a plank door; the door came with **metal** hinges, nails and ring: say "wood and rope only" |
+| [medium hut v01](../generated/images/a_building_hut_medium_v01.md) | a follow-up from the double hut alone: "can you add a door to it" | the same hut with a plank door; its metal hinges, nails and ring are accepted (owner) |
 
 ## Lessons (kept in the prompts and specs)
 

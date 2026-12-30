@@ -27,15 +27,13 @@ The medium hut, its open doorway closed by a plank door.
 - **A true edit**: the hut is the same, only the door is new.
 - **One door, on the ground**, easy to find: the dark planks stand out from the clay.
 - One building, plain background: a good input for 3D.
+- Metal hinges, nails and ring on the door: accepted by the owner (2026-12-30).
 
 **Does not match:**
-- **Metal** hinges, nails and ring on the door: Universe A has no metal ([README](../../README.md)). Rope or leather
-  hinges, wooden pegs and a rope loop instead.
 - **The large hut has an open doorway** ([a_building_hut_large_v01](a_building_hut_large_v01.md)): the three sizes
   should have the same door.
 
 **To watch:**
-- A closed door will be one piece with the walls in 3D: people vanish at a shut door, as nothing opens it. An open
-  doorway avoids this.
+- The closed door is accepted by the owner (2026-12-30). It will be one piece with the walls in 3D: people vanish at a shut door, as nothing opens it.
 - The hut is off-centre, in the upper left: centre it before Tripo.
 - The back is not shown, and the shadow on the right may be baked in the texture.
