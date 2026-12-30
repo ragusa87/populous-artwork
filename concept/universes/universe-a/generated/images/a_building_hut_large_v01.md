@@ -32,6 +32,9 @@ The large hut: the double hut with a third drum on top, instead of a third drum 
 - **A good input for 3D**: one building, plain background, nothing hidden in front.
 
 **To watch:**
+- **The upper floor is for looks only**: people live in one room on the ground, with no floor above where they would be
+  seen ([building-states.md](../../../../../specifications/building-states.md) section 4). It must be the first part to
+  go when the hut is damaged.
 - The upper drum rests on the two roofs: check in 3D that it is joined to them and does not look about to roll off.
 - The back is not shown: Tripo may add a second door there (it did on v01's halls). Give it a back view if possible.
 - The pennant is the highest point, where the game puts the hut's smoke: lower it or set the smoke point apart.

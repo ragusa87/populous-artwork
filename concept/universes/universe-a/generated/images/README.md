@@ -12,6 +12,7 @@ Sorted by name. Click an image for full size, its name for the sidecar (prompt a
 | Image | Sidecar | Status | Prompt |
 |---|---|---|---|
 | <a href="a_building_hut_large_v01.png"><img src="a_building_hut_large_v01.png" width="320"></a> | [a_building_hut_large_v01](a_building_hut_large_v01.md) | candidate; the large hut: a second floor on the medium hut | none: a follow-up from the double hut, in the sidecar |
+| <a href="a_building_hut_medium_v01.png"><img src="a_building_hut_medium_v01.png" width="320"></a> | [a_building_hut_medium_v01](a_building_hut_medium_v01.md) | candidate; the medium hut with a plank door (metal fittings to remove) | none: a follow-up from the double hut, in the sidecar |
 | <a href="a_buildings_v01.jpg"><img src="a_buildings_v01.jpg" width="320"></a> | [a_buildings_v01](a_buildings_v01.md) | candidate; the image given to Tripo3D for the first model | none: the owner's village prompt, in the sidecar |
 | <a href="a_buildings_v02.png"><img src="a_buildings_v02.png" width="320"></a> | [a_buildings_v02](a_buildings_v02.md) | candidate; training huts, boat and balloon huts, pyramid, in v01's style | none: a follow-up from v01, in the sidecar |
 | <a href="a_buildings_v03.png"><img src="a_buildings_v03.png" width="320"></a> | [a_buildings_v03](a_buildings_v03.md) | candidate (superseded by v04); better boat hut, unwanted balloon | to fill in |
