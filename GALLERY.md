@@ -27,6 +27,15 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 </tr>
 </table>
 
+**3D models** ([all](concept/universes/universe-a/generated/models/README.md))
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v02_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_shaman_v02_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v02.md"><b>a_unit_shaman_v02</b></a><br>candidate (3D model, textured)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_shaman_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01.md"><b>a_unit_shaman_v01</b></a><br>candidate (3D model, shape only)</td>
+</tr>
+</table>
+
 ## B — Mistwood
 
 Cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic.
