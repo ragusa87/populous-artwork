@@ -20,6 +20,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [medium hut v01](../generated/images/a_building_hut_medium_v01.md) | a follow-up from the double hut alone: "can you add a door to it" | the same hut with a plank door; its metal hinges, nails and ring are accepted (owner) |
 | [boat hut v01](../generated/images/a_building_boat_v01.md) | a follow-up from the boat hut alone: simpler, no boat, a dock outside, no water | **right shape**: empty cradle, jetty on one half of the sea side; land side walled, a ladder, no tribe blue |
 | [boat hut v02](../generated/images/a_building_boat_v02.md) | a follow-up from v01: "keep everything exactly the same", then a list of small changes | **every change made, nothing else moved**: several changes in one prompt work when each is named and placed |
+| [boat hut, back](../generated/images/a_building_boat_back_v01.md) | a follow-up from v02: "this exact same building from behind", saying what the back has and where the jetty is | **a true back view**, usable for 3D; only the cradle moved |
 
 ## Lessons (kept in the prompts and specs)
 
