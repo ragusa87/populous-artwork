@@ -1,0 +1,29 @@
+{
+  "source": "a_building_hut_large_v01.glb",
+  "output": "a_building_hut_large_v01_game.glb",
+  "place": {"scale": 2.1, "turn": 15, "half": 1.171875, "front": -1.0},
+  "door": [-0.206, -0.286],
+  "door_half": 0.12,
+  "walls": "tripo_part_1",
+  "drums": [
+    {"axis": [-0.215, 0], "tip": [-0.2, 0], "radius": 0.267, "head": 0.2, "base": 0, "wall": 0.31, "peak": 0.49},
+    {"axis": [0.215, 0], "tip": [0.2, 0], "radius": 0.267, "head": 0.2, "base": 0, "wall": 0.31, "peak": 0.49},
+    {"axis": [0, 0], "tip": [0, 0], "radius": 0.225, "head": 0.2, "base": 0.42, "wall": 0.68, "peak": 0.84}
+  ],
+  "parts": [
+    {"part": "tripo_part_0", "triangles": 540, "material": "Thatch"},
+    {"part": "tripo_part_1", "triangles": 330, "material": "Clay",
+     "lining": {"triangles": 170, "gap": 0.03},
+     "zones": [{"zone": "band", "heights": [0.1, 0.151], "axes": [[-0.215, 0], [0.215, 0]], "material": "Tribe"}]},
+    {"part": "tripo_part_2", "triangles": 220, "material": "Clay",
+     "lining": {"triangles": 130, "gap": 0.02},
+     "zones": [{"zone": "band", "heights": [0.498, 0.544], "axes": [[0, 0]], "material": "Tribe"}]},
+    {"part": "tripo_part_5", "triangles": 290, "material": "Thatch"},
+    {"part": "tripo_part_3", "triangles": 180, "material": "Clay",
+     "zones": [{"zone": "outline", "material": "Timber",
+       "points": [[-0.27, -0.01], [-0.142, -0.01], [-0.145, 0.1], [-0.15, 0.155], [-0.158, 0.175], [-0.175, 0.195],
+                  [-0.195, 0.204], [-0.22, 0.2], [-0.245, 0.19], [-0.26, 0.175], [-0.27, 0.16]]}]},
+    {"part": "tripo_part_4", "triangles": 110, "material": "Wood",
+     "zones": [{"zone": "beyond", "axis": "x", "at": 0.013, "above": 0.89, "material": "Tribe"}]}
+  ]
+}
