@@ -101,7 +101,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a drum-shaped adobe hut on a timber frame with a thick thatch cone roof and a painted blue band; the medium and large versions add a second and third drum around a shared yard. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
+  Building design sheet for a primitive tribal hut (small, medium, large) in a village: a drum-shaped adobe hut on a timber frame with a thick thatch cone roof and a painted blue band; the medium version adds a second drum joined to the first; the large version is the medium one with a third drum on top as a second floor, on the same ground area. One door at ground level, in the middle of the front wall, with open ground in front of it. Show front, three-quarter and top views, and a row of three construction stages: bare timber frame, half built, complete. Wood is the only building material gathered.
   ```
 
 - **Check:** practical, not a ruin or a monument; one ground-level door in the middle of the front wall; function guessable.
@@ -114,7 +114,7 @@ The hut in its three sizes first, then the other buildings (the totems and the v
 - **Prompt:**
 
   ```
-  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: drum-shaped clay huts with thatch cones. The medium one adds a room or a second roof to the small one, the large one adds a third and a small yard with a log pile; same materials, same flat-blue band, each with one door at ground level in the middle of its front wall. The three sizes must be told apart at a glance from far away. Plain light background.
+  Three versions of the same family home side by side, small, medium and large, three-quarter view from a high strategy-game camera, same style as the reference: drum-shaped clay huts with thatch cones. The medium one adds a second drum joined to the small one, the large one is the medium one with a third drum on top as a second floor, on the same ground area, no ladder or stairs; same materials, same flat-blue band, each with one door at ground level in the middle of its front wall. The three sizes must be told apart at a glance from far away. Plain light background.
   ```
 
 - **Check:** sizes obvious at small scale; growth reads as the same home, not three different buildings.
@@ -429,7 +429,7 @@ Terrain, village and people together from the game camera, no magic: the coheren
   A wide view of a tribal village in a lush river valley, seen from a high strategy-game camera about 50 degrees down, far enough that people are small next to the huts. Terrain: a winding jade river with deep blue water in the middle, a pale sand rim, bright valley grass, deep meadow with flat-topped umbrella trees and round trees, red-earth slopes and low ochre sandstone mesas in the distance with horizontal red and ochre strata on their cliffs. Calm, low-contrast ground so people and buildings stand out.
 
   Buildings, all standing directly on the ground, each with exactly one door at ground level in the middle of its front wall and open ground in front of that door, each with a painted flat saturated blue band around its walls and a small blue pennant on the roof tip:
-  - three family huts of three sizes: a small drum-shaped adobe hut with a thick thatch cone roof, a medium one with a second drum joined to it, a large one with a third drum and a log pile beside it, no wall or fence in front of any door;
+  - three family huts of three sizes: a small drum-shaped adobe hut with a thick thatch cone roof, a medium one with a second drum joined to it, a large one that is the medium one with a third drum on top as a second floor, on the same ground area, no wall or fence in front of any door;
   - a long oval warrior training hall with a low thatch roof and padded wooden sparring posts beside it, not blocking the door;
   - a temple: a tall round clay hall standing directly on the ground under a high layered thatch roof, a ring of wooden posts holding the eaves, no platform, no steps;
   - a guard tower: a squat tapering clay tower built solid from the ground, its door at its foot, a drum lookout under a small thatch hat at the top;

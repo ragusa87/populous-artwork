@@ -76,7 +76,9 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
 ## 7. Buildings
 Round and oval plans, adobe walls on a timber frame, thick thatch cones; tribe colour as a painted band and small
 pennants. Construction shows the timber frame and reed lattice first, then clay, then thatch.
-- **Hut**: drum-shaped clay hut, thatch cone, grows by adding a second and third drum around a shared yard.
+- **Hut**: drum-shaped clay hut, thatch cone, grows by adding a second drum beside the first, then a third
+  drum on top as a second floor (owner, 2026-12-30: the large hut takes no more ground than the medium one; its door
+  stays on the ground).
 - **Warrior Training Hut**: long oval hall, low thatch, a row of padded sparring posts in front.
 - **Temple**: a tall round clay hall standing on the ground under a high layered thatch roof, a ring of wooden posts
   holding the eaves, cream dash paintings on the walls (no platform or steps: the trainee walks in at ground level).
