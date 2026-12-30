@@ -42,7 +42,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | taunt at a charging attacker; the owner's list says "hiding its eyes", but none of those versions fits: gesture to be chosen | by hand | |
+| `taunt_hide` | taunt at a charging attacker; one hand over the eyes, looking around for the enemy: "where are you?" | by hand | |
 | `taunt_wave` | taunt at a charging attacker, waving an arm | adapt | `Waving` (KayKit) |
 | `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 

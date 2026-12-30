@@ -174,7 +174,7 @@ The game ([open-populous3](https://github.com/ragusa87/open-populous3), `docs/sp
 - Buildings: GLB, one cell = one unit, Y up, origin on the ground at the centre, one ground-level door in the
   middle of the -Z side, the tribe
   part a material named `Tribe`; plus a timber scaffold for construction stages.
-- Poses: the 38 poses the units need are in [unit-poses.md](unit-poses.md).
+- Poses: the 39 poses the units need are in [unit-poses.md](unit-poses.md).
 
 ## Licence check (open question for the owner)
 

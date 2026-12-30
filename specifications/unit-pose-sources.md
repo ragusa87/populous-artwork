@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 156 variations, at least 3 per pose,
+Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 156 variations, at least 3 per pose (one for `victory`),
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -39,8 +39,9 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside; Roundhouse with Spun by a blow to the jaw
 (both moves stay kept on their own).
 
-**Still open:** only `taunt_hide`. All three versions that hid the eyes were dropped; five other gestures are there to choose
-from. When the game shows it: [unit-poses.md](unit-poses.md) "When the game plays each pose".
+**Every pose has a kept version.** The last one chosen was `taunt_hide`: a hand over the eyes, looking for the enemy.
+The theatre plays a whole fight with the kept poses, in the order of
+[unit-poses.md](unit-poses.md) "When the game plays each pose".
 The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
@@ -138,11 +139,11 @@ order, so it needs no extra drawing.
 | `taunt_hide` | Peekaboo | ours |  | made | ours | dropped |
 | `taunt_hide` | Mock fear, knees shaking | ours |  | made | ours | dropped |
 | `taunt_hide` | Turning away, one hand up | ours |  | made | ours | dropped |
-| `taunt_hide` | Come on! both hands | ours |  | made | ours | open |
-| `taunt_hide` | Beating the chest | ours |  | made | ours | open |
-| `taunt_hide` | Hands at the ears, waggling | ours |  | made | ours | open |
-| `taunt_hide` | Slapping its backside | ours |  | made | ours | open |
-| `taunt_hide` | Hand over the eyes: where are you? | ours |  | made | ours | open |
+| `taunt_hide` | Come on! both hands | ours |  | made | ours | dropped |
+| `taunt_hide` | Beating the chest | ours |  | made | ours | dropped |
+| `taunt_hide` | Hands at the ears, waggling | ours |  | made | ours | dropped |
+| `taunt_hide` | Slapping its backside | ours |  | made | ours | dropped |
+| `taunt_hide` | Hand over the eyes: where are you? | ours |  | made | ours | **kept** |
 | `taunt_wave` | Friendly wave | KayKit | `Waving` | as is | CC0 1.0 | **kept** |
 | `taunt_wave` | Come here, then! | ours |  | made | ours | dropped |
 | `taunt_wave` | Huge arm over the head | ours |  | made | ours | dropped |
