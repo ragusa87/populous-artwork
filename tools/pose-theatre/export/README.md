@@ -1,0 +1,36 @@
+# Movements to reuse
+
+Every movement the owner kept (2026-12-31), with the guards, steps and returns to guard the fights need: 87 in all, 24
+moments a second. Made by [export.py](../export.py); do not edit by hand.
+
+| File | What it holds |
+|---|---|
+| `moves.glb` | the skeleton and the movements, no body |
+| `unit_brave.glb`, `unit_warrior.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
+| `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with the movements **fitted to her proportions** |
+| `moves.json` | for each movement: pose, loop or not, length, number of pictures for the game, moment of contact, which return follows (`then`, or `then_armed` with a weapon), source and licence |
+
+Names are `<pose>__<variation>`, for example `strike__straight_right`. Movements marked `return__after_...` bring a unit back
+to guard; a move without `then` already ends there.
+
+## Give them to another unit
+
+- **Same proportions** as the test figures: use `moves.glb` as it is. The joints are called `hips`, `spine`, `chest`, `neck`,
+  `head`, then `arm`, `fore`, `hand`, `thigh`, `shin`, `foot` with `L` or `R`. The rest position is a T-pose facing +Z, no turn
+  on any joint.
+- **Other proportions**: add the body to `page/data/bodies.json` with its 17 joint positions (`rest`), add its name to `_U` and
+  `fitted` in `export.py`, and run `python3 export.py`. `adapt.py` puts the feet back on the ground, keeps joined hands together
+  and lets a lying body rest on the ground.
+- Tools go on the empty joints `gripL` and `gripR`, handle along +Z. They are not in the files; `held_or_set` names them.
+
+## To know
+
+- **Not tried in the game yet.** Its baker expects its own model and movement names.
+- The six figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`; the Shaman's blue is
+  painted in her texture, so it cannot change tribe yet. The wildman has none.
+- Kneeling, the skirt or toes of the figures go up to 13 cm under the ground: hidden on the page, to check once baked.
+- Hair and clothes have no movement of their own.
+- Checked: glTF validator without errors, all movements read by a second program, feet within 1 cm of the ground standing and
+  walking.
+- Licences: the bodies and "ours" movements are this project's; the others are CC0 1.0, see
+  [unit-pose-sources.md](../../../specifications/unit-pose-sources.md).
