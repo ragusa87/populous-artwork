@@ -6,8 +6,9 @@ universe: the pose is the same, the character's look changes.
 **Effort:** *ready* = an existing clip fits, or almost; *adapt* = start from an existing clip and change it;
 *by hand* = make it ourselves. Totals: 13 ready, 17 to adapt, 8 by hand.
 
-**Clip names are leads, not facts:** they come from other projects' lists, not from the packs themselves. Those marked
-`*` are unconfirmed. Check every name against the downloaded files.
+**Clip names:** the KayKit and UAL1 names below are confirmed in the downloaded files. UAL2 was not
+obtained, so its names (marked `*`) are unconfirmed. The variations made so far, with the
+source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 
 ## Basics (5)
 
@@ -23,7 +24,7 @@ universe: the pose is the same, the character's look changes.
 
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
-| `chop` | brave cutting wood with an axe | ready | `TreeChopping_Loop` (UAL), `Chopping` (KayKit) |
+| `chop` | brave cutting wood with an axe | ready | `Chopping` (KayKit) |
 | `carry_walk` | brave walking with a piece of wood | adapt | `walk`, arms fixed around the log; `Walk_Carry_Loop`* (UAL2) |
 | `carry_idle` | brave standing with a piece of wood | adapt | `idle`, arms fixed around the log |
 | `hammer` | brave hammering at a building site | ready | `Hammering` (KayKit) |
@@ -35,11 +36,11 @@ universe: the pose is the same, the character's look changes.
 |---|---|---|---|
 | `strike` | swinging blow at a person, or a challenger's shove | ready | `Melee_1H_Attack_Chop` (KayKit) |
 | `trade` | trading punches | ready | `Punch_Jab` (UAL1) |
-| `kick` | kicking an opponent | adapt | `Melee_Unarmed_Attack_Kick`* (KayKit) |
+| `kick` | kicking an opponent | adapt | `Melee_Unarmed_Attack_Kick` (KayKit) |
 | `reel` | recoiling from a hit | ready | `Hit_Chest` (UAL1), `Hit_A` (KayKit) |
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
-| `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit), `OverhandThrow` (UAL) |
+| `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
 | `taunt_hide` | taunt, hiding its eyes | by hand | |
 | `taunt_wave` | taunt, waving an arm | adapt | `Waving` (KayKit) |
 | `taunt_punch` | taunt, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
@@ -52,9 +53,9 @@ universe: the pose is the same, the character's look changes.
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
 | `fall` | falling onto its back, then lying dead | ready | `Death_A` or `Death_B` (KayKit) |
-| `drown` | flailing in deep water | adapt | `Swim_Idle` (UAL1), faster and wilder |
+| `drown` | flailing in deep water | adapt | `Swim_Idle_Loop` (UAL1), faster and wilder |
 | `flung` | tumbling through the air, arms spread | by hand | one held pose; the game can spin the body |
-| `tumble` | rolling down a slope | adapt | `Roll`* (UAL1), looped |
+| `tumble` | rolling down a slope | adapt | `Roll` (UAL1), looped |
 | `panic` | running in panic, or on fire | adapt | a run, with waving arms |
 | `carbonized` | charred by lightning | by hand | one held pose |
 | `spirit` | spirit rising from the dead body | by hand | mostly an effect: a pale copy of `idle` or `stranded`, rising and fading |
@@ -73,7 +74,7 @@ universe: the pose is the same, the character's look changes.
 
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
-| `pedal` | sitting aboard a vehicle, pedalling | adapt | `Driving` (UAL1), legs animated |
+| `pedal` | sitting aboard a vehicle, pedalling | adapt | `Driving_Loop` (UAL1), legs animated |
 | `set_fire` | spy crouching and lighting a fire against a building | adapt | `Fixing_Kneeling` (UAL1) |
 | `scratch` | bored brave scratching itself | by hand | short move |
 | `pushup` | bored warrior or fire warrior doing push-ups | ready | `Push_Ups` (KayKit) |
@@ -86,8 +87,7 @@ All listed as CC0: free to use, change and commit, no credit needed. Check the l
 each page before downloading.
 
 - **UAL1 / UAL2**: Quaternius, [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)
-  and [Universal Animation Library 2](https://quaternius.itch.io/universal-animation-library-2). "UAL" alone: which of
-  the two is not confirmed.
+  and [Universal Animation Library 2](https://quaternius.itch.io/universal-animation-library-2).
 - **KayKit**: Kay Lousberg, [Character Animations](https://kaylousberg.itch.io/kaykit-character-animations).
 - **Not Mixamo**: sharing its raw animation files is not allowed, and a public repository would do that.
 
