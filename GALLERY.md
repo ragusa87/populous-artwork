@@ -14,7 +14,7 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig_walk.png"><img src="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig_walk.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig.md"><b>Shaman walking with her staff</b></a><br>candidate; rigged, 21 clips</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig_poses.png"><img src="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig_poses.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_shaman_v01_rig.md"><b>Shaman: every pose the game needs</b></a><br>candidate; rigged, 56 clips</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_staff_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_prop_staff_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_staff_v01.md"><b>a_prop_staff_v01 (3D model)</b></a><br>candidate; the Shaman's wooden staff</td>
 </tr>
 <tr>
