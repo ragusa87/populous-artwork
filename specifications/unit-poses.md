@@ -1,6 +1,6 @@
 # Unit poses
 
-The 38 poses the units need (owner's list, 2026-12-30), and where each animation could come from. They serve every
+The 39 poses the units need (owner's list of 38, 2026-12-30, plus `victory`), and where each animation could come from. They serve every
 universe: the pose is the same, the character's look changes.
 
 **Effort:** *ready* = an existing clip fits, or almost; *adapt* = start from an existing clip and change it;
@@ -10,7 +10,7 @@ universe: the pose is the same, the character's look changes.
 obtained, so its names (marked `*`) are unconfirmed. The variations made so far, with the
 source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 
-## Basics (5)
+## Basics (6)
 
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
@@ -19,6 +19,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `pray` | kneeling in worship | adapt | `Fixing_Kneeling` (UAL1), arms changed to a bow |
 | `cast` | shaman casting a spell with a jump | adapt | `Spell_Simple_Shoot` + `Jump_Start` (UAL1) |
 | `stranded` | locked, no path to its destination: reaching up towards the place, arm extended, barely moving; not a victory pose | by hand | |
+| `victory` | the winners jumping for joy at the end of a match | by hand | |
 
 ## Work (5)
 
@@ -41,7 +42,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | taunt at a charging attacker, hiding its eyes | by hand | |
+| `taunt_hide` | taunt at a charging attacker; the owner's list says "hiding its eyes", but none of those versions fits: gesture to be chosen | by hand | |
 | `taunt_wave` | taunt at a charging attacker, waving an arm | adapt | `Waving` (KayKit) |
 | `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 
@@ -87,19 +88,22 @@ Read in the game project ([open-populous3](https://github.com/ragusa87/open-popu
 `crates/game-client/src/units/art.rs` (`pose_of`, `pose_for`, `frame_index`) and `docs/specs/combat.md`, `units.md`.
 The simulation runs 12 turns a second. *Loops* means at the pose's own rate, until the action ends.
 
-### The poses still to choose
+### The taunts and `flung`
 
 **The taunts** belong to a *challenge*, the opening of a fight between one attacker and one target:
 
-1. The attacker runs at its target (at most 40 turns, 3.3 s). The target stands and faces it: **this is when it taunts.**
-2. The attacker shoves (`strike`, 6 turns). The target is thrown (`shoved`), unhurt.
-3. The target stands again and the attacker charges again: **it can taunt again.**
-4. At the second contact the real fight starts, with no more taunts.
+1. The attacker comes within reach (224 units, under half a cell). That is already shoving distance (315), so it shoves at
+   once (`strike`, 6 turns). The target has at most 4 turns to stand and face it.
+2. The target is thrown 0.7 to 2.5 cells (`shoved`), unhurt, and gets up.
+3. The attacker runs at it again (at most 40 turns, 3.3 s). The target stands and faces it: **this is when most taunts play.**
+4. The attacker reaches it: the real fight starts, with no more taunts.
 
-- Each waiting turn has 1 chance in 8 to start a taunt, one of the three at random. It shows for 12 turns (1 s; the
-  length is the game's guess), so a waiting target taunts most of the time.
+- Each turn the target stands there has 1 chance in 8 to start a taunt, one of the three at random. It shows for 12 turns
+  (1 s; the length is the game's guess), or less if the attacker arrives first.
+- Someone pulled out of an attacked building stands and waits in the same way.
 - Braves only, for now: the other kinds stay in `idle`.
-- So a taunt is bravado in the face of a charge. It is never a victory, never boredom, never aimed at someone out of reach.
+- So a taunt says "is that all? come on!" to someone who has just shoved it: defiance, not fear. It is never a victory,
+  never boredom, never aimed at someone out of reach.
 - To draw: about 1 s, 6 frames at 6 a second, feet in place, facing the attacker. The loop can start on any frame, so
   each frame must read alone.
 
@@ -120,6 +124,7 @@ up at once.
 | `walk` | going anywhere, charging, attacking until in reach | loops |
 | `pray` | worshipping | loops |
 | `cast` | the shaman's spell jump; the spell leaves at turn 6 | 10 turns |
+| `victory` | idle winners at the end of a match | loops |
 | `stranded` | see "Differences with the game" below | loops |
 | `chop` | cutting a tree, picking up wood | 20 turns a cut |
 | `carry_walk`, `carry_idle` | `walk` and `idle` while holding wood | loops |
@@ -155,8 +160,7 @@ up at once.
   `idle` (or `carry_idle`), and uses its arms-up `stranded` pose for the winners' cheer at the end of a match. With our
   frames in place, winners would reach for the sky and stranded units would not. The game needs `stranded` on its stranded
   units, and another pose for the cheer.
-- **A victory pose** is therefore missing from the 38. `Cheer` and `Jumping for joy`
-  ([unit-pose-sources.md](unit-pose-sources.md)) could serve.
+- **`victory`** (`Jumping for joy`) is that other pose, added by us; the game does not know it yet.
 - **`pedal`** is a single pose in the game: boats and balloons need one each, or the frames played in reverse for balloons.
 - **`spirit`**: after a death on land the game only shows the body lying for a third of a second. The spirit leaving the
   body is seen after a death at sea, and for wildmen.

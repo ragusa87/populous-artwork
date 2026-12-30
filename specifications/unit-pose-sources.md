@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 38 poses of [unit-poses.md](unit-poses.md): 151 variations, at least 3 per pose,
+Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 156 variations, at least 3 per pose,
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -13,7 +13,7 @@ They play side by side, with a 2 against 2 fight, in the
 |---|---|---|---|---|
 | **KayKit**: [Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | Kay Lousberg | CC0 1.0 | 47 | npm package `@nice2dev/assets-3d-games` 1.1.0, whose notices state CC0 |
 | **UAL1**: [Universal Animation Library](https://quaternius.itch.io/universal-animation-library), free version | Quaternius | CC0 1.0 | 20 | GitHub copy `j-ponzo/gltf-universal-animation-library`, commit `e24c23cf` |
-| **ours** | keyframed for this project with Claude | no third-party material | 95 | |
+| **ours** | keyframed for this project with Claude | no third-party material | 100 | |
 
 Both packs came through copies, because their own pages could not be reached. Before shipping, download them again from the
 authors' pages and confirm the licence there. UAL2 has not been obtained, so none of its clips are here.
@@ -33,15 +33,15 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 | Straight right | Lean back |
 | Heavy punch | Heavy recoil |
 | Push kick to the belly | Folded by a belly blow |
-| Roundhouse | Spun by a blow to the jaw |
 | Diagonal slash | Heavy recoil |
 | Leaping chop | Knocked onto the backside |
 
-**Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside.
+**Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside; Roundhouse with Spun by a blow to the jaw
+(both moves stay kept on their own).
 
-**Still open:** `flung` has new versions to choose from, after the owner corrected what it shows.
-When the game shows these poses: [unit-poses.md](unit-poses.md) "When the game plays each pose".
-`taunt_hide` and `taunt_punch` have nothing kept yet. The warrior has two attacks but no armed defence:
+**Still open:** only `taunt_hide`. All three versions that hid the eyes were dropped; five other gestures are there to choose
+from. When the game shows it: [unit-poses.md](unit-poses.md) "When the game plays each pose".
+The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
 **Combined moves**, built from kept poses:
@@ -50,8 +50,8 @@ no parry was kept or dropped.
 |---|---|---|
 | Spirit: out of the body, then spiralling up | `fall` Dramatic death, `spirit` Sitting up out of the body, `spirit` Spiralling up | asked for by the owner |
 | Sermon round: bowed, lift, held high | `preach_hold` Head bowed over it, `preach_raise` Slow lift, two hands, `preach_high` Both arms up, still | suggestion |
-| Lands rolling, gets up | a short landing (ours), `tumble` Forward rolls | asked for by the owner |
-| Jump: leap, then two-foot stomp | `jump` Take-off and landing, `jump` Two-foot stomp to flatten | suggestion |
+| Lands rolling, gets up | a short landing (ours), `tumble` Forward rolls | **kept** |
+| Jump: leap, then two-foot stomp | `jump` Take-off and landing, `jump` Two-foot stomp to flatten | **kept** |
 
 `pedal` has two kept versions: forward for boats, backward for balloons. The backward one is the same frames in reverse
 order, so it needs no extra drawing.
@@ -81,7 +81,7 @@ order, so it needs no extra drawing.
 | `cast` | Hovering incantation | KayKit | `Ranged_Magic_Spellcasting_Long` | adapted | CC0 1.0 | **kept** |
 | `stranded` | Cheer | KayKit | `Cheering` | as is | CC0 1.0 | dropped |
 | `stranded` | Waving for help | ours |  | made | ours | dropped |
-| `stranded` | Jumping for joy | ours |  | made | ours | dropped |
+| `victory` | Jumping for joy | ours |  | made | ours | **kept** |
 | `stranded` | One arm reaching up | ours |  | made | ours | **kept** |
 | `stranded` | Both arms reaching, on tiptoe | ours |  | made | ours | dropped |
 | `stranded` | Pointing up, shading the eyes | ours |  | made | ours | dropped |
@@ -135,16 +135,21 @@ order, so it needs no extra drawing.
 | `throw` | Magic push, one hand | KayKit | `Ranged_Magic_Shoot` | as is | CC0 1.0 | dropped |
 | `throw` | Quick palm shot | UAL1 | `Spell_Simple_Enter` + `Shoot` + `Exit` | adapted | CC0 1.0 | **kept** |
 | `throw` | Two-handed blast | ours |  | made | ours |  |
-| `taunt_hide` | Peekaboo | ours |  | made | ours | open |
-| `taunt_hide` | Mock fear, knees shaking | ours |  | made | ours | open |
+| `taunt_hide` | Peekaboo | ours |  | made | ours | dropped |
+| `taunt_hide` | Mock fear, knees shaking | ours |  | made | ours | dropped |
 | `taunt_hide` | Turning away, one hand up | ours |  | made | ours | dropped |
+| `taunt_hide` | Come on! both hands | ours |  | made | ours | open |
+| `taunt_hide` | Beating the chest | ours |  | made | ours | open |
+| `taunt_hide` | Hands at the ears, waggling | ours |  | made | ours | open |
+| `taunt_hide` | Slapping its backside | ours |  | made | ours | open |
+| `taunt_hide` | Hand over the eyes: where are you? | ours |  | made | ours | open |
 | `taunt_wave` | Friendly wave | KayKit | `Waving` | as is | CC0 1.0 | **kept** |
 | `taunt_wave` | Come here, then! | ours |  | made | ours | dropped |
 | `taunt_wave` | Huge arm over the head | ours |  | made | ours | dropped |
-| `taunt_punch` | Crouch, then uppercut | ours |  | made | ours | open |
-| `taunt_punch` | Shadow boxing, low | ours |  | made | ours | open |
-| `taunt_punch` | Leap and stomp | KayKit | `Skeletons_Taunt` | adapted | CC0 1.0 | open |
-| `taunt_punch` | Threatening show | KayKit | `Skeletons_Taunt_Longer` | adapted | CC0 1.0 | open |
+| `taunt_punch` | Crouch, then uppercut | ours |  | made | ours | **kept** |
+| `taunt_punch` | Shadow boxing, low | ours |  | made | ours | dropped |
+| `taunt_punch` | Leap and stomp | KayKit | `Skeletons_Taunt` | adapted | CC0 1.0 | dropped |
+| `taunt_punch` | Threatening show | KayKit | `Skeletons_Taunt_Longer` | adapted | CC0 1.0 | dropped |
 | `fall` | Flat on the back | KayKit | `Death_A` | as is | CC0 1.0 | dropped |
 | `fall` | Slow collapse | KayKit | `Death_B` | as is | CC0 1.0 | dropped |
 | `fall` | Dramatic death | UAL1 | `Death01` | as is | CC0 1.0 | **kept** |
@@ -155,9 +160,9 @@ order, so it needs no extra drawing.
 | `flung` | Spread-eagled, cartwheel | ours |  | made | ours | dropped |
 | `flung` | Backward somersault | ours |  | made | ours | dropped |
 | `flung` | Limp rag doll | ours |  | made | ours | dropped |
-| `flung` | Upright spin, arms spread | ours |  | made | ours | open |
-| `flung` | Flat spin, on the back | ours |  | made | ours | open |
-| `flung` | Tilted spin, head low | ours |  | made | ours | open |
+| `flung` | Upright spin, arms spread | ours |  | made | ours | dropped |
+| `flung` | Flat spin, on the back | ours |  | made | ours | dropped |
+| `flung` | Tilted spin, head low | ours |  | made | ours | **kept** |
 | `tumble` | Forward rolls | UAL1 | `Roll` | adapted | CC0 1.0 | **kept** |
 | `tumble` | Tucked ball | ours |  | made | ours | dropped |
 | `tumble` | Log roll, arms loose | ours |  | made | ours | dropped |
