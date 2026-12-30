@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 38 poses of [unit-poses.md](unit-poses.md): 150 variations, at least 3 per pose,
+Every animation tried so far for the 38 poses of [unit-poses.md](unit-poses.md): 151 variations, at least 3 per pose,
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -13,7 +13,7 @@ They play side by side, with a 2 against 2 fight, in the
 |---|---|---|---|---|
 | **KayKit**: [Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | Kay Lousberg | CC0 1.0 | 47 | npm package `@nice2dev/assets-3d-games` 1.1.0, whose notices state CC0 |
 | **UAL1**: [Universal Animation Library](https://quaternius.itch.io/universal-animation-library), free version | Quaternius | CC0 1.0 | 20 | GitHub copy `j-ponzo/gltf-universal-animation-library`, commit `e24c23cf` |
-| **ours** | keyframed for this project with Claude | no third-party material | 94 | |
+| **ours** | keyframed for this project with Claude | no third-party material | 95 | |
 
 Both packs came through copies, because their own pages could not be reached. Before shipping, download them again from the
 authors' pages and confirm the licence there. UAL2 has not been obtained, so none of its clips are here.
@@ -40,6 +40,7 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside.
 
 **Still open:** `flung` has new versions to choose from, after the owner corrected what it shows.
+When the game shows these poses: [unit-poses.md](unit-poses.md) "When the game plays each pose".
 `taunt_hide` and `taunt_punch` have nothing kept yet. The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
@@ -51,9 +52,9 @@ no parry was kept or dropped.
 | Sermon round: bowed, lift, held high | `preach_hold` Head bowed over it, `preach_raise` Slow lift, two hands, `preach_high` Both arms up, still | suggestion |
 | Lands rolling, gets up | a short landing (ours), `tumble` Forward rolls | asked for by the owner |
 | Jump: leap, then two-foot stomp | `jump` Take-off and landing, `jump` Two-foot stomp to flatten | suggestion |
-| Pedalling: forward, stop, backward | `pedal` Racing, leaning in | asked for by the owner |
 
-Pedalling backwards needs no extra frames: the game plays the same ones in reverse.
+`pedal` has two kept versions: forward for boats, backward for balloons. The backward one is the same frames in reverse
+order, so it needs no extra drawing.
 
 ## Variations
 
@@ -188,7 +189,8 @@ Pedalling backwards needs no extra frames: the game plays the same ones in rever
 | `preach_high` | Shaking it at the sky | ours |  | made | ours | dropped |
 | `preach_high` | Swaying side to side | ours |  | made | ours | dropped |
 | `pedal` | Upright, holding the rail | ours |  | made | ours |  |
-| `pedal` | Racing, leaning in | ours |  | made | ours | **kept** |
+| `pedal` | Forward, for boats | ours |  | made | ours | **kept** |
+| `pedal` | Backward, for balloons | ours |  | made, the forward one reversed | ours | **kept** |
 | `pedal` | Hands at the tiller | UAL1 | `Driving_Loop` | adapted | CC0 1.0 | dropped |
 | `pedal` | Tired, arms hanging | ours |  | made | ours |  |
 | `set_fire` | Kneeling, torch held low | ours |  | made | ours | dropped |

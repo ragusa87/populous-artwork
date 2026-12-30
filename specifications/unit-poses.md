@@ -41,9 +41,9 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | taunt, hiding its eyes | by hand | |
-| `taunt_wave` | taunt, waving an arm | adapt | `Waving` (KayKit) |
-| `taunt_punch` | taunt, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
+| `taunt_hide` | taunt at a charging attacker, hiding its eyes | by hand | |
+| `taunt_wave` | taunt at a charging attacker, waving an arm | adapt | `Waving` (KayKit) |
+| `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 
 `hack` is not the spy's pose: it is the attack on a building, at the door then from inside
 ([building-states.md](building-states.md) section 4). The spy's is `set_fire`.
@@ -54,7 +54,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 |---|---|---|---|
 | `fall` | falling onto its back, then lying dead | ready | `Death_A` or `Death_B` (KayKit) |
 | `drown` | flailing in deep water, head tipped back and face to the sky, one arm raised; each arm wholly above the water or wholly under it, never cut at the elbow | by hand | |
-| `flung` | thrown through the air, arms spread, spinning around the vertical axis | by hand | one held pose; the game can spin the body |
+| `flung` | thrown through the air, arms spread; the game turns the body around the vertical axis, the frames do not | by hand | one held pose, or a short loop of the limbs |
 | `tumble` | rolling down a slope | adapt | `Roll` (UAL1), looped |
 | `panic` | running in panic, or on fire | adapt | a run, with waving arms |
 | `carbonized` | charred by lightning | by hand | one held pose |
@@ -74,12 +74,94 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 
 | Pose | What it shows | Effort | Start from |
 |---|---|---|---|
-| `pedal` | sitting aboard a vehicle, pedalling | adapt | `Driving_Loop` (UAL1), legs animated |
+| `pedal` | sitting aboard a vehicle, pedalling: forward in a boat, backward in a balloon | adapt | `Driving_Loop` (UAL1), legs animated |
 | `set_fire` | spy crouching and lighting a fire against a building | adapt | `Fixing_Kneeling` (UAL1) |
 | `scratch` | bored brave scratching itself | by hand | short move |
 | `pushup` | bored warrior or fire warrior doing push-ups | ready | `Push_Ups` (KayKit) |
 | `eat` | wildman eating beside a tree | adapt | `Consume`* (UAL2) |
 | `drink` | wildman drinking at the shore | adapt | `Consume`* (UAL2), kneeling |
+
+## When the game plays each pose
+
+Read in the game project ([open-populous3](https://github.com/ragusa87/open-populous3), commit `910be84`, 2026-12-30):
+`crates/game-client/src/units/art.rs` (`pose_of`, `pose_for`, `frame_index`) and `docs/specs/combat.md`, `units.md`.
+The simulation runs 12 turns a second. *Loops* means at the pose's own rate, until the action ends.
+
+### The poses still to choose
+
+**The taunts** belong to a *challenge*, the opening of a fight between one attacker and one target:
+
+1. The attacker runs at its target (at most 40 turns, 3.3 s). The target stands and faces it: **this is when it taunts.**
+2. The attacker shoves (`strike`, 6 turns). The target is thrown (`shoved`), unhurt.
+3. The target stands again and the attacker charges again: **it can taunt again.**
+4. At the second contact the real fight starts, with no more taunts.
+
+- Each waiting turn has 1 chance in 8 to start a taunt, one of the three at random. It shows for 12 turns (1 s; the
+  length is the game's guess), so a waiting target taunts most of the time.
+- Braves only, for now: the other kinds stay in `idle`.
+- So a taunt is bravado in the face of a charge. It is never a victory, never boredom, never aimed at someone out of reach.
+- To draw: about 1 s, 6 frames at 6 a second, feet in place, facing the attacker. The loop can start on any frame, so
+  each frame must read alone.
+
+**`flung`** plays while the body is off the ground: blown up by a blast, thrown by a firebolt, carried by a whirlwind, or
+knocked back by a blow in a fight. Touching the ground, it becomes `tumble` as long as it slides or rolls, then the unit is
+up at once.
+
+- After a throw the game turns the body itself around the vertical axis, by picking the next of the 8 directions: a full
+  turn in 1.16 s. In a whirlwind or a fight's knock-back it does not. **The frames must not turn the body**, or it would
+  turn twice.
+- To draw: one held body, or a short loop of the limbs at 8 frames a second.
+
+### All poses
+
+| Pose | When | How long |
+|---|---|---|
+| `idle` | nothing to do, on guard in a fight, waiting in a queue or a challenge | loops |
+| `walk` | going anywhere, charging, attacking until in reach | loops |
+| `pray` | worshipping | loops |
+| `cast` | the shaman's spell jump; the spell leaves at turn 6 | 10 turns |
+| `stranded` | see "Differences with the game" below | loops |
+| `chop` | cutting a tree, picking up wood | 20 turns a cut |
+| `carry_walk`, `carry_idle` | `walk` and `idle` while holding wood | loops |
+| `hammer` | working at a building site: one swing every 16 to 31 turns, still in between | one swing at a time |
+| `jump` | flattening the ground, boarding or leaving a vehicle, guards dancing round a camp fire | about 8 turns |
+| `strike` | a knocking blow, or a challenger's shove | 6 turns |
+| `trade` | a blow traded | 7 turns |
+| `kick` | a clean blow, with no answer | 7 turns |
+| `reel` | struck | 7 turns, 4 when knocked back |
+| `shoved` | thrown by a challenger's shove, or carried out of an attacked building | until it stands again |
+| `hack` | hitting an enemy building | blow after blow |
+| `throw` | a fire warrior's shot | 5 turns |
+| `taunt_*` | above | 12 turns |
+| `fall` | dying, then lying | 18 turns, then the lying frame |
+| `drown` | in deep water; always drawn facing the camera, and the game does the sinking | 16 turns until dead |
+| `flung`, `tumble` | above | loops |
+| `panic` | fleeing a swarm or a fire storm, leaving a burning building, on fire | 64 to 70 turns |
+| `carbonized` | struck by lightning, just before the blast throws the body | 1 turn |
+| `spirit` | the climbing spirit: after a death at sea, and for every wildman | 32 turns |
+| `listen` | sits down before an enemy preacher | 6 turns, then stays seated |
+| `preach_raise` | start of a round of the sermon | 11 turns |
+| `preach_hold` | between two gestures | held |
+| `preach`, `preach_high` | the two gestures | 11 and 8 turns |
+| `pedal` | aboard a vehicle; holds its first frame while the vehicle is still | loops |
+| `set_fire` | a spy at a wall, or at a tree: bends down, then stays crouched | 10 turns down, then loops |
+| `scratch` | a brave standing for too long | 12 turns, once |
+| `pushup` | a warrior or fire warrior standing for too long, with nobody in its place | 13 turns, once; fire warrior 25 |
+| `eat`, `drink` | a wildman at a tree, at the shore | loops |
+
+### Differences with the game
+
+- **`stranded`**: the owner's meaning is a unit with no path to its destination. Today the game draws such a unit in plain
+  `idle` (or `carry_idle`), and uses its arms-up `stranded` pose for the winners' cheer at the end of a match. With our
+  frames in place, winners would reach for the sky and stranded units would not. The game needs `stranded` on its stranded
+  units, and another pose for the cheer.
+- **A victory pose** is therefore missing from the 38. `Cheer` and `Jumping for joy`
+  ([unit-pose-sources.md](unit-pose-sources.md)) could serve.
+- **`pedal`** is a single pose in the game: boats and balloons need one each, or the frames played in reverse for balloons.
+- **`spirit`**: after a death on land the game only shows the body lying for a third of a second. The spirit leaving the
+  body is seen after a death at sea, and for wildmen.
+- **`drown`**: the version kept lasts 2.5 s and sinks by itself. The game sinks the body and it is dead after 1.3 s, so the
+  frames to bake are the struggle at the surface only, facing the camera.
 
 ## Sources
 
