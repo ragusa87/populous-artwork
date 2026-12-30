@@ -129,12 +129,18 @@ def uv_double_area(uvs):
     return abs((c - a) * (f - b) - (d - b) * (e - a))
 
 
+def nearest_drum(drums, p):
+    """The drum a point belongs to: the closest axis, among those of its height."""
+    return min(drums, key=lambda d: math.dist((p[0], p[2]), d["axis"])
+               + 3 * max(0, d["base"] - p[1], p[1] - d["peak"]))
+
+
 def material_uvs(points, material, drums, radius_scale=.75):
     """0..1 tile coordinates of a triangle: wrapped round its nearest drum for clay, straw and band, else flat."""
     uvs = face_uvs(points)
     if drums and material in ("Clay", "Tribe", "Thatch", "ThatchShade"):
         c = centre(points)
-        drum = min(drums, key=lambda d: math.dist((c[0], c[2]), d["axis"]) + 3 * max(0, d["base"] - c[1]))
+        drum = nearest_drum(drums, c)
         straw = material.startswith("Thatch")
         axis, top = (drum.get("tip", drum["axis"]), drum["peak"]) if straw else (drum["axis"], None)
         wrapped = round_uvs(points, axis, drum["radius"] * radius_scale, top)

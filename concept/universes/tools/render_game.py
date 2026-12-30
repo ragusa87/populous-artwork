@@ -79,10 +79,10 @@ def studio():
     s.view_settings.view_transform = "Standard"
 
 
-def shoot(path, size, width, turn=0, down=30, height=.6):
+def shoot(path, size, width, turn=0, down=30, centre=(0, 0, .6)):
     s, (e, a) = bpy.context.scene, (math.radians(down), math.radians(turn))
     away = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
-    s.camera.location, s.camera.rotation_euler = Vector((0, 0, height)) + away * 20, (math.pi / 2 - e, 0, a)
+    s.camera.location, s.camera.rotation_euler = Vector(centre) + away * 20, (math.pi / 2 - e, 0, a)
     s.camera.data.ortho_scale = width
     s.render.resolution_x, s.render.resolution_y = size
     s.render.filepath = str(path)
@@ -97,8 +97,10 @@ def main():
     blue_backs()
     studio()
     finished = show(body)
-    shoot(out / f"{stem}_front.png", (1000, 750), 3.4)
-    shoot(out / f"{stem}_back.png", (1000, 750), 3.4, 160)
+    width = max(3.4, 1.9 * max(p.z for f in body for p in f[0]))
+    middle = [(min(c) + max(c)) / 2 for c in zip(*(p for f in body for p in f[0]))]
+    shoot(out / f"{stem}_front.png", (1000, 750), width, 0, 30, middle)
+    shoot(out / f"{stem}_back.png", (1000, 750), width, 160, 30, middle)
     # The game's default view on a 1080 px high screen: 20.4 degrees down, 35 degrees wide, 25.4 cells away.
     shoot(out / f"{stem}_size.png", (320, 200), 320 / (1080 / (2 * 25.4 * math.tan(math.radians(17.5)))), 0, 20.4)
     bpy.data.objects.remove(finished)
@@ -106,7 +108,7 @@ def main():
     stages.append([f for f in body if not f[2].name.startswith("Thatch") and max(p.z for p in f[0]) < .75])
     for i, faces in enumerate(stages):
         show(faces, (i - (len(stages) - 1) / 2) * 2.9)
-    shoot(out / f"{stem}_stages.png", (1600, 420), 2.9 * len(stages), 0, 40, .5)
+    shoot(out / f"{stem}_stages.png", (1600, 420), 2.9 * len(stages), 0, 40, (0, 0, .5))
 
 
 if __name__ == "__main__":

@@ -30,6 +30,20 @@ def load(path):
     return parts
 
 
+def part(parts, names, weld):
+    """One part, or several made one by joining the borders closer than `weld`."""
+    if isinstance(names, str):
+        return parts[names]
+    out = bmesh.new()
+    for name in names:
+        me = bpy.data.meshes.new(name)
+        parts[name].to_mesh(me)
+        out.from_mesh(me)
+    border = [v for v in out.verts if v.is_boundary]
+    bmesh.ops.remove_doubles(out, verts=border, dist=weld)
+    return out
+
+
 def reduced(bm, triangles, smooth=0):
     """A copy smoothed `smooth` times, then collapsed to `triangles`."""
     me = bpy.data.meshes.new("part")
@@ -136,18 +150,19 @@ def placed_drums(drums, scale, turn, shift):
 def build(settings, folder):
     parts = load(folder / settings["source"])
     place = settings["place"]
+    pieces = [part(parts, p["part"], p.get("weld", 0)) for p in settings["parts"]]
     walls = [tuple(v.co) for v in parts[settings["walls"]].verts]
-    front = [tuple(v.co) for p in settings["parts"] for v in parts[p["part"]].verts]
+    front = [tuple(v.co) for bm in pieces for v in bm.verts]
     shift = kit.fit(walls, (*settings["door"], 0), place["scale"], place["turn"], place["half"], 0)
     lowest = min(kit.scaled(kit.turned(p, place["turn"]), place["scale"])[1] for p in front)
     shift = (shift[0], place["front"] - lowest)
     where = (place["scale"], place["turn"], shift)
     body = []
-    for p in settings["parts"]:
-        bm = reduced(parts[p["part"]], p["triangles"], p.get("smooth", 0))
+    for p, piece in zip(settings["parts"], pieces):
+        bm = reduced(piece, p["triangles"], p.get("smooth", 0))
         found = triangles(bm, p.get("zones", []), p["material"])
         if "lining" in p:
-            found += triangles(turned_in(reduced(parts[p["part"]], p["lining"]["triangles"]), p["lining"]["gap"]), [],
+            found += triangles(turned_in(reduced(piece, p["lining"]["triangles"]), p["lining"]["gap"]), [],
                                p["material"])
         body += [(kit.file_triangle(t, *where), m) for t, m in found]
     ground = min(q[1] for t, _ in body for q in t)

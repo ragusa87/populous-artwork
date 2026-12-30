@@ -61,6 +61,12 @@ class Texture(unittest.TestCase):
         self.assertAlmostEqual(u0, u1)
         self.assertGreater(v0, v1)
 
+    def test_a_room_upstairs_keeps_its_own_drum(self):
+        low = {"axis": (-.5, 0), "base": 0, "peak": 1}
+        high = {"axis": (0, 0), "base": .9, "peak": 1.8}
+        self.assertIs(kit.nearest_drum([low, high], (-.4, 1.6, 0)), high)
+        self.assertIs(kit.nearest_drum([low, high], (-.4, .5, 0)), low)
+
     def test_no_material_collapses_a_triangle(self):
         for material in kit.MATERIALS:
             for t in (SLOPE, ((0, 1, 0), (0, 1, .2), (.2, 1, 0))):
