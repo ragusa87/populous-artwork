@@ -16,6 +16,7 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [buildings v03](../generated/images/a_buildings_v03.md) | not recorded | better boat hut (open shed), small braziers; a finished balloon in the balloon hut |
 | [buildings v04](../generated/images/a_buildings_v04.md) | none: composite of v03 and v02's balloon hut | hull still in the boat hut, pennant and stairs on the pyramid, ladders on the spy hut |
 | [buildings v05](../generated/images/a_buildings_v05.md) | none: composite of v04 and v01's round huts | the current buildings sheet: huts of one, two and three drums; v04's other points still to fix |
+| [large hut v01](../generated/images/a_building_hut_large_v01.md) | a follow-up from the double hut alone: add a second floor, not a bigger area, door on the ground | **right the first time**: same footprint, door kept, same style; one building per image and one change works |
 
 ## Lessons (kept in the prompts and specs)
 
