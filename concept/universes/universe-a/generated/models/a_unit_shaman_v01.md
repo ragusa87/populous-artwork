@@ -38,5 +38,5 @@ Image to 3D. Text hint, if any, to fill in.
 - **A tribe material**: top, sash, skirt and main feathers. The skirt and belt carry their red trim in the same texture:
   to be cut or repainted.
 - **The mask**: repaint the lower face in skin colour to make it a half-mask.
-- **A staff**, as a model of its own.
+- **A staff** in her hand: [a_prop_staff_v01.glb](a_prop_staff_v01.md).
 - 19,430 triangles are more than the 8,000 proposed for a unit; harmless here, as the game only sees the sprites.
