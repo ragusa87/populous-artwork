@@ -116,6 +116,10 @@ People live in and use buildings: they **walk to the door, go in, and are inside
 the same door**. The art needs an enter and an exit for every kind of unit at that door (walking in through it,
 stepping out of it), and the door must be where people visibly go in and out.
 
+**Open question (owner, 2026-12-30): keep a closed door on the huts?** Units going in and out would need it to open and
+close. Ways out: an open, dark doorway (nothing to animate); a door drawn ajar; or a door that moves, as a mesh of its own
+that the game would have to learn to turn. Universe A's huts have a closed plank door for now.
+
 | Building | Who goes in | How many |
 |---|---|---|
 | Hut | followers (to live, breed, make mana) | 3 / 4 / 5 by size |

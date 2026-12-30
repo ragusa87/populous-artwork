@@ -1,8 +1,9 @@
 # From an image to a building in the game
 
-How a building goes from one picture to a file the game can load, tried first on the medium hut of Universe A
-([source](../concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md),
-[result](../concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md)). During the concept phase
+How a building goes from one picture to a file the game can load, tried on the three huts of Universe A:
+[small](../concept/universes/universe-a/generated/models/a_building_hut_small_v01_game.md),
+[medium](../concept/universes/universe-a/generated/models/a_building_hut_medium_v01_game.md),
+[large](../concept/universes/universe-a/generated/models/a_building_hut_large_v01_game.md). During the concept phase
 the result stays beside its source, as a test; nothing goes to `production/` before a direction is selected.
 
 ## 1. The image
@@ -14,9 +15,11 @@ Write "one door only, on the front; plain wall at the back": Tripo makes up what
 
 - **Generate by parts**: roof, walls, door and flag come out as separate meshes. We then colour each part by name, the walls are
   hollow, and the tribe colour is easy to set apart.
+- **20,000 triangles** are enough: the result is as good as from 375,000, in a smaller file (3 to 4 MB with textures, against 9).
 - **No remesh**, neither triangles nor quads: on the medium hut it left holes in the door, the flag and the walls. A GLB
   stores triangles anyway, and Blender reduces the full model without holes.
-- **No texture needed**: the game does not read it (step 4).
+- **Textures: helpful, not needed.** The game does not read them (step 4), but they show where the tribe colour, the door
+  and the pole start and end, for the zones of step 3.
 - File the GLB untouched, with its sidecar.
 
 ## 3. The settings file
@@ -35,6 +38,12 @@ Write "one door only, on the front; plain wall at the back": Tripo makes up what
 Zones cut a part along a clean line and give one side another material: `band` (between two heights), `outline` (a convex
 shape seen from the front, listed anticlockwise), `beyond` (past a point on an axis, above a height). `lining` adds the
 inner side of the walls and a floor: Tripo's walls are a single skin, and the game paints its back plain tribe blue.
+
+When Tripo cuts a wall in several pieces, give `part` the list of them and `weld`, the largest gap to close between their
+edges: reduced one by one, they come apart.
+
+For one building in several sizes, choose each `scale` so that the same thing has the same size in all: the huts' round
+room is 1.1 cells wide in the three.
 
 To find these numbers, open the source in Blender and read them from the front view (numpad 1).
 
@@ -64,6 +73,8 @@ blender -b --factory-startup --python-exit-code 1 -P $T/render_game.py -- $M.glb
 python3 -m unittest discover $T
 ```
 
+The same Blender on another number of processors may change the last digits of the file (a millionth of a cell).
+
 `check_game_glb.py` reads the written file alone and shares no code with the writer. For another building give its
 footprint (`--half`, `--offset`, in cells). `render_game.py` takes the building's pieces of wood as a last argument (3 for a hut).
 
@@ -75,7 +86,7 @@ in the small picture.
 
 ## 7. In the game
 
-Not done yet. To try the medium hut: replace `assets/3d/buildings/hut_medium.glb`, then run the game's tests. Its
+Not done yet. To try a hut: replace its file in `assets/3d/buildings/` (`hut_medium.glb` for the medium one), then run the game's tests. Its
 `generate_buildings.py --check` will complain, as that file would no longer be made by its script. With the original
 game's files installed, the game draws the original buildings instead.
 
@@ -85,4 +96,6 @@ game's files installed, the game draws the original buildings instead.
   off; made 14 % smaller, 0.10; turned 15 degrees at full size, 0.11 (kept). Better: a door in the middle of the image.
 - **Smoke** comes from the highest point: the flag, if there is one.
 - The scaffold is made for round rooms; a straight hall needs its own.
-- A room upstairs (the large hut) is one more drum with its own `base`: planned for, not tried.
+- A room upstairs (the large hut) is one more drum with its own `base`: its frame stands in the air until the walls below
+  are built.
+- **The door does not open**: see the open question in [building-states.md](building-states.md), section 4.
