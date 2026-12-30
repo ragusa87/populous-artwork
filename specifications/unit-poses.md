@@ -42,8 +42,8 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | combat transition before the fight: guard, fists past the face, guard (to be chosen) | by hand | |
-| `taunt_wave` | combat transition before the fight: guard, one arm swung wide, guard (to be chosen) | by hand | |
+| `taunt_hide` | combat transition before the fight: guard, one move, guard; eyes never hidden (to be chosen) | by hand | |
+| `taunt_wave` | combat transition before the fight: switches feet and back, on guard; not a wave | by hand | |
 | `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 
 `hack` is not the spy's pose: it is the attack on a building, at the door then from inside

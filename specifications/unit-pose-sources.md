@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 168 variations, at least 3 per pose (one for `victory`),
+Every animation tried so far for the 39 poses of [unit-poses.md](unit-poses.md): 173 variations, at least 3 per pose (one for `victory`),
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -13,7 +13,7 @@ They play side by side, with a 2 against 2 fight, in the
 |---|---|---|---|---|
 | **KayKit**: [Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | Kay Lousberg | CC0 1.0 | 47 | npm package `@nice2dev/assets-3d-games` 1.1.0, whose notices state CC0 |
 | **UAL1**: [Universal Animation Library](https://quaternius.itch.io/universal-animation-library), free version | Quaternius | CC0 1.0 | 20 | GitHub copy `j-ponzo/gltf-universal-animation-library`, commit `e24c23cf` |
-| **ours** | keyframed for this project with Claude | no third-party material | 112 | |
+| **ours** | keyframed for this project with Claude | no third-party material | 117 | |
 
 Both packs came through copies, because their own pages could not be reached. Before shipping, download them again from the
 authors' pages and confirm the licence there. UAL2 has not been obtained, so none of its clips are here.
@@ -39,10 +39,10 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside; Roundhouse with Spun by a blow to the jaw
 (both moves stay kept on their own).
 
-**Still open:** `taunt_hide` and `taunt_wave`. The owner reads them as combat transitions between two stances, not mocking:
-six versions go from the guard, through one move, back to the same guard. Before that, six showed the unit recovering or
-dodging. `Friendly wave` and `Hand over the eyes: where are you?`, kept earlier, are open again. The theatre plays a whole
-fight, in the order of [unit-poses.md](unit-poses.md) "When the game plays each pose".
+**Still open:** only `taunt_hide`. The owner reads it and `taunt_wave` as combat transitions: from the guard, through one move,
+back to the same guard, with no wave and no hidden eyes. `taunt_wave` is `Switching feet, then back`; for `taunt_hide`, three
+versions are left to choose from. The theatre plays a whole fight, in the order of [unit-poses.md](unit-poses.md) "When the
+game plays each pose".
 The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
@@ -144,20 +144,25 @@ order, so it needs no extra drawing.
 | `taunt_hide` | Beating the chest | ours |  | made | ours | dropped |
 | `taunt_hide` | Hands at the ears, waggling | ours |  | made | ours | dropped |
 | `taunt_hide` | Slapping its backside | ours |  | made | ours | dropped |
-| `taunt_hide` | Hand over the eyes: where are you? | ours |  | made | ours | open |
-| `taunt_hide` | Holding its sore face | ours |  | made | ours | open |
-| `taunt_hide` | Shaking off the dizziness | ours |  | made | ours | open |
-| `taunt_hide` | Ducking behind its forearms | ours |  | made | ours | open |
-| `taunt_hide` | Closing the guard, then opening it | ours |  | made | ours | open |
-| `taunt_hide` | Bob and weave, fists at the face | ours |  | made | ours | open |
-| `taunt_hide` | Rocking back behind the guard | ours |  | made | ours | open |
-| `taunt_wave` | Rolling the shoulder, arm full circle | ours |  | made | ours | open |
-| `taunt_wave` | Sweeping the lead arm aside | ours |  | made | ours | open |
-| `taunt_wave` | Feint, then back on guard | ours |  | made | ours | open |
-| `taunt_wave` | Arms windmilling, catching its balance | ours |  | made | ours | open |
-| `taunt_wave` | Dodging to the side, arm flung out | ours |  | made | ours | open |
-| `taunt_wave` | Leaning back, one arm warding off | ours |  | made | ours | open |
-| `taunt_wave` | Friendly wave | KayKit | `Waving` | as is | CC0 1.0 | open |
+| `taunt_hide` | Hand over the eyes: where are you? | ours |  | made | ours | dropped |
+| `taunt_hide` | Holding its sore face | ours |  | made | ours | dropped |
+| `taunt_hide` | Shaking off the dizziness | ours |  | made | ours | dropped |
+| `taunt_hide` | Ducking behind its forearms | ours |  | made | ours | dropped |
+| `taunt_hide` | Closing the guard, then opening it | ours |  | made | ours | dropped |
+| `taunt_hide` | Bob and weave, fists at the face | ours |  | made | ours | dropped |
+| `taunt_hide` | Rocking back behind the guard | ours |  | made | ours | dropped |
+| `taunt_hide` | Duck and weave, fists at the chest | ours |  | made | ours | dropped |
+| `taunt_hide` | Stamping the front foot | ours |  | made | ours | open |
+| `taunt_hide` | Step back, then lean in | ours |  | made | ours | open |
+| `taunt_hide` | Coiling up, fist drawn back | ours |  | made | ours | open |
+| `taunt_wave` | Switching feet, then back | ours |  | made | ours | **kept** |
+| `taunt_wave` | Rolling the shoulder, arm full circle | ours |  | made | ours | dropped |
+| `taunt_wave` | Sweeping the lead arm aside | ours |  | made | ours | dropped |
+| `taunt_wave` | Feint, then back on guard | ours |  | made | ours | dropped |
+| `taunt_wave` | Arms windmilling, catching its balance | ours |  | made | ours | dropped |
+| `taunt_wave` | Dodging to the side, arm flung out | ours |  | made | ours | dropped |
+| `taunt_wave` | Leaning back, one arm warding off | ours |  | made | ours | dropped |
+| `taunt_wave` | Friendly wave | KayKit | `Waving` | as is | CC0 1.0 | dropped |
 | `taunt_wave` | Come here, then! | ours |  | made | ours | dropped |
 | `taunt_wave` | Huge arm over the head | ours |  | made | ours | dropped |
 | `taunt_punch` | Crouch, then uppercut | ours |  | made | ours | **kept** |
