@@ -4,7 +4,7 @@ The 39 poses the units need (owner's list of 38, 2026-12-30, plus `victory`), an
 universe: the pose is the same, the character's look changes.
 
 **Effort:** *ready* = an existing clip fits, or almost; *adapt* = start from an existing clip and change it;
-*by hand* = make it ourselves. Totals: 13 ready, 17 to adapt, 8 by hand.
+*by hand* = make it ourselves.
 
 **Clip names:** the KayKit and UAL1 names below are confirmed in the downloaded files. UAL2 was not
 obtained, so its names (marked `*`) are unconfirmed. The variations made so far, with the
@@ -42,8 +42,8 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | taunt at a charging attacker; one hand over the eyes, looking around for the enemy: "where are you?" | by hand | |
-| `taunt_wave` | taunt at a charging attacker, waving an arm | adapt | `Waving` (KayKit) |
+| `taunt_hide` | combat transition before the fight: guard, fists past the face, guard (to be chosen) | by hand | |
+| `taunt_wave` | combat transition before the fight: guard, one arm swung wide, guard (to be chosen) | by hand | |
 | `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 
 `hack` is not the spy's pose: it is the attack on a building, at the door then from inside
@@ -102,8 +102,10 @@ The simulation runs 12 turns a second. *Loops* means at the pose's own rate, unt
   (1 s; the length is the game's guess), or less if the attacker arrives first.
 - Someone pulled out of an attacked building stands and waits in the same way.
 - Braves only, for now: the other kinds stay in `idle`.
-- So a taunt says "is that all? come on!" to someone who has just shoved it: defiance, not fear. It is never a victory,
-  never boredom, never aimed at someone out of reach.
+- What the three gestures mean is **not known**. "Hiding its eyes", "waving an arm" and "crouching then punching" are
+  descriptions made by eye in the game project, which elsewhere calls the third "dodge and punch". The owner reads the first
+  two as **combat transitions** between two stances. The code supports it in part: each starts from the standing pose and goes
+  back to it, but only before the fight, never between two blows. The pose names stay, because the game's code uses them.
 - To draw: about 1 s, 6 frames at 6 a second, feet in place, facing the attacker. The loop can start on any frame, so
   each frame must read alone.
 
