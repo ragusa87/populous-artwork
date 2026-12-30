@@ -14,7 +14,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [buildings v01](../generated/images/a_buildings_v01.md) | a twelve-structure village prompt | ten buildings on a plain background, not the prompt's list; good input for 3D: [first Tripo3D model](../generated/models/a_buildings_v01.md), which lost the tower's door and added doors on hidden ends |
 | [buildings v02](../generated/images/a_buildings_v02.md) | a short follow-up from v01's image: the missing training, boat and balloon huts and the pyramid | **all present, same style**; a boat in the boat hut, ladders, large flames, tribe blue on the pyramid |
 | [buildings v03](../generated/images/a_buildings_v03.md) | not recorded | better boat hut (open shed), small braziers; a finished balloon in the balloon hut |
-| [buildings v04](../generated/images/a_buildings_v04.md) | none: composite of v03 and v02's balloon hut | the current buildings sheet; hull still in the boat hut, pennant and stairs on the pyramid, ladders on the spy hut |
+| [buildings v04](../generated/images/a_buildings_v04.md) | none: composite of v03 and v02's balloon hut | hull still in the boat hut, pennant and stairs on the pyramid, ladders on the spy hut |
+| [buildings v05](../generated/images/a_buildings_v05.md) | none: composite of v04 and v01's round huts | the current buildings sheet: huts of one, two and three drums; v04's other points still to fix |
 
 ## Lessons (kept in the prompts and specs)
 

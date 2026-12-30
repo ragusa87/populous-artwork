@@ -7,7 +7,7 @@
 - **Plan / licence terms:** as its parents
 - **Date:** 2026-12-30
 - **By:** Claude Code, for the owner
-- **Status:** candidate
+- **Status:** candidate (superseded by v05)
 - **Parent:** [a_buildings_v03.png](a_buildings_v03.md) (base) and [a_buildings_v02.png](a_buildings_v02.md) (the roofless
   balloon hut)
 - **References given:** none
