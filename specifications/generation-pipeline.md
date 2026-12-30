@@ -166,6 +166,8 @@ PNG or JPEG for images, exactly as downloaded (never re-encoded). Do not upscale
 
 ## Game delivery (production phase, for reference)
 
+How a Tripo3D building becomes a file the game loads: [tripo-to-game.md](tripo-to-game.md).
+
 The game ([open-populous3](https://github.com/ragusa87/open-populous3), `docs/specs/unit-art.md`, `assets.md`):
 - Units: rigged glTF baked by the game's `unit-baker` into sprite atlases (8 directions, 30 degrees down, hard
   alpha, dark outline). Tribe-coloured parts must be a **separate material** (rendered in the magenta key and
