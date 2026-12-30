@@ -1,6 +1,6 @@
 # Unit pose variations: sources and licences
 
-Every animation tried so far for the 38 poses of [unit-poses.md](unit-poses.md): 143 variations, at least 3 per pose,
+Every animation tried so far for the 38 poses of [unit-poses.md](unit-poses.md): 150 variations, at least 3 per pose,
 plus 11 guards, blocks, dodges and steps used only in fights. The owner's first choices (2026-12-30) are in the
 "Choice" columns.
 
@@ -13,7 +13,7 @@ They play side by side, with a 2 against 2 fight, in the
 |---|---|---|---|---|
 | **KayKit**: [Character Animations 1.1](https://kaylousberg.itch.io/kaykit-character-animations) | Kay Lousberg | CC0 1.0 | 47 | npm package `@nice2dev/assets-3d-games` 1.1.0, whose notices state CC0 |
 | **UAL1**: [Universal Animation Library](https://quaternius.itch.io/universal-animation-library), free version | Quaternius | CC0 1.0 | 20 | GitHub copy `j-ponzo/gltf-universal-animation-library`, commit `e24c23cf` |
-| **ours** | keyframed for this project with Claude | no third-party material | 87 | |
+| **ours** | keyframed for this project with Claude | no third-party material | 94 | |
 
 Both packs came through copies, because their own pages could not be reached. Before shipping, download them again from the
 authors' pages and confirm the licence there. UAL2 has not been obtained, so none of its clips are here.
@@ -39,7 +39,8 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside.
 
-**Still open:** `taunt_hide` and `taunt_punch` have nothing kept yet. The warrior has two attacks but no armed defence:
+**Still open:** `stranded` and `flung` have new versions to choose from, after the owner corrected what they show.
+`taunt_hide` and `taunt_punch` have nothing kept yet. The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
 **Combined moves**, built from kept poses:
@@ -48,7 +49,7 @@ no parry was kept or dropped.
 |---|---|---|
 | Spirit: out of the body, then spiralling up | `fall` Dramatic death, `spirit` Sitting up out of the body, `spirit` Spiralling up | asked for by the owner |
 | Sermon round: bowed, lift, held high | `preach_hold` Head bowed over it, `preach_raise` Slow lift, two hands, `preach_high` Both arms up, still | suggestion |
-| Thrown: spins, lands rolling, gets up | `flung` Backward somersault, `tumble` Forward rolls | suggestion |
+| Thrown: spins, lands rolling, gets up | `flung` Upright spin, arms spread, `tumble` Forward rolls | suggestion |
 | Jump: leap, then two-foot stomp | `jump` Take-off and landing, `jump` Two-foot stomp to flatten | suggestion |
 | Pedalling: forward, stop, backward | `pedal` Racing, leaning in | asked for by the owner |
 
@@ -78,8 +79,12 @@ Pedalling backwards needs no extra frames: the game plays the same ones in rever
 | `cast` | Long summoning | KayKit | `Ranged_Magic_Summon` | as is | CC0 1.0 | **kept** |
 | `cast` | Hovering incantation | KayKit | `Ranged_Magic_Spellcasting_Long` | adapted | CC0 1.0 | **kept** |
 | `stranded` | Cheer | KayKit | `Cheering` | as is | CC0 1.0 | dropped |
-| `stranded` | Waving for help | ours |  | made | ours | **kept** |
+| `stranded` | Waving for help | ours |  | made | ours | dropped |
 | `stranded` | Jumping for joy | ours |  | made | ours | dropped |
+| `stranded` | One arm reaching up | ours |  | made | ours | open |
+| `stranded` | Both arms reaching, on tiptoe | ours |  | made | ours | open |
+| `stranded` | Pointing up, shading the eyes | ours |  | made | ours | open |
+| `stranded` | Reaching, then giving up | ours |  | made | ours | open |
 | `chop` | Steady axe swings | KayKit | `Chopping` | as is | CC0 1.0 |  |
 | `chop` | Big two-handed blow | KayKit | `Melee_2H_Attack_Chop` | as is | CC0 1.0 | dropped |
 | `chop` | Side swing at the trunk | ours |  | made | ours | **kept** |
@@ -147,8 +152,11 @@ Pedalling backwards needs no extra frames: the game plays the same ones in rever
 | `drown` | Arms beating the surface | ours |  | made | ours | dropped |
 | `drown` | Going under, one hand up | ours |  | made | ours | **kept** |
 | `flung` | Spread-eagled, cartwheel | ours |  | made | ours | dropped |
-| `flung` | Backward somersault | ours |  | made | ours | **kept** |
+| `flung` | Backward somersault | ours |  | made | ours | dropped |
 | `flung` | Limp rag doll | ours |  | made | ours | dropped |
+| `flung` | Upright spin, arms spread | ours |  | made | ours | open |
+| `flung` | Flat spin, on the back | ours |  | made | ours | open |
+| `flung` | Tilted spin, head low | ours |  | made | ours | open |
 | `tumble` | Forward rolls | UAL1 | `Roll` | adapted | CC0 1.0 | **kept** |
 | `tumble` | Tucked ball | ours |  | made | ours | dropped |
 | `tumble` | Log roll, arms loose | ours |  | made | ours | dropped |

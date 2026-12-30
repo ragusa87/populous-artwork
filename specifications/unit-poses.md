@@ -18,7 +18,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `walk` | walking, one full stride | ready | any pack |
 | `pray` | kneeling in worship | adapt | `Fixing_Kneeling` (UAL1), arms changed to a bow |
 | `cast` | shaman casting a spell with a jump | adapt | `Spell_Simple_Shoot` + `Jump_Start` (UAL1) |
-| `stranded` | standing with both arms up; also the cheer after a won match | adapt | `Cheering` (KayKit) |
+| `stranded` | locked, no path to its destination: reaching up towards the place, arm extended, barely moving; not a victory pose | by hand | |
 
 ## Work (5)
 
@@ -54,7 +54,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 |---|---|---|---|
 | `fall` | falling onto its back, then lying dead | ready | `Death_A` or `Death_B` (KayKit) |
 | `drown` | flailing in deep water | adapt | `Swim_Idle_Loop` (UAL1), faster and wilder |
-| `flung` | tumbling through the air, arms spread | by hand | one held pose; the game can spin the body |
+| `flung` | thrown through the air, arms spread, spinning around the vertical axis | by hand | one held pose; the game can spin the body |
 | `tumble` | rolling down a slope | adapt | `Roll` (UAL1), looped |
 | `panic` | running in panic, or on fire | adapt | a run, with waving arms |
 | `carbonized` | charred by lightning | by hand | one held pose |
