@@ -14,18 +14,19 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_buildings_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v01.md"><b>a_buildings_v01</b></a><br>candidate; the image given to Tripo3D for the first model</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_buildings_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_buildings_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_buildings_v01.md"><b>a_buildings_v01 (3D model)</b></a><br>candidate; first 3D model: ten buildings, Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_buildings_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_buildings_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_buildings_v01.md"><b>a_buildings_v01, game camera</b></a><br>candidate; the same model from 30 degrees down</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v01.md"><b>a_env_overview_v01</b></a><br>candidate</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v05.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v05.md"><b>a_env_overview_v05</b></a><br>candidate (the best Universe A scene so far)</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v04.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v04.md"><b>a_env_overview_v04</b></a><br>candidate (style reference for Universe A)</td>
-<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.md"><b>a_env_overview_v03</b></a><br>candidate</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v03.md"><b>a_env_overview_v03</b></a><br>candidate</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_env_overview_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_env_overview_v02.md"><b>a_env_overview_v02</b></a><br>rejected</td>
 </tr>
 </table>
