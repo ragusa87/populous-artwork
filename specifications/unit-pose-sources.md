@@ -39,7 +39,7 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside.
 
-**Still open:** `stranded` and `flung` have new versions to choose from, after the owner corrected what they show.
+**Still open:** `flung` has new versions to choose from, after the owner corrected what it shows.
 `taunt_hide` and `taunt_punch` have nothing kept yet. The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
 
@@ -81,10 +81,10 @@ Pedalling backwards needs no extra frames: the game plays the same ones in rever
 | `stranded` | Cheer | KayKit | `Cheering` | as is | CC0 1.0 | dropped |
 | `stranded` | Waving for help | ours |  | made | ours | dropped |
 | `stranded` | Jumping for joy | ours |  | made | ours | dropped |
-| `stranded` | One arm reaching up | ours |  | made | ours | open |
-| `stranded` | Both arms reaching, on tiptoe | ours |  | made | ours | open |
-| `stranded` | Pointing up, shading the eyes | ours |  | made | ours | open |
-| `stranded` | Reaching, then giving up | ours |  | made | ours | open |
+| `stranded` | One arm reaching up | ours |  | made | ours | **kept** |
+| `stranded` | Both arms reaching, on tiptoe | ours |  | made | ours | dropped |
+| `stranded` | Pointing up, shading the eyes | ours |  | made | ours | dropped |
+| `stranded` | Reaching, then giving up | ours |  | made | ours | dropped |
 | `chop` | Steady axe swings | KayKit | `Chopping` | as is | CC0 1.0 |  |
 | `chop` | Big two-handed blow | KayKit | `Melee_2H_Attack_Chop` | as is | CC0 1.0 | dropped |
 | `chop` | Side swing at the trunk | ours |  | made | ours | **kept** |
