@@ -81,7 +81,7 @@ if __name__=='__main__':
     for c in K:
         r=RATE.get(c['pose'],8); d=(c['T']-1)/D['fps']; ret=[x for x in K if x.get('of')==c['pose']+':'+c['label']]
         m=dict(name=name(c),pose=c['pose'],label=c['label'],loop=bool(c['loop']),seconds=round(d,3),pictures_a_second=r,pictures=c['pics'] if 'pics' in c else max(1,round(d*r)) if c['loop'] else int(d*r+1e-6)+1,made_for=c.get('who') or 'brave')
-        if c.get('prop'): m['held_or_set']=c['prop']
+        if c.get('prop') and c['prop'] not in('water','shore'): m['held_or_set']=c['prop']     # water belongs to the game's ground
         if 'hit' in c: m['contact_second']=c['hit']
         for x in ret: m['then_armed' if x['armed'] else 'then']=name(x)
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)

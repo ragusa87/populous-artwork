@@ -148,7 +148,7 @@ to play them; it does not yet. The files: [tools/pose-theatre/export](../tools/p
 | `throw` | a fire warrior's shot | 5 turns |
 | `taunt_*` | above | 12 turns |
 | `fall` | dying, then lying | 18 turns, then the lying frame |
-| `drown` | in deep water; always drawn facing the camera, and the game does the sinking | 16 turns until dead |
+| `drown` | in deep water; always drawn facing the camera, and the game does the sinking; the sprite is the body alone, no water, ring or splash on it | 16 turns until dead |
 | `flung`, `tumble` | above | loops |
 | `panic` | fleeing a swarm or a fire storm, leaving a burning building, on fire | 64 to 70 turns |
 | `carbonized` | struck by lightning, just before the blast throws the body | 1 turn |

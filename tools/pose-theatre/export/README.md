@@ -21,7 +21,8 @@ to guard; a move without `then` already ends there.
 - **Other proportions**: add the body to `page/data/bodies.json` with its 17 joint positions (`rest`), add its name to `_U` and
   `fitted` in `export.py`, and run `python3 export.py`. `adapt.py` puts the feet back on the ground, keeps joined hands together
   and lets a lying body rest on the ground.
-- Tools go on the empty joints `gripL` and `gripR`, handle along +Z. They are not in the files; `held_or_set` names them.
+- Tools go on the empty joints `gripL` and `gripR`, handle along +Z. They are not in the files; `held_or_set` names them. Water is never part
+  of a unit: the game draws it.
 
 ## To know
 
