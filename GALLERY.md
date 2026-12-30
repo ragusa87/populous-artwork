@@ -14,6 +14,10 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v04.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v04.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v04.md"><b>a_buildings_v04</b></a><br>candidate; mix of v03 and v02: open boat hut, empty roofless balloon hut</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v03.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v03.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v03.md"><b>a_buildings_v03</b></a><br>candidate (superseded by v04); better boat hut, unwanted balloon</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v02.png"><img src="concept/universes/universe-a/generated/images/a_buildings_v02.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v02.md"><b>a_buildings_v02</b></a><br>candidate; training huts, boat and balloon huts, pyramid, in v01's style</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_buildings_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_buildings_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_buildings_v01.md"><b>a_buildings_v01</b></a><br>candidate; the image given to Tripo3D for the first model</td>
 </tr>

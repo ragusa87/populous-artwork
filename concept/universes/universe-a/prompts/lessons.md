@@ -13,6 +13,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 | [v05](../generated/images/a_env_overview_v05.md) | a follow-up in v04's conversation: "edit the image, remove the fence, all buildings accessible without stairs" | **best so far**: all seven kinds and the Shaman, no fences, temple on the ground; boat hut floor over water, metal axes, turquoise mask |
 | [buildings v01](../generated/images/a_buildings_v01.md) | a twelve-structure village prompt | ten buildings on a plain background, not the prompt's list; good input for 3D: [first Tripo3D model](../generated/models/a_buildings_v01.md), which lost the tower's door and added doors on hidden ends |
 | [buildings v02](../generated/images/a_buildings_v02.md) | a short follow-up from v01's image: the missing training, boat and balloon huts and the pyramid | **all present, same style**; a boat in the boat hut, ladders, large flames, tribe blue on the pyramid |
+| [buildings v03](../generated/images/a_buildings_v03.md) | not recorded | better boat hut (open shed), small braziers; a finished balloon in the balloon hut |
+| [buildings v04](../generated/images/a_buildings_v04.md) | none: composite of v03 and v02's balloon hut | the current buildings sheet; hull still in the boat hut, pennant and stairs on the pyramid, ladders on the spy hut |
 
 ## Lessons (kept in the prompts and specs)
 
