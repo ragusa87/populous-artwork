@@ -58,6 +58,8 @@ specifications/
   landmarks.md                  reincarnation site, totems and stone head, vault: function and states
   tribe-colour.md               one design for all tribes, told apart by a recoloured tribe element
 templates/                      sidecar and prompt-entry templates
+tools/
+  unit-motion/                  rig a unit, its poses, and a page to review and correct them
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)
   existing-concepts/            earlier concepts and decisions carried into this phase

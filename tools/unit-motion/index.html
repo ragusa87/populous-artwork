@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shaman motion stage</title>
+<meta name="claude:search" content="A 3D stage where a clay-style Shaman walks with her wooden staff. See every pose the game needs (walk, cast, fall, strike, cut wood, preach and more), mark it as good or note what is wrong, and correct it joint by joint, then copy the review as text. Animation viewer, character rig viewer, pose editor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--ground:#2b170c;--raise:#43261a;--line:#6b4229;--ink:#f7ead2;--soft:#d3b893;--clay:#d9893b;--spirit:#3ce0d0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4vw,44px)}h2{font-size:23px}h3{font-size:15px;margin:18px 0 8px;color:var(--soft)}p{margin:6px 0;max-width:66ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 360px}
+#stage{position:relative;height:clamp(440px,82vh,860px);background:#e9b872;touch-action:pan-y}
+#view{display:block;width:100%;height:100%}
+#wait{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#3b1f0f;font-weight:700}
+#now{position:absolute;left:20px;top:16px;color:#3b1f0f;pointer-events:none}
+#now b{display:block;font:400 30px/1.05 "Lilita One","Arial Black",sans-serif}
+#game{position:absolute;right:16px;bottom:16px;background:#6fa543;padding:6px 8px 4px;border-radius:10px;color:#14230a;font-size:13px;font-weight:700}
+#tiny{display:block;width:256px;height:64px;image-rendering:pixelated}
+.bar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:12px 20px;background:var(--raise)}
+aside{padding:22px 20px;overflow:auto;height:0;min-height:100%}
+#now span{display:block;max-width:44ch;font-size:14px;line-height:1.35}#what{font-weight:700}
+#judge{border-bottom:1px solid var(--line)}#judge .grow{display:flex;gap:8px;align-items:center}
+#said{position:sticky;bottom:0;margin:0;font-weight:700;color:var(--spirit);background:var(--ground)}
+button,select,textarea,input[type=text]{font:inherit;color:var(--ink);background:var(--ground);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px}
+button{cursor:pointer}button:hover{border-color:var(--clay)}
+button[aria-pressed=true]{background:var(--spirit);border-color:var(--spirit);color:#07302c;font-weight:700}
+:focus-visible{outline:3px solid var(--spirit);outline-offset:2px}
+input[type=range]{accent-color:var(--spirit);height:32px;width:100%}
+.clips{display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.clips button{text-align:left;line-height:1.25;padding:8px 12px}.clips small{display:block;font-size:13px;opacity:.8;font-weight:400}
+.grow{flex:1 1 180px}
+label.tick{display:inline-flex;gap:8px;align-items:center;min-height:44px}input[type=checkbox]{width:20px;height:20px;accent-color:var(--spirit)}
+[hidden]{display:none!important}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 10px}
+.dial{display:grid;grid-template-columns:112px minmax(0,1fr) 54px;gap:10px;align-items:center}
+.dial output{text-align:right;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#keys button{font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:96px;font:14px/1.4 ui-monospace,monospace}
+select,input[type=text]{width:100%}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}#stage{height:48vh;min-height:300px;position:sticky;top:0;z-index:2}main{display:contents}aside{height:auto}}
+@media(max-width:420px){#tiny{width:192px;height:48px}}
+</style>
+</head>
+<body>
+<div class="top">
+<main>
+<div id="stage"><canvas id="view" aria-label="The Shaman in 3D: drag to turn around her"></canvas>
+<div id="wait">Waking the Shaman… <span id="got">0%</span></div>
+<div id="now"><b id="name">Walk</b><span id="what"></span><span id="from"></span></div>
+<div id="game"><canvas id="tiny" width="256" height="64"></canvas>At the game's size</div></div>
+<div class="bar" id="judge"><button id="ok" aria-pressed="false">Looks good</button><button id="fix">Correct it</button><label class="grow">Note <input id="note" type="text" maxlength="300" placeholder="what is wrong, in words"></label></div>
+<div class="bar"><button id="play">Pause</button>
+<label class="grow">Time <input type="range" id="time" min="0" max="1" step="0.001" value="0"></label>
+<label class="grow">Speed <span id="fast">1×</span><input type="range" id="speed" min="0.1" max="2" step="0.1" value="1"></label>
+<div class="row" id="cams"></div>
+<label class="tick"><input type="checkbox" id="staff" checked>Staff</label><label class="tick"><input type="checkbox" id="bones">Skeleton</label></div>
+</main>
+<aside>
+<h1>Shaman motion stage</h1>
+<div class="tabs"><button id="tab-play" aria-pressed="true">Poses</button><button id="tab-make" aria-pressed="false">Correct</button></div>
+<section id="browse"><p>All 38 poses the game can show, in 39 animations made for our skeleton. Pick one, then say it looks good, write a note, or correct it. When you are done, copy the review and send it to Claude.</p>
+<div class="row"><button class="copy">Copy my review</button><span id="count"></span></div>
+<h3>The Shaman</h3><div class="clips" id="shaman"></div>
+<h3>The other units</h3><p>They have no model yet, so she stands in for them, with plain tools. The fight poses above are theirs too, with their own weapon.</p><div class="clips" id="others"></div>
+<h3>Reused clips, as they come</h3><p>Free to use (Quaternius, CC0). They know nothing of the staff.</p><div class="clips" id="more"></div></section>
+<section id="maker" hidden>
+<h2 id="who">Correct a pose</h2>
+<p id="help"></p>
+<div class="row" id="keys"></div>
+<label>Joint, or tap a dot on her <select id="joint"></select></label>
+<div id="dials"></div>
+<label class="tick"><input type="checkbox" id="every">Change every key the same way</label>
+<div class="row"><button id="undo">Undo</button><button id="mirror">Copy to the other side</button><button id="zero">Straighten joint</button></div>
+<label class="dial"><span>Key at</span><input type="range" id="at" min="0" max="3" step="0.01" value="0"><output id="atv">0.00 s</output></label>
+<div class="row"><button id="save">Add key</button><button id="drop">Remove key</button><button id="run">Play it</button></div>
+<div class="row"><button id="back">Drop my changes</button><button id="new">New animation from this frame</button></div>
+<h3>My review as text</h3>
+<label for="text">Send it to Claude, or paste one and load it.</label>
+<textarea id="text" spellcheck="false"></textarea>
+<div class="row"><button class="copy">Copy my review</button><button id="load">Load</button></div>
+</section>
+<p id="said" role="status"></p>
+</aside>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),R=Math.PI/180;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scene=new THREE.Scene();scene.background=new THREE.Color('#e9b872');scene.fog=new THREE.Fog('#e9b872',4,9);
+const cam=new THREE.PerspectiveCamera(30,1,.05,30),pen=new THREE.WebGLRenderer({canvas:$('view'),antialias:true});
+pen.outputEncoding=THREE.sRGBEncoding;pen.shadowMap.enabled=true;pen.shadowMap.type=THREE.PCFSoftShadowMap;
+const orbit=new THREE.OrbitControls(cam,$('view'));orbit.target.set(0,.5,0);orbit.minDistance=1;orbit.maxDistance=6;orbit.maxPolarAngle=1.56;orbit.enablePan=false;orbit.enableDamping=true;orbit.enableZoom=false;
+$('view').addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==$('view'))return;e.preventDefault();cam.position.sub(orbit.target).multiplyScalar(e.deltaY>0?1.08:.93).add(orbit.target)},{passive:false});
+const sky=new THREE.HemisphereLight('#fff3dc','#a4643c',.75);sky.layers.enableAll();scene.add(sky);
+const sun=new THREE.DirectionalLight('#fff1d6',1.15);sun.position.set(-1.6,3,2);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-1.2,right:1.2,top:1.4,bottom:-1});sun.layers.enableAll();scene.add(sun);
+const land=new THREE.Mesh(new THREE.CircleGeometry(12,48),new THREE.MeshStandardMaterial({color:'#8f5426',roughness:1}));land.rotation.x=-Math.PI/2;land.receiveShadow=true;scene.add(land);
+const stones=[];{let n=7;const r=()=>(n=n*16807%2147483647)/2147483647,g=new THREE.IcosahedronGeometry(1,1);
+for(let i=0;i<90;i++){const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:['#6e3518','#b97a3c','#7e3a20','#586f31'][i%4],roughness:1})),s=.008+r()*.03;m.scale.set(s*1.5,s*.6,s);let x=(r()-.5)*5;if(Math.abs(x)<.34)x+=.7*Math.sign(x||1);m.position.set(x,0,(r()-.5)*7);m.receiveShadow=true;scene.add(m);stones.push(m)}}
+const VIEWS={Front:[0,12],'Three-quarter':[35,14],Side:[90,8],Back:[180,12],'Game camera':[0,30]};
+const look=k=>{const [a,e]=VIEWS[k],d=Math.max(3.2,3.2*Math.min(1.5,.8/cam.aspect));cam.position.set(Math.sin(a*R)*Math.cos(e*R)*d,.5+Math.sin(e*R)*d,Math.cos(a*R)*Math.cos(e*R)*d)};
+$('cams').innerHTML=Object.keys(VIEWS).map(k=>`<button data-v="${k}">${k}</button>`).join('');$('cams').onclick=e=>e.target.dataset.v&&look(e.target.dataset.v);
+let mixer,act,clips={},bone={},staffMesh,root,spots=[],props={},editing=false,playing=!calm,current='Walk_Staff',poses={},pose=null,past=[],held;
+const tiny=new THREE.WebGLRenderer({canvas:$('tiny'),alpha:true,antialias:false});tiny.outputEncoding=THREE.sRGBEncoding;tiny.setPixelRatio(1);tiny.setSize(256,64,false);tiny.autoClear=false;
+const px=64/(34/(.88*Math.cos(30*R))),tc=new THREE.OrthographicCamera(-px/2,px/2,px/2,-px/2,.1,20);tc.layers.set(1);
+function small(){const bg=scene.background,f=scene.fog;scene.background=scene.fog=null;tiny.setScissorTest(false);tiny.clear();tiny.setScissorTest(true);
+[0,45,90,180].forEach((a,i)=>{tc.position.set(Math.sin(a*R)*Math.cos(30*R)*5,.5+2.5,Math.cos(a*R)*Math.cos(30*R)*5);tc.lookAt(0,.5,0);tiny.setViewport(i*64,0,64,64);tiny.setScissor(i*64,0,64,64);tiny.render(scene,tc)});scene.background=bg;scene.fog=f}
+const entry=k=>poses[k]||(poses[k]={}),prune=k=>{const p=poses[k];if(p&&!p.ok&&!p.note&&!p.keys?.length)delete poses[k]};
+const mark=k=>{const p=poses[k];return !p?'':p.keys?.length||p.note?'✎ ':p.ok?'✓ ':''};
+const list=(id,a)=>$(id).innerHTML=a.map(k=>`<button data-c="${k}" aria-pressed="${k===current}">${mark(k)}${title(k)}<small>${k==='mine'?'made here':clips[k].who==='all'?'all units':clips[k].who||k}</small></button>`).join('');
+const title=k=>k==='mine'?'My animation':clips[k].title||k.replace(/_/g,' ');
+const hers=c=>c.who==='all'||c.who==='shaman';
+function lists(){const K=Object.keys(clips),T=ORDER.filter(k=>clips[k]);list('shaman',T.filter(k=>hers(clips[k])));list('others',T.filter(k=>!hers(clips[k])));list('more',[...(poses.mine?['mine']:[]),...K.filter(k=>!clips[k].title)]);
+const n=T.filter(k=>poses[k]).length;$('count').textContent=`${n} of ${T.length} looked at`;$('text').value=Object.keys(poses).length?JSON.stringify({poses}):''}
+const ORDER='Idle_Staff Walk_Staff Pray_Staff Cast_Staff Fall_Staff Drown Strike_Staff Trade_Staff Kick_Staff Reel_Staff Shoved_Staff Hack_Staff Flung_Staff Tumble_Staff Carbonized_Staff Spirit_Staff Pedal_Staff Board_Staff Arms_Up Chop Carry_Walk Carry_Idle Hammer Flatten Panic Throw Set_Fire Listen Preach_Raise Preach_Hold Preach Preach_High Taunt_Hide Taunt_Wave Taunt_Punch Scratch Pushup Eat Drink'.split(' ');
+let hush;const say=t=>{$('said').textContent=t;clearTimeout(hush);hush=setTimeout(()=>$('said').textContent='',4000)};
+const LOOKS={black:o=>{o.color.set('#0c0907');o.map=null},ghost:o=>{o.transparent=true;o.opacity=.45;o.depthWrite=true}};
+let skins=[];
+function dress(k){const l=(clips[k]?.look||'').split(' ');for(const n in props)props[n].visible=l.includes(n);$('staff').checked=k==='mine'||l.includes('staff');$('staff').onchange();
+for(const [m,plain] of skins){const f=l.find(n=>LOOKS[n]);if(!f){m.material=plain;continue}const c=plain.clone();LOOKS[f](c);m.material=c}}
+const once=k=>!!clips[k]?.once||['Death','SitDown','StandUp','Defeat'].includes(k);
+function start(k,at=0){editing=false;current=k;const c=made(k);mixer.stopAllAction();mixer.uncacheRoot(root);bone.Staff.position.copy(held);act=mixer.clipAction(c);act.reset().play();act.setLoop(once(k)?THREE.LoopOnce:THREE.LoopRepeat);act.clampWhenFinished=true;act.time=at;mixer.update(0);dress(k);card();$('time').max=c.duration;marks()}
+function card(){const k=current,c=clips[k],p=poses[k]||{};$('name').textContent=title(k)+(editing?', correcting':'');$('what').textContent=c?.what?`${c.what}. ${c.who==='all'?'All units':c.who==='shaman'?'Shaman only':c.who==='followers'?'All but the Shaman':c.who[0].toUpperCase()+c.who.slice(1)}. In the game: ${c.game}`:'';$('from').textContent=k==='mine'?'Made here':'Source: '+(c.origin||'')+(p.keys?.length?', with your changes':'');
+$('ok').setAttribute('aria-pressed',!!p.ok);$('note').value=p.note||'';lists()}
+$('ok').onclick=()=>{const p=entry(current);p.ok=!p.ok;if(!p.ok)delete p.ok;prune(current);card();keep()};
+$('note').oninput=()=>{const v=$('note').value.trim(),p=entry(current);if(v)p.note=v;else delete p.note;prune(current);lists();keep()};
+$('browse').onclick=e=>{const b=e.target.closest('[data-c]');if(b&&mixer){start(b.dataset.c);maker();if(!calm)go(true)}};
+const go=p=>{playing=p;$('play').textContent=p?'Pause':'Play'};go(playing);
+$('play').onclick=()=>{if(!act)return;if(editing){start(current,act.time);go(true);return}if(!playing&&once(current)&&act.time>=act.getClip().duration)act.reset().play();go(!playing)};
+$('time').oninput=()=>{if(!act)return;if(editing)start(current);go(false);act.time=+$('time').value;mixer.update(0)};
+$('speed').oninput=()=>$('fast').textContent=$('speed').value+'×';
+$('staff').onchange=()=>staffMesh&&(staffMesh.visible=$('staff').checked);$('bones').onchange=()=>marks();
+const tab=t=>{$('browse').hidden=t!=='play';$('maker').hidden=t!=='make';for(const o of ['play','make'])$('tab-'+o).setAttribute('aria-pressed',o===t);if(t==='make')maker()};$('tab-play').onclick=()=>tab('play');$('tab-make').onclick=()=>mixer&&correct();$('fix').onclick=()=>mixer&&correct();
+const JOINTS=[['Hips','Hips'],['Spine','Belly'],['Chest','Chest'],['Neck','Neck'],['Head','Head'],...['R','L'].flatMap(s=>[['UpperArm','upper arm'],['LowerArm','forearm'],['Hand','hand'],['Fingers','fingers'],['UpperLeg','thigh'],['LowerLeg','shin'],['Foot','foot']].map(([j,n])=>[j+'.'+s,(s==='R'?'Right ':'Left ')+n])),['Staff','Staff in the hand']];
+$('joint').innerHTML=JOINTS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');$('joint').value='UpperArm.R';
+const DIALS=[['rx','Forward, back',-180,180],['ry','Twist',-180,180],['rz','Sideways',-180,180],['px','Place left, right',-.5,.5],['py','Place height',0,.9],['pz','Place front, back',-.5,.5]];
+$('dials').innerHTML=DIALS.map(([k,n,a,b])=>`<label class="dial" id="d-${k}"><span>${n}</span><input type="range" id="${k}" min="${a}" max="${b}" step="${k[0]==='r'?1:.005}"><output id="${k}v"></output></label>`).join('');
+const key=n=>n.replace('.',''),copy=o=>JSON.parse(JSON.stringify(o)),E=new THREE.Euler(),Q=()=>new THREE.Quaternion(),V=a=>new THREE.Vector3().fromArray(a);
+const toQ=a=>Q().setFromEuler(E.set(...a.map(v=>v*R),'XYZ')),toA=q=>{E.setFromQuaternion(q,'XYZ');return [E.x,E.y,E.z].map(v=>Math.round(v/R*10)/10)},round=v=>v.toArray().map(x=>+x.toFixed(4));
+function plain(k,t){const c=clips[k],o={hips:null,staff:held.clone(),q:{}};c.look_up??=c.tracks.map(r=>[r.name,r.createInterpolant()]);for(const [n,i] of c.look_up){const v=i.evaluate(t),[b,p]=n.split('.');if(p==='position')o[b==='Hips'?'hips':'staff']=V([...v]);else o.q[b]=new THREE.Quaternion(...v)}return o}
+const looped=k=>k!=='mine'&&!!clips[k]?.loop,close=(a,b)=>Q().copy(a).angleTo(b)<.0015;
+function change(k,x){const b=plain(k,x.t),o={hips:x.hips?V(x.hips).sub(b.hips):V([0,0,0]),staff:x.staff?V(x.staff).sub(b.staff):V([0,0,0]),q:{}};for(const [j] of JOINTS)o.q[key(j)]=x.turn?.[j]?b.q[key(j)].clone().invert().multiply(toQ(x.turn[j])):Q();return o}
+function maker_of(k){const K=[...poses[k].keys].sort((a,b)=>a.t-b.t),D=clips[k].duration,C=K.map(x=>change(k,x));let T=K.map(x=>x.t);if(looped(k)){T=[T[T.length-1]-D,...T,T[0]+D];C.unshift(C[C.length-1]);C.push(C[1])}
+return t=>{let i=0;while(i<T.length-2&&t>=T[i+1])i++;const a=C[i],b=C[Math.min(i+1,C.length-1)],f=T.length<2?0:Math.min(1,Math.max(0,(t-T[i])/(T[i+1]-T[i]))),o=plain(k,t);o.hips.add(a.hips.clone().lerp(b.hips,f));o.staff.add(a.staff.clone().lerp(b.staff,f));for(const j in o.q)o.q[j].multiply(a.q[j].clone().slerp(b.q[j],f));return o}}
+const read=o=>({hips:round(o.hips),staff:round(o.staff),turn:Object.fromEntries(JOINTS.map(([j])=>[j,toA(o.q[key(j)])]))});
+const same=(a,b)=>a.every((v,i)=>Math.abs(v-b[i])<1e-3);
+function slim(k,p){if(k==='mine')return p;const b=plain(k,p.t),o={t:p.t},w=read(b);if(!same(p.hips,w.hips))o.hips=p.hips;if(!same(p.staff,w.staff))o.staff=p.staff;for(const [j] of JOINTS)if(!close(b.q[key(j)],toQ(p.turn[j])))(o.turn??={})[j]=p.turn[j];return o}
+const blank=x=>!x.hips&&!x.staff&&!x.turn;
+function made(k){const p=poses[k];if(k==='mine'){const K=p.keys,T=K.map(x=>x.t);return new THREE.AnimationClip('mine',-1,[new THREE.VectorKeyframeTrack('Hips.position',T,K.flatMap(x=>x.hips)),new THREE.VectorKeyframeTrack('Staff.position',T,K.flatMap(x=>x.staff||held.toArray())),...JOINTS.map(([j])=>new THREE.QuaternionKeyframeTrack(key(j)+'.quaternion',T,K.flatMap(x=>toQ(x.turn[j]).toArray())))])}
+if(!p?.keys?.some(x=>!blank(x)))return clips[k];const T=[...clips[k].tracks[0].times],F=T.map(maker_of(k));return new THREE.AnimationClip(k,clips[k].duration,[new THREE.VectorKeyframeTrack('Hips.position',T,F.flatMap(f=>f.hips.toArray())),new THREE.VectorKeyframeTrack('Staff.position',T,F.flatMap(f=>f.staff.toArray())),...JOINTS.map(([j])=>new THREE.QuaternionKeyframeTrack(key(j)+'.quaternion',T,F.flatMap(f=>f.q[key(j)].toArray())))])}
+let work=null;
+function fresh(k){if(k==='mine')return poses.mine.keys;const D=clips[k].duration,T=clips[k].keys||Array.from({length:6},(_,i)=>+(D*i/6).toFixed(3)),K=(poses[k]?.keys||[]).map(copy);if(K.length<2)for(const t of T)if(!K.some(x=>Math.abs(x.t-t)<.02))K.push({t});return K.sort((a,b)=>a.t-b.t)}
+const full=(k,x)=>k==='mine'?copy(x):{t:x.t,...read((poses[k]?.keys?maker_of(k):t=>plain(k,t))(x.t))};
+function correct(){tab('make');const t=act.time%act.getClip().duration||0,K=work=fresh(current);let i=0;K.forEach((x,n)=>{if(Math.abs(x.t-t)<Math.abs(K[i].t-t))i=n});open(i)}
+function open(i){const x=work[i];if(!x)return;go(false);if(!editing){mixer.stopAllAction();editing=true}pose=full(current,x);apply(pose);$('at').value=x.t;$('at').oninput();card();maker()}
+function apply(p){bone.Hips.position.fromArray(p.hips);bone.Staff.position.fromArray(p.staff||held.toArray());for(const k in p.turn)if(bone[k])bone[k].quaternion.copy(toQ(p.turn[k]))}
+function store(){const p=entry(current);p.keys=work.map(copy);if(current!=='mine'&&p.keys.every(blank))delete p.keys;prune(current);lists();keep()}
+function edit(f){if(!mixer)return;if(!editing||!work)correct();past.push([current,copy(work)]);if(past.length>80)past.shift();write(f)}
+function write(f){const at=pose.t,all=$('every').checked?work.map((x,i)=>[i,full(current,x)]):[[work.findIndex(x=>x.t===at),pose]],before=copy(pose);f(pose,pose,before);const out=all.map(([i,p])=>{if(p.t!==at)f(p,pose,before);return [i,slim(current,p.t===at?pose:p)]});for(const [i,x] of out)work[i]=x;store();apply(pose);maker();marks()}
+function dials(){const j=$('joint').value,t=pose?pose.turn[j]:[0,0,0],h=pose?(j==='Staff'?pose.staff:pose.hips):[0,.47,0];['rx','ry','rz'].forEach((k,i)=>{$(k).value=t[i];$(k+'v').textContent=Math.round(t[i])+'°'});['px','py','pz'].forEach((k,i)=>{const on=j==='Hips'||j==='Staff';$(k).min=j==='Staff'?-1:i===1?0:-.5;$(k).max=j==='Staff'?1:i===1?.9:.5;$(k).value=h[i];$(k+'v').textContent=h[i].toFixed(2);$('d-'+k).hidden=!on})}
+DIALS.forEach(([k],n)=>{let drag=false;$(k).oninput=()=>{const v=+$(k).value,j=$('joint').value;const f=(p,me,old)=>{const a=n<3?p.turn[j]:p[j==='Staff'?'staff':'hips'],i=n%3;if(p===me)a[i]=v;else a[i]+=v-(n<3?old.turn[j]:old[j==='Staff'?'staff':'hips'])[i]};if(drag)write(f);else{edit(f);drag=true}};$(k).onchange=()=>drag=false});
+$('joint').onchange=()=>{dials();marks()};
+$('undo').onclick=()=>{const u=past.pop();if(!u)return say('Nothing to undo');const t=pose?.t||0;current=u[0];work=u[1];dress(current);store();open(Math.max(0,work.findIndex(x=>x.t===t)))};
+$('zero').onclick=()=>edit(p=>{const j=$('joint').value;p.turn[j]=j==='Staff'?[90,0,0]:[0,0,0]});
+$('mirror').onclick=()=>{const j=$('joint').value,o=j.endsWith('.R')?j.replace('.R','.L'):j.endsWith('.L')?j.replace('.L','.R'):null;if(!o)return say('Choose an arm or leg joint first');edit(p=>{const [x,y,z]=p.turn[j];p.turn[o]=[x,-y,-z]});say('Copied')};
+$('at').oninput=()=>$('atv').textContent=(+$('at').value).toFixed(2)+' s';
+$('save').onclick=()=>{if(!mixer)return;if(!work)correct();const t=+$('at').value,i=work.findIndex(x=>Math.abs(x.t-t)<.01);if(i>=0)return say('There is a key here already: choose another time');past.push([current,copy(work)]);const x=current==='mine'?{...copy(pose),t}:slim(current,full(current,{t}));work.push(x);work.sort((a,b)=>a.t-b.t);store();open(work.indexOf(x));say('Key added')};
+$('drop').onclick=()=>{if(!work||work.length<2)return say('The last key stays');const i=work.findIndex(x=>x.t===pose.t);past.push([current,copy(work)]);work.splice(i,1);store();open(Math.max(0,i-1));say('Key removed')};
+$('back').onclick=()=>{if(!mixer)return;if(current==='mine')return say('Pick a pose in the list first');if(!poses[current]?.keys)return say('Nothing changed here');past.push([current,copy(work||fresh(current))]);delete poses[current].keys;prune(current);keep();work=fresh(current);open(0);say('Back to our version: Undo brings yours back')};
+$('new').onclick=()=>{if(!mixer)return;const p=pose&&editing?copy(pose):{...read((poses[current]?.keys&&current!=='mine'?maker_of(current):t=>current==='mine'?null:plain(current,t))(act.time)||{hips:bone.Hips.position,staff:bone.Staff.position,q:Object.fromEntries(JOINTS.map(([j])=>[key(j),bone[j].quaternion]))})};
+if(poses.mine)past.push(['mine',copy(poses.mine.keys)]);p.t=0;poses.mine={keys:[p]};current='mine';work=poses.mine.keys.map(copy);dress('mine');store();open(0);say('First key set: choose a time and add the next')};
+$('keys').onclick=e=>{const i=e.target.dataset.k;if(i)open(+i)};
+$('run').onclick=()=>{if(!mixer)return;if(current==='mine'&&work.length<2)return say('Add a second key first');start(current);maker();go(true)};
+function maker(){if(!mixer)return;if(!editing)work=fresh(current);$('who').textContent=(current==='mine'?'':'Correct: ')+title(current);$('at').max=current==='mine'?3:clips[current].duration.toFixed(2);
+$('help').textContent=current==='mine'?'Your own animation: bend the joints, choose a time, add a key. It plays from key to key.':'Choose a key, bend a joint: only that moment changes, and it blends into the keys beside it. The rest stays as we made it.';
+$('keys').innerHTML=work.map((x,i)=>`<button data-k="${i}" aria-pressed="${editing&&x.t===pose?.t}">${blank(x)||current==='mine'?'':'✎ '}${x.t.toFixed(2)} s</button>`).join('');dials()}
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{if(!$('text').value)return say('Nothing to copy yet');try{await navigator.clipboard.writeText($('text').value);say('Review copied: paste it to Claude')}catch{tab('make');$('text').select();say('Press Ctrl+C to copy')}});
+const nums=(a,n=3)=>Array.isArray(a)&&a.length===n&&a.every(Number.isFinite);
+function good(m){if(m&&Array.isArray(m.keys)&&!m.poses)m={poses:{mine:{keys:m.keys}}};if(!m||typeof m.poses!=='object'||!m.poses)return null;const out={};for(const k in m.poses){const p=m.poses[k],o={};if(k!=='mine'&&!clips[k])return null;if(p.ok)o.ok=true;if(typeof p.note==='string'&&p.note)o.note=p.note.slice(0,300);
+if(p.keys){if(!Array.isArray(p.keys)||!p.keys.length||!p.keys.every(x=>Number.isFinite(x.t)&&(!x.hips||nums(x.hips))&&(!x.staff||nums(x.staff))&&Object.entries(x.turn||{}).every(([j,a])=>bone[j]&&nums(a))&&(k!=='mine'||x.hips&&JOINTS.every(([j])=>x.turn?.[j]))))return null;o.keys=p.keys.map(copy).sort((a,b)=>a.t-b.t);if(k==='mine')for(const x of o.keys)x.staff??=held.toArray()}else if(k==='mine')continue;out[k]=o}return out}
+$('load').onclick=()=>{let m;try{m=good(JSON.parse($('text').value))}catch{}if(!m)return say('This text is not a review from this page');poses=m;keep();if(current==='mine'&&!poses.mine)current='Walk_Staff';work=null;start(current);maker();go(false);say('Loaded')};
+function keep(){try{localStorage.setItem('shaman-motion',JSON.stringify({poses}))}catch{}}
+function marks(){const on=$('bones').checked||editing;for(const s of spots){s.visible=on;s.material.color.set(editing&&s.userData.j===$('joint').value?'#3ce0d0':'#fff6e0')}if(root?.lines)root.lines.visible=on}
+function tools(){const M=(c,g,e)=>{const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c,roughness:.8,emissive:e||'#000'}));m.castShadow=!e;m.layers.enable(1);return m},G=(n,...p)=>{const g=new THREE.Group();g.add(...p);g.visible=false;props[n]=g;bone.Staff.add(g)},cyl=(a,b,h)=>new THREE.CylinderGeometry(a,b,h,10),at=(m,x,y,z)=>(m.position.set(x,y,z),m);
+G('axe',at(M('#3f2412',cyl(.009,.009,.34)),0,.06,0),at(M('#55565a',new THREE.BoxGeometry(.018,.06,.1)),0,.2,.035));
+G('log',M('#4a2a14',cyl(.036,.036,.34)),at(M('#8a5c30',cyl(.032,.032,.342)),0,0,0));
+G('book',at(M('#5c2412',new THREE.BoxGeometry(.13,.15,.012)),.04,.04,.0),at(M('#a8956c',new THREE.BoxGeometry(.12,.14,.02)),.04,.04,-.008));
+G('torch',at(M('#3f2412',cyl(.009,.008,.26)),0,.07,0),at(M('#c2500a',new THREE.SphereGeometry(.032,10,8),'#c23c00'),0,.22,0));
+G('fire',at(M('#c2500a',new THREE.SphereGeometry(.045,12,10),'#c23c00'),0,.02,0));
+const w=new THREE.Mesh(new THREE.CylinderGeometry(.62,.62,.44,48),new THREE.MeshStandardMaterial({color:'#0f4a66',transparent:true,opacity:.9,roughness:.6}));w.position.y=.22;w.layers.enable(1);w.visible=false;scene.add(w);props.water=w}
+const ray=new THREE.Raycaster();let down=[0,0];$('view').addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+$('view').addEventListener('click',e=>{if(Math.hypot(e.clientX-down[0],e.clientY-down[1])>6||!spots.some(s=>s.visible))return;const b=$('view').getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),cam);const h=ray.intersectObjects(spots)[0];if(h){$('joint').value=h.object.userData.j;dials();marks()}});
+function fit(){const b=$('stage').getBoundingClientRect();pen.setPixelRatio(Math.min(devicePixelRatio,2));pen.setSize(b.width,b.height,false);cam.aspect=b.width/b.height;cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(fit);ro.observe($('stage'));fit();look('Three-quarter');
+const clock=new THREE.Clock();
+function draw(){const dt=Math.min(clock.getDelta(),.1)*$('speed').value;
+if(mixer&&act&&!editing){if(playing){mixer.update(dt);const p=clips[current]?.speed;if(p)for(const s of stones){s.position.z-=p*dt;if(s.position.z<-3.5)s.position.z+=7}}$('time').value=act.time}
+if(props.fire&&current==='Throw')props.fire.visible=(editing?pose.t:act.time)<.5;
+orbit.update();pen.render(scene,cam);if(mixer)small();requestAnimationFrame(draw)}
+draw();
+async function bring(){window.createImageBitmap=undefined;const r=await fetch('shaman.glb');if(!r.ok)throw Error(r.status);const all=2714920,bits=[],rd=r.body.getReader();let n=0;for(;;){const{done,value}=await rd.read();if(done)break;bits.push(value);n+=value.length;$('got').textContent=Math.min(99,Math.round(n/all*100))+'%'}
+const buf=await new Blob(bits).arrayBuffer();new THREE.GLTFLoader().parse(buf,'',g=>{root=g.scene;scene.add(root);
+root.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;o.frustumCulled=false;o.layers.enable(1)}});
+for(const [k] of JOINTS)bone[k]=root.getObjectByName(key(k));staffMesh=bone.Staff.isMesh?bone.Staff:bone.Staff.children.find(o=>o.isMesh);
+for(const [k] of JOINTS){const s=new THREE.Mesh(new THREE.SphereGeometry(k.startsWith('Fingers')?.007:.011,12,8),new THREE.MeshBasicMaterial({depthTest:false,transparent:true}));s.renderOrder=9;s.userData.j=k;bone[k].add(s);spots.push(s)}
+root.lines=new THREE.SkeletonHelper(bone.Hips);root.lines.material.linewidth=2;scene.add(root.lines);
+g.parser.json.animations.forEach((a,i)=>clips[a.name]=Object.assign(g.animations[i],a.extras));held=bone.Staff.position.clone();tools();root.traverse(o=>{if(o.isMesh&&o.geometry.attributes.uv&&!spots.includes(o)&&!Object.values(props).some(p=>p.children.includes(o)))skins.push([o,o.material])});
+mixer=new THREE.AnimationMixer(root);poses=good(saved)||{};if(!poses[current]&&!clips[current])current='Walk_Staff';start(current);maker();$('wait').hidden=true;$('wait').style.display='none';window.stage={start,go,look,shot:()=>{orbit.update();pen.render(scene,cam);return $('view').toDataURL('image/jpeg')},act:()=>act,mixer,bone,correct,poses:()=>poses,length:k=>made(k).duration,see:(k,t)=>{start(k,t);go(false)}}},e=>{throw e})}
+let saved;const boot=d=>{saved=d?.poses?d:null;if(!saved)try{saved=JSON.parse(localStorage.getItem('shaman-motion'))}catch{}bring().catch(e=>$('wait').textContent='The model did not load ('+e.message+'). Reload the page to try again.')};
+window.claude?.hot?.snapshot?.(()=>({poses}));window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>

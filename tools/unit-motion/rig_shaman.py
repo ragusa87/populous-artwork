@@ -1,28 +1,21 @@
-"""Rig Universe A's Shaman and her staff: python3 rig_shaman.py <shaman.glb> <staff.glb> <witch.gltf> <out.glb>
+"""Rig Universe A's Shaman and her staff: python3 rig_shaman.py <shaman.glb> <staff.glb> <witch.gltf> <out.glb> [<review.json>]
 
 witch.gltf is one of the game's CC0 characters (Quaternius): its 17 clips are moved onto our skeleton.
+review.json is the text copied from the motion page (universe-a/motion): its corrections are applied.
 """
 import io
+import json
 import sys
+from pathlib import Path
 
 import numpy as np
 from PIL import Image
 
+import unit_poses as poses
 import unit_rig as rig
+from unit_poses import BODY, GRIP, JOINTS, STAFF_HOLD, STAFF_SIZE, grip, grounded, hold
 
-FPS = 24
-JOINTS = {"Hips": (None, (0, .47, 0)), "Spine": ("Hips", (0, .52, 0)), "Chest": ("Spine", (0, .585, 0)),
-          "Neck": ("Chest", (0, .675, 0)), "Head": ("Neck", (0, .715, 0))}
-for side, x in (("L", 1), ("R", -1)):
-    JOINTS.update({
-        f"UpperArm.{side}": ("Chest", (.068*x, .648, -.004)), f"LowerArm.{side}": (f"UpperArm.{side}", (.148*x, .646, -.008)),
-        f"Hand.{side}": (f"LowerArm.{side}", (.222*x, .643, .002)), f"Fingers.{side}": (f"Hand.{side}", (.256*x, .641, .012)),
-        f"UpperLeg.{side}": ("Hips", (.047*x, .45, .008)), f"LowerLeg.{side}": (f"UpperLeg.{side}", (.05*x, .225, .004)),
-        f"Foot.{side}": (f"LowerLeg.{side}", (.052*x, .05, -.012))})
-GRIP = np.array([-.246, .622, .01])
-JOINTS["Staff"] = ("Hand.R", GRIP)
-BODY = rig.Skeleton(JOINTS)
-
+FPS = poses.FPS
 SAME = {"Hips": "Body", "Spine": "Abdomen", "Chest": "Torso", "Neck": "Neck", "Head": "Head"}
 LIMBS = {}
 for side in "LR":
@@ -39,9 +32,7 @@ LEGS = {9, 10, 11, 12, 18, 34, 36, 37}
 HAIR = {0, 1, 19, 44}
 HEAD = {5, 16, 17, 20, 23, 24, 25, 28, 29, 30, 31, 39, 40, 41, 42, 43, 53, 54, 57, 59, 61, 64, 66, 67}
 
-STAFF_SIZE, STAFF_HOLD = 1.02, .56
 CALM = .72
-SOLES = {"Foot": .05, "LowerLeg": .035, "Hips": .075, "Head": .09, "Chest": .07, "Hand": .015, "LowerArm": .02}
 
 
 def weights(part, points):
@@ -114,95 +105,6 @@ def atlas(pictures, width=2048, height=1024):
     return sheet, spots
 
 
-def grounded(pose, height, off=0):
-    """The hips' place that puts the lowest point of the body `off` above the ground."""
-    at = BODY.place(pose, (0, height, 0))
-    low = min(p[1] - SOLES[n.split(".")[0]] for n, p in at.items() if n.split(".")[0] in SOLES)
-    toes = min((at[f"Foot.{s}"] + pose[f"Foot.{s}"] @ np.array([0, -.045, .08]))[1] for s in "LR")
-    return np.array([0, height - min(low, toes) + off, 0])
-
-
-def grip(pose):
-    for s, x in (("L", 1), ("R", -1)):
-        pose[f"Fingers.{s}"] = pose[f"Hand.{s}"] @ rig.turn((0, 0, 1), -x * (95 if s == "R" else 15))
-    pose["Staff"] = pose["Hand.R"] @ rig.turn((1, 0, 0), 90)
-
-
-def hold(pose, root, at, up=(0, 1, 0), elbow=(-.6, -.6, -.6)):
-    """Put the staff's grip at a place, the staff along `up`, the right arm following."""
-    up = rig.unit(up)
-    shoulder = BODY.place(pose, root)["UpperArm.R"]
-    ahead = rig.unit((at - shoulder) - up * ((at - shoulder) @ up))
-    hand = rig.frame(ahead, up) @ rig.frame((-1, 0, 0), (0, 0, 1)).T
-    BODY.reach(pose, root, ("UpperArm.R", "LowerArm.R", "Hand.R"), at - hand @ (GRIP - BODY.rest["Hand.R"]), np.array(elbow))
-    pose["Hand.R"] = hand
-    grip(pose)
-
-
-def touch(pose, root, at, palm, elbow=(.6, -.6, -.6)):
-    """Bring the left hand to a place."""
-    BODY.reach(pose, root, ("UpperArm.L", "LowerArm.L", "Hand.L"), np.array(at), np.array(elbow))
-    pose["Hand.L"] = pose["LowerArm.L"] @ rig.turn((0, 0, 1), palm)
-    grip(pose)
-
-
-def stand(pose, root, feet, pitch=(0, 0)):
-    """Bend the legs so that the ankles are at `feet` (left, right)."""
-    for s, foot, p in zip("LR", feet, pitch):
-        BODY.reach(pose, root, (f"UpperLeg.{s}", f"LowerLeg.{s}", f"Foot.{s}"), np.array(foot), np.array([.15 if s == "L" else -.15, 0, 1]))
-        pose[f"Foot.{s}"] = rig.turn((1, 0, 0), p)
-
-
-def lean(hips=0, chest=0, head=0, twist=0):
-    pose = {n: np.eye(3) for n in BODY.names}
-    pose["Hips"] = rig.turn((1, 0, 0), hips)
-    pose["Spine"] = rig.turn((1, 0, 0), hips + chest / 2) @ rig.turn((0, 1, 0), twist / 2)
-    pose["Chest"] = rig.turn((1, 0, 0), hips + chest) @ rig.turn((0, 1, 0), twist)
-    pose["Neck"] = rig.turn((1, 0, 0), hips + chest + head / 2) @ rig.turn((0, 1, 0), twist / 2)
-    pose["Head"] = rig.turn((1, 0, 0), hips + chest + head)
-    return pose
-
-
-def keyed(keys, t):
-    """Values between keys {time: [numbers]}, easing in and out."""
-    times = sorted(keys)
-    k = int(np.clip(np.searchsorted(times, t) - 1, 0, len(times) - 2))
-    f = float(rig.smooth(times[k], times[k + 1], t))
-    return np.array(keys[times[k]], float) * (1 - f) + np.array(keys[times[k + 1]], float) * f
-
-
-FEET = [(.055, .05, .0), (-.055, .05, -.01)]
-
-
-def pray(t):
-    breath = np.sin(t * np.pi) * .5 + .5
-    pose, root = lean(6, 12 + 3*breath, 24 + 4*breath), np.array([0, .285, 0])
-    stand(pose, root, [(.06, .05, .15), (-.055, .05, -.15)], (0, 75))
-    hold(pose, root, np.array([-.09, .43, .16]))
-    touch(pose, root, (.02, .40, .165), 0)
-    return pose, root
-
-
-def cast(t):
-    #      time  hips   jump  lean head  staff x, y, z      up x, y, z     left hand x, y, z
-    keys = {0:   [.462, 0,    0,  0,    -.15, .55, .09,     0, 1, .05,     .13, .47, .04],
-            .28: [.385, 0,    14, 6,    -.13, .47, .12,     .1, 1, .25,    .10, .46, .13],
-            .55: [.470, .13,  -9, -16,  -.12, .97, .05,     .1, 1, -.35,   .13, .97, .05],
-            .72: [.470, .09,  -6, -12,  -.12, .95, .08,     .1, 1, -.15,   .13, .95, .08],
-            .92: [.400, 0,    16, -6,   -.09, .56, .17,     .05, .55, .9,  .09, .60, .17],
-            1.05: [.410, 0,   14, -4,   -.09, .56, .17,     .05, .6, .85,  .09, .60, .17],
-            1.3: [.462, 0,    0,  0,    -.15, .55, .09,     0, 1, .05,     .13, .47, .04]}
-    v = keyed(keys, t)
-    drop = v[0] - .47
-    pose, root = lean(v[2] / 3, v[2], v[3]), np.array([0, v[0] + v[1], 0])
-    toes = 45 * min(v[1] / .1, 1)
-    stand(pose, root, [np.add(f, (0, v[1] * 1.0 + .02 * (toes > 0), 0)) for f in FEET], (toes, toes))
-    up = np.array([0, drop + v[1] if v[5] < .8 else 0, 0])
-    hold(pose, root, v[4:7] + up * .5, v[7:10])
-    touch(pose, root, v[10:13] + up * .5, 0)
-    return pose, root
-
-
 def calmer(pose, amount):
     """The same pose, closer to the T-pose for all but the arms."""
     local = BODY.local(pose)
@@ -218,7 +120,7 @@ def calmer(pose, amount):
 
 def ground_speed(frames):
     """How fast the ground passes under the feet that are down."""
-    places = [BODY.place(pose, root) for _, pose, root in frames]
+    places = [BODY.place(pose, root) for _, pose, root, _ in frames]
     step = frames[1][0] - frames[0][0]
     down = []
     for s in "LR":
@@ -244,7 +146,7 @@ def staff_walk(pose, root, t, length, speed):
 
 
 def clips(theirs):
-    """Every clip: name, where it comes from, and its poses."""
+    """Every clip: name, where it comes from, and its frames (time, pose, hips' place, staff's place in the hand)."""
     scale = BODY.rest["Hips"][1] / 1.01
     for name in theirs.names:
         tracks, length = theirs.tracks(name), theirs.length(name)
@@ -254,24 +156,30 @@ def clips(theirs):
             off = max(0, min(now[f"Foot.{s}"][1, 3] for s in "LR") - .1) * scale * .5 if name == "Jump" else 0
             grip(pose)
             root = grounded(pose, .47, off)
-            frames.append((t, pose, root + [now["Body"][0, 3] * scale, 0, (now["Body"][2, 3] - .02) * scale]))
+            frames.append((t, pose, root + [now["Body"][0, 3] * scale, 0, (now["Body"][2, 3] - .02) * scale], None))
         yield name, "Quaternius, CC0", frames
         if name == "Walk":
-            calm = [(t, calmer(pose, CALM)) for t, pose, _ in frames]
-            frames = [(t, pose, grounded(pose, .47)) for t, pose in calm]
+            calm = [(t, calmer(pose, CALM)) for t, pose, *_ in frames]
+            frames = [(t, pose, grounded(pose, .47), None) for t, pose in calm]
             speed = ground_speed(frames)
         if name in ("Walk", "Idle"):
             ours = []
-            for t, pose, root in frames:
+            for t, pose, root, _ in frames:
                 pose = dict(pose)
                 if name == "Walk":
                     staff_walk(pose, root, t, length, speed)
                 else:
                     hold(pose, root, np.array([-.155, STAFF_HOLD * STAFF_SIZE, .085]))
-                ours.append((t, pose, root))
+                ours.append((t, pose, root, None))
             yield f"{name}_Staff", "body from Quaternius, CC0; arm and staff ours", ours
-    for name, make, length in (("Cast_Staff", cast, 1.3), ("Pray_Staff", pray, 2)):
-        yield name, "ours", [(t, *make(t)) for t in np.linspace(0, length, round(length * FPS) + 1)]
+            yield f"Carry_{name}", "body from Quaternius, CC0; arms ours", [(t, *poses.carry(p, r)) for t, p, r, _ in frames]
+        if name == "Run":
+            yield "Panic", "body from Quaternius, CC0; arms ours", [(t, *poses.flail(p, r, t, length)) for t, p, r, _ in frames]
+    for name, make, length in (("Cast_Staff", poses.cast, 1.3), ("Pray_Staff", poses.pray, 2)):
+        yield name, "ours", [(t, *make(t), None) for t in np.linspace(0, length, round(length * FPS) + 1)]
+    yield "Pedal_Staff", "ours", [(t, *poses.seated(t)) for t in np.linspace(0, .4, 11)]
+    for name, (keys, how) in poses.MOTIONS.items():
+        yield name, "ours", poses.act(keys, **how)
 
 
 def picture(w, image):
@@ -296,7 +204,8 @@ def mesh(w, name, points, normals, uvs, triangles, material, skin=None):
                                                           "material": material}]})
 
 
-def main(shaman, staff, witch, out):
+def main(shaman, staff, witch, out, review=None):
+    review = json.loads(Path(review).read_text())["poses"] if review else {}
     w = rig.Writer()
     body = list(parts(rig.Glb(shaman)))
     sheet, spots = atlas([p[5] for p in body])
@@ -330,16 +239,23 @@ def main(shaman, staff, witch, out):
                         "inverseBindMatrices": w.array(binds.transpose(0, 2, 1).reshape(-1, 16), "<f4", "MAT4")})
     w.doc["scenes"][0]["nodes"] = [0, w.add("nodes", {"name": "Shaman", "mesh": person, "skin": s})]
     for name, origin, frames in clips(rig.Clips(rig.Glb(witch))):
+        frames = poses.corrected(frames, review.get(name, {}).get("keys"), name in poses.LOOPS)
         times = w.array([f[0] for f in frames], "<f4", "SCALAR", bounds=True)
-        clip = {"name": name, "extras": {"origin": origin, "speed": round(ground_speed(frames), 3) if name.startswith(("Walk", "Run")) else 0}, "samplers": [], "channels": []}
+        extras = {"origin": origin, "speed": round(ground_speed(frames), 3) if name.startswith(("Walk", "Run", "Carry_Walk", "Panic")) else 0}
+        if name in poses.LIST:
+            extras.update(zip(("title", "game", "who", "what", "once", "look"), poses.LIST[name]))
+            extras.update(keys=poses.key_times(name, frames), loop=name in poses.LOOPS)
+        clip = {"name": name, "extras": extras, "samplers": [], "channels": []}
 
         def track(joint, path, values, shape):
             clip["samplers"].append({"input": times, "output": w.array(values, "<f4", shape)})
             clip["channels"].append({"sampler": len(clip["samplers"]) - 1, "target": {"node": names.index(joint), "path": path}})
 
         track("Hips", "translation", [f[2] for f in frames], "VEC3")
+        if any(f[3] is not None for f in frames):
+            track("Staff", "translation", [GRIP - BODY.rest["Hand.R"] if f[3] is None else f[3] for f in frames], "VEC3")
         turns = {n: [] for n in names}
-        for _, pose, _ in frames:
+        for _, pose, *_ in frames:
             for n, m in BODY.local(pose).items():
                 q = rig.to_quaternion(m)
                 turns[n].append(-q if turns[n] and turns[n][-1] @ q < 0 else q)
