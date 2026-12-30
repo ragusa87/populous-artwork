@@ -42,7 +42,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `shoved` | pushed away by a challenger | adapt | `Hit_Knockback`* (UAL2), or a stronger `reel` |
 | `hack` | an attacker smashing an enemy building, blow after blow | ready | `strike`, looped, slower and heavier |
 | `throw` | fire warrior throwing fire, bare hands | ready | `Throw` (KayKit) |
-| `taunt_hide` | combat transition before the fight: the knees bend a little to firm up the guard; feet still, eyes never hidden | by hand | |
+| `taunt_hide` | combat transition before the fight: the knees bend a little, once, to firm up the guard (no loop); feet still, eyes never hidden | by hand | |
 | `taunt_wave` | combat transition before the fight: switches feet and back, on guard; not a wave | by hand | |
 | `taunt_punch` | taunt at a charging attacker, crouching then punching | adapt | `Crouching` (KayKit) + `Punch_Jab` (UAL1) |
 

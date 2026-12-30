@@ -39,9 +39,9 @@ A kept duel also keeps its attack and its reaction. `Hit in the face` was droppe
 **Dropped duels:** Haymaker with Duck under; Rising uppercut with Knocked onto the backside; Push kick to the belly with Catch the foot and twist; Roundhouse with Duck under; Low shin kick with Short recoil; Straight kick with Knocked onto the backside; Roundhouse with Spun by a blow to the jaw
 (both moves stay kept on their own).
 
-**Still open:** only `taunt_hide`. The owner reads it and `taunt_wave` as combat transitions: from the guard, through one move,
-back to the same guard, with no wave and no hidden eyes. `taunt_wave` is `Switching feet, then back`. `taunt_hide` is
-only a bend of the knees that firms up the guard; the light or the lower version is still to be chosen. The theatre plays a whole fight, in the order of [unit-poses.md](unit-poses.md) "When the
+**Before the fight:** the owner reads `taunt_hide` and `taunt_wave` as combat transitions: from the guard, through one move,
+back to the same guard, with no wave and no hidden eyes. `taunt_wave` is `Switching feet, then back`; `taunt_hide` is
+`Knees bend a little, firm on guard`. The three taunts play once, then hold the guard: they never loop. The theatre plays a whole fight, in the order of [unit-poses.md](unit-poses.md) "When the
 game plays each pose".
 The warrior has two attacks but no armed defence:
 no parry was kept or dropped.
@@ -155,8 +155,8 @@ order, so it needs no extra drawing.
 | `taunt_hide` | Stamping the front foot | ours |  | made | ours | dropped |
 | `taunt_hide` | Step back, then lean in | ours |  | made | ours | dropped |
 | `taunt_hide` | Coiling up, fist drawn back | ours |  | made | ours | dropped |
-| `taunt_hide` | Knees bend a little, firm on guard | ours |  | made | ours | open |
-| `taunt_hide` | Knees bend more, weight down | ours |  | made | ours | open |
+| `taunt_hide` | Knees bend a little, firm on guard | ours |  | made | ours | **kept** |
+| `taunt_hide` | Knees bend more, weight down | ours |  | made | ours | dropped |
 | `taunt_wave` | Switching feet, then back | ours |  | made | ours | **kept** |
 | `taunt_wave` | Rolling the shoulder, arm full circle | ours |  | made | ours | dropped |
 | `taunt_wave` | Sweeping the lead arm aside | ours |  | made | ours | dropped |

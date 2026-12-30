@@ -1,0 +1,3 @@
+// each taunt plays once: how often the hips go down (more than 2 cm) between getting up and the first blow
+require('./shot')(async g=>console.log(await g.evaluate(()=>{const o=__t.cards.find(o=>o.view&&o.view.toString().includes('this.cx')),out=[];o.make();let hi=0,lo=9,dn=false,n=0,tr=[];for(let i=0;i<24*4.6;i++){o.step(1/24);const s=o.s.state;if(!['up','taunt','idle'].includes(s))continue;const y=o.B.bones[0].getWorldPosition(new THREE.Vector3()).y;tr.push(s[0]+y.toFixed(3));if(s!=='taunt')continue;if(!dn){hi=Math.max(hi,y);if(y<hi-.02){dn=true;n++;lo=y}}else{lo=Math.min(lo,y);if(y>lo+.02){dn=false;hi=y}}}
+return 'bends: '+n+'\n'+tr.join(' ')})))
