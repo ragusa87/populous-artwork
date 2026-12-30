@@ -14,6 +14,10 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01 (3D model)</b></a><br>candidate; the medium hut by parts, Tripo3D (colours are ours)</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_building_hut_medium_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01, roof off</b></a><br>candidate; the same model, hollow inside</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_medium_v01.md"><b>a_building_hut_medium_v01</b></a><br>candidate; the medium hut with a plank door</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v01.png"><img src="concept/universes/universe-a/generated/images/a_building_hut_large_v01.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_building_hut_large_v01.md"><b>a_building_hut_large_v01</b></a><br>candidate; the large hut: a second floor on the medium hut</td>
 </tr>

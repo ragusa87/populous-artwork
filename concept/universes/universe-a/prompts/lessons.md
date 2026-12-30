@@ -43,6 +43,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 
 9. **3D makes up what the image hides** (buildings v01): Tripo put a second door on the unseen end of two halls. Show the
    front, side and back, and say the door is on the front only. White ghost trees come out as white trees: remove them.
+10. **Generate 3D by parts, reduce it ourselves** (medium hut): Tripo's parts mode gave a hollow hut with its roof, walls,
+   door and flag apart; its triangle remesh left holes, while Blender's reduction of the full model did not.
 
 ## Still open (to check on the next try)
 
