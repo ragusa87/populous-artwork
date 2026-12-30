@@ -49,7 +49,7 @@ the next, over the full fights (`tests/transitions.js`, 2026-12-30):
 | Change of pose | Typical | 1 in 10 is over |
 |---|---|---|
 | straight cut | 8.5 | 16.5 |
-| with transitions | 2.1 | 9.1 |
+| with transitions | 1.7 | 8.4 |
 
 - **Worth it:** one to three pictures between two poses, and feet that step instead of sliding (`tests/feet.js`). Feet near the
   ground moved 57 to 129 m a minute before, 15 to 39 now, and what is left is steps, falls and getting up: a foot meant to be

@@ -74,7 +74,7 @@ class Actor{
   else if(p==='ember'){this.g.add(me(sp(.035),FIRE,[0,.05,.42]),me(cy(.01,.012,.16),WOOD,[.03,.03,.42],[.2,0,1.2]),me(cy(.01,.012,.16),WOOD,[-.03,.03,.43],[-.3,0,1.8]))}return this}
  play(c,fade=.12,t=0){if(opt.trans==='off')fade=0;if(this.clip){this.from=this.q.map(q=>q.clone());this.fy=this.h.y;this.fade=this.fd=fade;
    /* keep the hips where they are: the travel of a clip becomes travel of the unit */
-   const a=sample(c,t,this.k),c0=Math.cos(this.g.rotation.y),s0=Math.sin(this.g.rotation.y),dx=this.h.x-a.h.x,dz=this.h.z-a.h.z;if(this.travel){this.g.position.x+=dx*c0+dz*s0;this.g.position.z+=-dx*s0+dz*c0}}
+   const a=sample(c,t,this.k),c0=Math.cos(this.g.rotation.y),s0=Math.sin(this.g.rotation.y),dx=this.h.x-a.h.x,dz=this.h.z-a.h.z;if(this.travel){const mx=dx*c0+dz*s0,mz=-dx*s0+dz*c0;this.g.position.x+=mx;this.g.position.z+=mz;if(this.px!=null){this.px+=mx;this.pz+=mz}}}
   this.clip=c;this.t=t;this.apply(0)}
  apply(dt){const c=this.clip;if(this.spd&&c.pose==='walk')dt*=this.spd/(pace(c)*this.k);this.t+=dt;const d=(c.T-1)/D.fps;let t=this.t;if(c.loop)t=((t%d)+d)%d;else t=Math.min(t,d);const s=sample(c,t,this.k);this.fade=Math.max(0,this.fade-dt);const u=this.from&&this.fd?1-this.fade/this.fd:1,e=u*u*(3-2*u);
   for(let i=0;i<17;i++){this.q[i].copy(s.q[i]);if(e<1)this.q[i].slerpQuaternions(this.from[i],s.q[i],e);this.bones[i].quaternion.copy(this.q[i])}
@@ -90,9 +90,9 @@ class Actor{
   const far=F.map((f,i)=>Math.hypot(aim[i].x+this.vx*lead-f.p.x,aim[i].z+this.vz*lead-f.p.z)),first=far[0]>=far[1]?[0,1]:[1,0];
   for(const i of first){const f=F[i],o=F[1-i],T=aim[i],low=on&&T.y-P.y<.14*K&&P.y<.02,cur=W(now[i].C);
    if(!low){if(f.m!==2){f.off.copy(f.p).sub(cur);f.m=2}f.off.multiplyScalar(Math.exp(-dt/.05));f.p.copy(cur).add(f.off);continue}
-   if(f.m===2){f.off.multiplyScalar(Math.exp(-dt/.05));if(this.e>.9&&f.off.length()<.05||walk){f.m=0;f.p.copy(cur).add(f.off)}else{f.m=1;f.t=.35;f.a=f.p.clone()}}
-   if(f.m===0&&far[i]>lim&&(o.m!==1||o.t>.6||far[i]>.42)){f.m=1;f.t=0;f.a=f.p.clone()}
-   if(f.m===1){f.t=Math.min(1,f.t+dt/STEP);const u=f.t,k=u*u*(3-2*u),tx=T.x+this.vx*lead,tz=T.z+this.vz*lead,d=Math.hypot(tx-f.a.x,tz-f.a.z);f.p.set(f.a.x+(tx-f.a.x)*k,f.a.y+(T.y-f.a.y)*k+Math.sin(Math.PI*u)*Math.min(.09,.035+d*.16),f.a.z+(tz-f.a.z)*k);if(u>=1)f.m=0}
+   if(f.m===2){f.off.multiplyScalar(Math.exp(-dt/.05));if(this.e>.9&&f.off.length()<.05||walk){f.m=0;f.p.copy(cur).add(f.off)}else if(far[i]<=lim&&f.p.y-T.y<.05)f.m=0;else if(f.p.y-T.y<.05||o.m!==1){f.m=1;f.t=0;f.a=f.p.clone()}else{f.off.copy(f.p).sub(cur);continue}}
+   if(f.m===0&&far[i]>lim&&(o.m!==1||o.t>.6||far[i]>.6)){f.m=1;f.t=0;f.a=f.p.clone()}
+   if(f.m===1){const tx=T.x+this.vx*lead,tz=T.z+this.vz*lead,d=Math.hypot(tx-f.a.x,tz-f.a.z);f.t=Math.min(1,f.t+dt/Math.min(.36,Math.max(STEP,d*.75)));const u=f.t,k=u*u*(3-2*u);f.p.set(f.a.x+(tx-f.a.x)*k,f.a.y+(T.y-f.a.y)*k+Math.sin(Math.PI*u)*Math.min(.09,.035+d*.16),f.a.z+(tz-f.a.z)*k);if(u>=1)f.m=0}
    else f.p.y+=(T.y-f.p.y)*Math.min(1,dt*18)}
   /* bend the legs to the feet; lower the hips a little when a leg is too short */
   const L=v=>{const x=v.x-P.x,z=v.z-P.z;return V(x*co-z*si,v.y-P.y,x*si+z*co)},G=F.map(f=>L(f.p));let drop=0;now.forEach((l,i)=>{const m=(l.A.distanceTo(l.B)+l.B.distanceTo(l.C))*.995,hz=Math.hypot(G[i].x-l.A.x,G[i].z-l.A.z),mx=G[i].y+Math.sqrt(Math.max(.01,m*m-hz*hz));drop=Math.max(drop,l.A.y-mx)});drop=Math.min(drop,.14);this.dr=(this.dr||0)+(drop-(this.dr||0))*(dt?Math.min(1,dt*16):1);this.bones[0].position.y-=this.dr;
