@@ -10,12 +10,24 @@ distances from the middle, so that bracelets and hands keep their shape; parts, 
 own units; joints are given before lengthening.
 under (what clothes hide, so that no hole and no skin shows when the unit moves): a list of
   {parts, tuck: how far the lower edge goes down inside the clothes, edge: height of that edge band}  and
-  {parts, thin: thickness left (0.7), from, to: the heights between which the limb gets thinner}."""
+  {parts, out: how far the part moves outwards}  and
+  {parts, thin: thickness left (0.7), from, to: the heights between which the limb gets thinner}.
+skin: a list of {parts, colour: the skin's red, green, blue, even: 0 to 1, beyond: only farther than this from the middle}: takes
+blue spots and, with even, painted shadows out of bare skin.
+lining: {colour, tubes}: skin inside the clothes where the model has none (belly, thighs). A tube: like, the heights whose outline it
+copies (part: of that part only); from, to, size: its heights and its size at each ring; end: the point it leans to; bind.
+cut: a list of {parts, from, to}: takes away the triangles of a part inside a box, for loose bits.
+skirt: {top, full, split}: heights in metres where it leaves the hips and where it follows the legs fully; width of the middle that
+follows both.
+sleeve: {parts, from, to}: arms whose open end hides in a vest; before "from" (distance from the middle) they follow the chest."""
 import sys,json,base64,io,re
 import numpy as np
 from PIL import Image,ImageDraw
 from rig import J,I,PAR,REST
 cmd,lf,uf=sys.argv[1:4]; D=json.load(open(lf)); parts=[{**m,**{k:np.array(m[k],float).reshape(-1,c) for k,c in(('p',3),('n',3),('u',2))},'i':np.array(m['i']).reshape(-1,3)} for m in D['parts'] if m['i']]
+for q in (json.load(open(uf)).get('cut',[]) if cmd!='guess' else []):
+    for m in parts:
+        if re.fullmatch(q['parts'],m['name']): c=m['p'][m['i']].mean(1); m['i']=m['i'][~((c>q['from'])&(c<q['to'])).all(1)]
 A=np.concatenate([m['p'] for m in parts]); lo,hi=A.min(0),A.max(0)
 if cmd=='guess':
     mid=(lo[0]+hi[0])/2; span=(hi[0]-lo[0])/2; x=np.abs(A[:,0]-mid)/span; arm=np.median(A[(x>.55)&(x<.8),1]); k=(arm-lo[1])/1.21 # the arms of a T-pose give the scale: hats and feathers do not count
@@ -37,7 +49,8 @@ for q in U.get('under',[]):
     for m in parts:
         if not re.fullmatch(q['parts'],m['name']): continue
         P=m['p']
-        if 'tuck' in q:
+        if 'out' in q: P+=m['n']*q['out']
+        elif 'tuck' in q:
             c=P.mean(0); a=np.arctan2(P[:,2]-c[2],P[:,0]-c[0]); b=((a+np.pi)/(2*np.pi)*24).astype(int)%24; low=np.array([P[b==i,1].min() if (b==i).any() else 9e9 for i in range(24)])[b]; w=np.clip(1-(P[:,1]-low)/q['edge'],0,1)
             P[:,1]-=w*q['tuck']; P[:,[0,2]]+=(c[[0,2]]-P[:,[0,2]])*w[:,None]*.06
         else:
@@ -65,28 +78,59 @@ if cmd=='picture':
         for z,m in enumerate(parts): d.text(f(m['p'].mean(0)),re.sub(r'.*?(\d+)$',r'\1',m['name']),fill='black',stroke_width=2,stroke_fill='white')
     im.save(sys.argv[4].replace('.png','_parts.png')); print('drawn'); sys.exit()
 from bodies import weights,TIP,BR
+for z,q in enumerate(U.get('lining',{}).get('tubes',[])): # skin inside the clothes, where the model has none
+    n=24; V=A if 'part' not in q else np.concatenate([m['p'] for m in parts if m['name']==q['part']]); V=V[(V[:,1]>q['like'][0])&(V[:,1]<q['like'][1])]; V=V[np.abs(V[:,0])<.16]; c=(V.min(0)+V.max(0))/2; end=np.array(q.get('end',[c[0],0,c[2]]),float)
+    b=((np.arctan2(V[:,2]-c[2],V[:,0]-c[0])+np.pi)/(2*np.pi)*n).astype(int)%n; d=np.hypot(V[:,0]-c[0],V[:,2]-c[2]); e=np.full(n,np.nan)
+    for i in range(n):
+        k=np.minimum((b-i)%n,(i-b)%n)<2
+        if k.any(): e[i]=np.median(np.sort(d[k])[-4:])
+    k=np.isfinite(e); e=np.interp(np.arange(n),np.arange(n)[k],e[k],period=n); e=np.mean([np.roll(e,k) for k in(-1,0,1)],0); t=(np.arange(n)+.5)/n*2*np.pi-np.pi; o=np.stack([np.cos(t),0*t,np.sin(t)],1); r=len(q['size']); p=[]
+    for h,f in zip(np.linspace(q['from'],q['to'],r),q['size']):
+        g=np.clip((h-c[1])/(end[1]-c[1]),0,1) if end[1] else 0; p.append(o*e[:,None]*f+[c[0]+(end[0]-c[0])*g,h,c[2]+(end[2]-c[2])*g])
+    T=[]
+    for k in range(r-1):
+        for i in range(n): j=(i+1)%n; T+=[[k*n+i,k*n+n+i,k*n+j],[k*n+j,k*n+n+i,k*n+n+j]]
+    parts.append(dict(name=f'lining{z}',mat='lining',p=np.concatenate(p),n=np.tile(o,(r,1)),u=np.full((r*n,2),.5),i=np.array(T))); U['bind']={**U.get('bind',{}),f'lining{z}':q['bind']}
 foot=lo[1]; S=U['height']/(U['top']-foot); org=np.array([R0[0,0],foot,R0[0,2]]); rest=(R0-org)*S; k=U['height']/1.64
 for x in(TIP,BR): # limbs as thick as the body is tall
     for a in x: x[a]=tuple(np.array(x[a])*k) if isinstance(x[a],tuple) else x[a]*k
 imgs=D['images']; area={}
 for m in parts: # one texture sheet: a picture gets a place as large as what it covers
     t=m['p'][m['i']]*S; area[m.get('img')]=area.get(m.get('img'),0)+np.linalg.norm(np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]),axis=1).sum()/2
-area.pop(None,None); tot=sum(area.values()) or 1; z={i:min(1024 if len(area)<5 else 512,max(64,2**int(np.round(np.log2(1500*np.sqrt(a/tot)))))) for i,a in area.items()}; cell={}; x=y=h=0
+area.pop(None,0); tot=sum(area.values()) or 1; z={i:min(1024 if len(area)<5 else 512,max(64,2**int(np.round(np.log2(1500*np.sqrt(a/tot)))))) for i,a in area.items()}; cell={}; x=y=h=0
 for i in sorted(z,key=lambda i:-z[i]):
     if x+z[i]>2048: x=0; y+=h; h=0
     cell[i]=(x,y,z[i]); x+=z[i]; h=max(h,z[i])
-at=Image.new('RGB',(2048,max(64,-(-(y+h)//64)*64)),'#a08060')
-def filled(im): # the empty, black places of a picture take the nearest colour: no black specks at the seams
+if x>1980: y+=h; h=64
+at=Image.new('RGB',(2048,max(64,-(-(y+h)//64)*64)),tuple(U['lining']['colour']) if 'lining' in U else '#a08060'); cell[None]=(2030,-(-(y+h)//64)*64-18,8)
+def paint(m,c): # a part's picture at its size on the sheet; what Tripo left black takes the nearest colour on the body itself
     from scipy import ndimage as nd
-    a=np.asarray(im); k=nd.binary_opening(a.max(2)<14,iterations=2); lab,n=nd.label(k)
-    if not n: return im
-    big=np.bincount(lab.ravel()); big[0]=0; k=nd.binary_dilation((big>k.size*.0008)[lab],iterations=2)
-    if k.all() or not k.any(): return im
-    return Image.fromarray(a[tuple(nd.distance_transform_edt(k,return_distances=False,return_indices=True))])
-for i,(x,y,c) in cell.items(): at.paste(filled(Image.open(io.BytesIO(base64.b64decode(imgs[i]['data']))).convert('RGB')).resize((c,c),Image.LANCZOS),(x,y))
+    from scipy.spatial import cKDTree
+    a=np.asarray(Image.open(io.BytesIO(base64.b64decode(imgs[m['img']]['data']))).convert('RGB').resize((c,c),Image.LANCZOS)).astype(float)
+    pos=np.zeros((c,c,3)); cov=np.zeros((c,c),bool); uv=np.clip(m['u'],.002,.998)*c-.5
+    for t in m['i']: # where on the body each point of the picture lies
+        q=uv[t]; x0,y0=np.maximum(np.floor(q.min(0)).astype(int)-1,0); x1,y1=np.minimum(np.ceil(q.max(0)).astype(int)+2,c); gx,gy=np.meshgrid(np.arange(x0,x1),np.arange(y0,y1)); M=np.array([q[1]-q[0],q[2]-q[0]]).T; det=np.linalg.det(M)
+        if abs(det)<1e-9: continue
+        w=np.stack([gx-q[0,0],gy-q[0,1]],-1)@np.linalg.inv(M).T; w=np.concatenate([1-w.sum(-1,keepdims=True),w],-1); k=w.min(-1)>-.02; pos[gy[k],gx[k]]=(w@m['p'][t])[k]; cov[gy[k],gx[k]]=True
+    lab,n=nd.label(a.max(2)<26); big=np.bincount(lab.ravel()); big[0]=0; r=max(2,c//128); bad=nd.binary_dilation((big>c*c*.0006)[lab],iterations=r); K=next((q for q in U.get('skin',[]) if re.fullmatch(q['parts'],m['name'])),None)
+    if K: bad|=nd.binary_dilation(a[...,2]>a[...,0]*.95,iterations=r)
+    good=cov&~bad; todo=cov&bad
+    if good.any() and todo.any(): d,i=cKDTree(pos[good]).query(pos[todo],k=8); w=1/(d+1e-4)**2; a[todo]=(a[good][i]*(w/w.sum(1,keepdims=True))[...,None]).sum(1)
+    if K and K.get('even'): # bare skin: the shadows painted in it go, they are wrong as soon as the limb moves
+        V,z=np.unique(np.round(pos[cov]*S/.018).astype(int),axis=0,return_inverse=True); z=z.ravel(); g=np.stack([np.bincount(z,a[cov][:,j]) for j in range(3)],1)/np.bincount(z)[:,None]; ctr=np.stack([np.bincount(z,(pos[cov]*S)[:,j]) for j in range(3)],1)/np.bincount(z)[:,None]
+        d,i=cKDTree(ctr).query(pos[cov]*S,k=min(24,len(ctr))); w=np.exp(-(d/.022)**2); far=np.abs(pos[cov][:,0]-R0[0,0])>K.get('beyond',-1); a[cov]*=np.where(far[:,None],np.clip(np.array(K['colour'])/(g[i]*(w/w.sum(1,keepdims=True))[...,None]).sum(1),.6,3)**K['even'],1)
+    if cov.any(): a=a[tuple(nd.distance_transform_edt(~cov,return_distances=False,return_indices=True))]
+    return Image.fromarray(np.clip(a,0,255).astype('u1'))
+for m in parts:
+    if m.get('img') is not None: x,y,c=cell[m['img']]; at.paste(paint(m,c),(x,y))
 P=[];N=[];Q=[];T=[];W=[];F=[];o=0
 for m in parts:
-    p=(m['p']-org)*S; b=next((v for r,v in U.get('bind',{}).items() if re.fullmatch(r,m['name'])),None); w=weights(p,b,rest=rest,soft=.028*k); u=np.clip(m['u'],.002,.998); x,y,c=cell.get(m.get('img'),(0,0,1))
+    p=(m['p']-org)*S; b=next((v for r,v in U.get('bind',{}).items() if re.fullmatch(r,m['name'])),None); w=weights(p,b,rest=rest,soft=.028*k);
+    if b=='skirt' and 'skirt' in U: # how fast it goes from the hips to the legs, so that no knee comes through
+        q=U['skirt']; h=np.clip((q['top']-p[:,1])/(q['top']-q['full']),0,1); h=h*h*(3-2*h); s=np.clip(.5+p[:,0]/q['split'],0,1); w=np.zeros_like(w); w[:,0]=1-h; w[:,I['thighL']]=h*s; w[:,I['thighR']]=h*(1-s)
+    if re.fullmatch(U.get('sleeve',{}).get('parts','-'),m['name']): # an arm whose open end hides in the clothes: that end stays with the chest
+        s=5 if p[:,0].mean()>0 else 8; f,t=U['sleeve']['from'],U['sleeve']['to']; q=np.clip((np.abs(p[:,0])/S-f)/(t-f),0,1); q=(q*q*(3-2*q))[:,None]; g=w.copy(); g[:,[I['chest'],I['neck'],I['spine']]]=0; g[g.sum(1)<.01,s]=1; g/=g.sum(1,keepdims=True); w=g*q; w[:,I['chest']]+=1-q[:,0]
+    u=np.clip(m['u'],.002,.998); x,y,c=cell.get(m.get('img'),(0,0,1))
     P.append(p);N.append(m['n']/np.maximum(np.linalg.norm(m['n'],axis=1,keepdims=True),1e-9));Q.append(np.stack([(x+u[:,0]*c)/at.width,(y+u[:,1]*c)/at.height],1));T.append(m['i']+o);W.append(w);o+=len(p);F+=[m['mat'] in U.get('tribe',[])]*len(m['i'])
 P,N,Q,T,W=map(np.concatenate,(P,N,Q,T,W)); assert len(P)<65536,'too many points: ask simplify.mjs for fewer triangles'; miss=set(U.get('tribe',[]))-{m['mat'] for m in parts}; assert not miss,f'no material {miss}'
 j4=np.argsort(-W,1)[:,:4]; ww=np.take_along_axis(W,j4,1); ww/=ww.sum(1,keepdims=True); ww=np.round(ww*255).astype(int); ww[:,0]+=255-ww.sum(1)

@@ -1,0 +1,12 @@
+{
+ "name": "fireball",
+ "model": "concept/universes/universe-a/generated/models/a_prop_fireball_v01.glb",
+ "length": 0.34,
+ "flame": [
+  "#f4741c",
+  "#df3c16",
+  "#bd2410",
+  "#90150b",
+  "#5a0a07"
+ ]
+}

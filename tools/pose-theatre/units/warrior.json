@@ -120,9 +120,177 @@
  "model": "concept/universes/universe-a/generated/models/a_unit_warrior_v01.glb",
  "under": [
   {
+   "parts": "tripo_part_10",
+   "out": 0.002
+  },
+  {
+   "parts": "tripo_part_(1|2)",
+   "thin": 0.8,
+   "from": 0.28,
+   "to": 0.36
+  }
+ ],
+ "skin": [
+  {
+   "parts": "tripo_part_(1|2|7|8)",
+   "colour": [
+    196,
+    128,
+    94
+   ],
+   "even": 0.8
+  },
+  {
+   "parts": "tripo_part_(5|11)",
+   "colour": [
+    196,
+    128,
+    94
+   ],
+   "even": 0.8,
+   "beyond": 0.337
+  },
+  {
+   "parts": "tripo_part_(3|13|14|16)",
+   "colour": [
+    196,
+    128,
+    94
+   ]
+  },
+  {
    "parts": "tripo_part_(4|12)",
-   "tuck": 0.0294,
-   "edge": 0.0118
+   "colour": [
+    196,
+    128,
+    94
+   ]
+  }
+ ],
+ "sleeve": {
+  "parts": "tripo_part_(7|8)",
+  "from": 0.095,
+  "to": 0.15
+ },
+ "lining": {
+  "colour": [
+   180,
+   115,
+   82
+  ],
+  "tubes": [
+   {
+    "like": [
+     0.562,
+     0.578
+    ],
+    "from": 0.535,
+    "to": 0.64,
+    "size": [
+     0.8,
+     0.88,
+     0.9,
+     0.9,
+     0.9,
+     0.9
+    ],
+    "bind": [
+     "chest",
+     "spine",
+     "hips"
+    ]
+   },
+   {
+    "part": "tripo_part_1",
+    "like": [
+     0.3,
+     0.33
+    ],
+    "from": 0.315,
+    "to": 0.44,
+    "size": [
+     0.86,
+     0.9,
+     0.86,
+     0.78,
+     0.66,
+     0.5
+    ],
+    "end": [
+     0.062,
+     0.47,
+     0
+    ],
+    "bind": [
+     "thighL",
+     "hips"
+    ]
+   },
+   {
+    "part": "tripo_part_2",
+    "like": [
+     0.3,
+     0.33
+    ],
+    "from": 0.315,
+    "to": 0.44,
+    "size": [
+     0.86,
+     0.9,
+     0.86,
+     0.78,
+     0.66,
+     0.5
+    ],
+    "end": [
+     -0.062,
+     0.47,
+     0
+    ],
+    "bind": [
+     "thighR",
+     "hips"
+    ]
+   },
+   {
+    "part": "tripo_part_3",
+    "like": [
+     0.781,
+     0.812
+    ],
+    "from": 0.72,
+    "to": 0.803,
+    "size": [
+     0.95,
+     0.97,
+     0.96,
+     0.93
+    ],
+    "bind": [
+     "chest",
+     "neck"
+    ]
+   }
+  ]
+ },
+ "skirt": {
+  "top": 0.82,
+  "full": 0.64,
+  "split": 0.12
+ },
+ "cut": [
+  {
+   "parts": "tripo_part_10",
+   "from": [
+    -0.047,
+    0.76,
+    -0.03
+   ],
+   "to": [
+    0.02,
+    0.8,
+    0.07
+   ]
   }
  ]
 }

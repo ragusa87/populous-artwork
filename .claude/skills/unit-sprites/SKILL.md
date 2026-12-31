@@ -55,6 +55,11 @@ python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fi
 python3 fit_model.py add <scratch>/light.json units/<kind>.json
 ```
 
+**Then look at the unit large, from the back, with raised arms, stepping, sitting and bowing**: small pictures hide the faults of
+Tripo's models. The cures are in `units/warrior.json`, explained at the top of `fit_model.py`: `skin` (dark shadows painted under the
+arms), `sleeve` (the arm's end sticking out of the vest), `lining` (no belly or thigh under the clothes), `skirt` (a leg coming
+through), `under` with `out` (a sash sinking in the vest), `cut` (loose bits). Black, unpainted places are filled by themselves.
+
 To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
 original as `brave` and name the new model otherwise (`brave_v01`).
 

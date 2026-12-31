@@ -42,7 +42,7 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
   Feet stay planted and step when the unit moves or changes pose (`feet` in `Actor`).
 - `simplify.mjs`, `fit_model.py`, `units/`: put the shared skeleton in a new 3D model. `bake/`: a unit's pictures for the game.
   The steps: the skill [unit-sprites](../../.claude/skills/unit-sprites/SKILL.md).
-- `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff).
+- `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff, the Fire Warrior's fireball).
 - `staff.py`: the Shaman's own poses, always with her staff, which never goes through her (`data/staff/`: the saved results).
 - Page: choose the blue and the red unit at the top. Every pose is undefined until marked Keep or Drop; the text to copy lists only those marks.
 - `tests/`: pictures and checks with Playwright, for example `node tests/sim.js` (long fights, no errors) and
