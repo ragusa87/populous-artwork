@@ -14,6 +14,14 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.md"><b>a_unit_firewarrior_v01 (3D model)</b></a><br>candidate; the Fire Warrior by parts, textured, Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.md"><b>a_unit_firewarrior_v01, all round</b></a><br>candidate; the same model</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_throw.png"><img src="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01_throw.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.md"><b>Fire Warrior, throwing</b></a><br>in the pose theatre, with the fireball</td>
+<td width="50%"></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_bone_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_prop_bone_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_bone_v01.md"><b>a_prop_bone_v01 (3D model)</b></a><br>candidate; the Warrior's bone club, shape only, Tripo3D</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_bone_v01_coloured.png"><img src="concept/universes/universe-a/generated/models/a_prop_bone_v01_coloured.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_bone_v01.md"><b>Bone club, light and coloured</b></a><br>our colours: whitish bone, dark brown grip</td>
 </tr>
