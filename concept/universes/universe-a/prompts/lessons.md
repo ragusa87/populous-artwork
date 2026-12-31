@@ -49,6 +49,9 @@ outputs and their full prompts are in [../generated/images/](../generated/images
    front, side and back, and say the door is on the front only. White ghost trees come out as white trees: remove them.
 10. **Generate 3D by parts, reduce it ourselves** (medium hut): Tripo's parts mode gave a hollow hut with its roof, walls,
    door and flag apart; its triangle remesh left holes, while Blender's reduction of the full model did not.
+11. **For a unit, write short** (Braves v01, v02): a long prompt with a long list of things to avoid gave arms hanging down or another
+    person altogether; about 120 words gave a true T-pose in three views at once. Ask for a **wide 16:9 sheet**: on a square one the
+    hands touch the edges, and the arms cannot get longer.
 
 ## Still open (to check on the next try)
 
