@@ -6,14 +6,15 @@ description: Turn a unit's 3D model (a Tripo3D .glb of a brave, warrior, preache
 # From a unit's 3D model to the game's pictures
 
 The movements are chosen and saved (`tools/pose-theatre/export/`). This skill puts them on a new model and draws the pictures.
-Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to finish on `a_unit_shaman_v01.glb` (2026-12-31).
+Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to finish on `a_unit_shaman_v01.glb` and `a_unit_warrior_v01.glb` (2026-12-31).
 
 ## Before you start
 
-- **Is there a real model?** Only units with their own 3D model go through this. The six clay figures in `page/data/bodies.json`
-  (brave, warrior, fire, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
+- **Is there a real model?** Only units with their own 3D model go through this. The five clay figures in `page/data/bodies.json`
+  (brave, fire, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
 - Pull only the model you need, the owner's connection is slow: `git lfs pull -I "<path of the .glb>"`.
-- The model must be a T-pose, facing the front view, without skeleton. FBX: export it as GLB first.
+- The model must be a T-pose, facing the front view. A skeleton of Tripo's own inside is ignored; its joints are a
+  good check of step 2. FBX: ask for a GLB export (converted by hand, the pictures come out upside down: skin patches on the skirt).
 - **Nothing goes in `production/`** until the owner has selected a direction. Trial pictures go to a scratch folder; show them,
   commit them only if asked, with a sidecar and a line in `GALLERY.md` (`AGENTS.md`).
 - The game project (`open-populous3`) is read only: propose changes there, never make them without the owner's agreement.

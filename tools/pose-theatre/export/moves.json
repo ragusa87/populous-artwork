@@ -306,7 +306,7 @@
    "shaman": "holds her staff: rap",
    "shaman_distance": {
     "brave": 1.46,
-    "warrior": 1.45,
+    "warrior": 1.42,
     "shaman": 1.47
    },
    "then": "return__after_straight_right",
@@ -327,7 +327,7 @@
    "shaman": "holds her staff: shove",
    "shaman_distance": {
     "brave": 0.9,
-    "warrior": 0.84,
+    "warrior": 0.82,
     "shaman": 0.9
    },
    "then_armed": "return__after_two_hand_shove_armed",
@@ -380,7 +380,7 @@
    "shaman": "holds her staff: jab",
    "shaman_distance": {
     "brave": 1.48,
-    "warrior": 1.45,
+    "warrior": 1.43,
     "shaman": 1.5
    },
    "then": "return__after_heavy_punch",

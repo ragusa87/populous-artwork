@@ -76,7 +76,14 @@ for i in sorted(z,key=lambda i:-z[i]):
     if x+z[i]>2048: x=0; y+=h; h=0
     cell[i]=(x,y,z[i]); x+=z[i]; h=max(h,z[i])
 at=Image.new('RGB',(2048,max(64,-(-(y+h)//64)*64)),'#a08060')
-for i,(x,y,c) in cell.items(): at.paste(Image.open(io.BytesIO(base64.b64decode(imgs[i]['data']))).convert('RGB').resize((c,c),Image.LANCZOS),(x,y))
+def filled(im): # the empty, black places of a picture take the nearest colour: no black specks at the seams
+    from scipy import ndimage as nd
+    a=np.asarray(im); k=nd.binary_opening(a.max(2)<14,iterations=2); lab,n=nd.label(k)
+    if not n: return im
+    big=np.bincount(lab.ravel()); big[0]=0; k=nd.binary_dilation((big>k.size*.0008)[lab],iterations=2)
+    if k.all() or not k.any(): return im
+    return Image.fromarray(a[tuple(nd.distance_transform_edt(k,return_distances=False,return_indices=True))])
+for i,(x,y,c) in cell.items(): at.paste(filled(Image.open(io.BytesIO(base64.b64decode(imgs[i]['data']))).convert('RGB')).resize((c,c),Image.LANCZOS),(x,y))
 P=[];N=[];Q=[];T=[];W=[];F=[];o=0
 for m in parts:
     p=(m['p']-org)*S; b=next((v for r,v in U.get('bind',{}).items() if re.fullmatch(r,m['name'])),None); w=weights(p,b,rest=rest,soft=.028*k); u=np.clip(m['u'],.002,.998); x,y,c=cell.get(m.get('img'),(0,0,1))

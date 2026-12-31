@@ -171,5 +171,5 @@ if __name__=='__main__':
     F=dict(brave=brave,warrior=warrior,fire=fire,preacher=preacher,spy=spy,wild=wild)
     with ProcessPoolExecutor() as e: r=dict(zip(F,e.map(_run:=run if 0 else None,F))) if 0 else {}
     for n,f in F.items(): r[n]=export(n,f().shorts(*dict(brave=(.61,),warrior=(.64,),fire=(.64,),preacher=(.20,),spy=(.46,'#3b2a20'),wild=(.64,'#5a3e26'))[n])); print(n,r[n]['n'],r[n]['tris'])
-    import os; o='page/data/bodies.json'; old=json.load(open(o)) if os.path.exists(o) else {}; r={**r,**{k:v for k,v in old.items() if k not in r}} # units with their own model stay
+    import os; o='page/data/bodies.json'; old=json.load(open(o)) if os.path.exists(o) else {}; r={**r,**{k:v for k,v in old.items() if k not in r or 'tex' in v}} # units with their own model stay
     json.dump(r,open(o,'w')); import os; print(os.path.getsize('page/data/bodies.json'))

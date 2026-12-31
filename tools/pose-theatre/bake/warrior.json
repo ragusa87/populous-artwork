@@ -1,0 +1,33 @@
+{
+ "kind": "warrior",
+ "glb": "../export/unit_warrior.glb",
+ "head": 1.62,
+ "tribe": [
+  "tribe"
+ ],
+ "tribe_hue": [
+  190,
+  262
+ ],
+ "armed": true,
+ "poses": {
+  "idle": "idle__calm_breathing",
+  "walk": "walk__natural_stride",
+  "pray": "pray__deep_bow_to_the_ground",
+  "victory": "victory__jumping_for_joy",
+  "chop": "chop__side_swing_at_the_trunk",
+  "jump": "jump__take_off_and_landing",
+  "strike": "strike__diagonal_slash",
+  "trade": "trade__heavy_punch",
+  "kick": "kick__push_kick_to_the_belly",
+  "reel": "reel__hit_in_the_chest",
+  "shoved": "shoved__knocked_onto_the_backside",
+  "hack": "hack__heavy_swings",
+  "fall": "fall__dramatic_death",
+  "drown": "drown__going_under_one_hand_up",
+  "flung": "flung__tilted_spin_head_low",
+  "tumble": "tumble__forward_rolls",
+  "panic": "panic__arms_in_the_air",
+  "pushup": "pushup__one_arm_showing_off"
+ }
+}

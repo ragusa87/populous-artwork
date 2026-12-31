@@ -6,7 +6,8 @@ moments a second. Made by [export.py](../export.py); do not edit by hand.
 | File | What it holds |
 |---|---|
 | `moves.glb` | the skeleton and the movements, no body |
-| `unit_brave.glb`, `unit_warrior.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
+| `unit_warrior.glb` | the Warrior (from [a_unit_warrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_warrior_v01.md)) with all the movements, fitted to him. No weapon yet |
+| `unit_brave.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `moves.json` | for each movement: pose, loop or not, length, number of pictures for the game, moment of contact, which return follows (`then`, or `then_armed` with a weapon), source and licence |
@@ -28,9 +29,9 @@ to guard; a move without `then` already ends there.
 ## To know
 
 - **Not tried in the game yet.** Its baker expects its own model and movement names.
-- The six figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
-  Shaman, `tribe` holds the clothes and side feathers, trim included: only the blue in it changes (`tribe_hue` in
-  `bake/shaman.json`). The wildman has none.
+- The five clay figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
+  Shaman and the Warrior, `tribe` holds the clothes, trim included: only the blue in it changes (`tribe_hue` in
+  `bake/shaman.json` and `bake/warrior.json`). The wildman has none.
 - Kneeling, the skirt or toes of the figures go up to 13 cm under the ground: hidden on the page, to check once baked.
 - Hair and clothes have no movement of their own.
 - Checked: glTF validator without errors, all movements read by a second program, feet within 1 cm of the ground standing and

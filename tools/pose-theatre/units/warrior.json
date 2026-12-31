@@ -1,0 +1,128 @@
+{
+ "kind": "warrior",
+ "height": 1.62,
+ "top": 0.9702,
+ "joints": {
+  "hips": [
+   0.0,
+   0.4802,
+   0.0
+  ],
+  "spine": [
+   0.0,
+   0.5537,
+   0.0
+  ],
+  "chest": [
+   0.0,
+   0.637,
+   -0.0029
+  ],
+  "neck": [
+   0.0,
+   0.7663,
+   -0.0098
+  ],
+  "head": [
+   0.0,
+   0.8055,
+   0.0
+  ],
+  "armL": [
+   0.1147,
+   0.7546,
+   -0.0167
+  ],
+  "foreL": [
+   0.2313,
+   0.7458,
+   -0.0157
+  ],
+  "handL": [
+   0.343,
+   0.7438,
+   0.0039
+  ],
+  "armR": [
+   -0.1147,
+   0.7546,
+   -0.0167
+  ],
+  "foreR": [
+   -0.2313,
+   0.7458,
+   -0.0157
+  ],
+  "handR": [
+   -0.343,
+   0.7438,
+   0.0039
+  ],
+  "thighL": [
+   0.0617,
+   0.4626,
+   0.0
+  ],
+  "shinL": [
+   0.0745,
+   0.2568,
+   -0.0039
+  ],
+  "footL": [
+   0.0843,
+   0.0549,
+   -0.0216
+  ],
+  "thighR": [
+   -0.0617,
+   0.4626,
+   0.0
+  ],
+  "shinR": [
+   -0.0745,
+   0.2568,
+   -0.0039
+  ],
+  "footR": [
+   -0.0843,
+   0.0549,
+   -0.0216
+  ]
+ },
+ "bind": {
+  "tripo_part_(0|15)": "head",
+  "tripo_part_3": [
+   "head",
+   "neck",
+   "chest"
+  ],
+  "tripo_part_(4|12|10|18|20|21)": [
+   "chest",
+   "spine",
+   "hips"
+  ],
+  "tripo_part_(13|14|16)": [
+   "chest",
+   "spine",
+   "hips"
+  ],
+  "tripo_part_(9|6|17|19|24)": "skirt"
+ },
+ "tribe": [
+  "tripo_part_10_material",
+  "tripo_part_6_material",
+  "Material_tripo_part_19",
+  "tripo_part_17_material",
+  "tripo_part_24_material",
+  "tripo_part_9_material",
+  "tripo_part_18_material"
+ ],
+ "model": "concept/universes/universe-a/generated/models/a_unit_warrior_v01.glb",
+ "under": [
+  {
+   "parts": "tripo_part_(4|12)",
+   "tuck": 0.0294,
+   "edge": 0.0118
+  }
+ ]
+}
