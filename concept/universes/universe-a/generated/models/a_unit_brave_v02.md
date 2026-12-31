@@ -11,7 +11,7 @@
 - **Plan / licence terms:** to fill in
 - **Date:** 2026-12-31 (download date)
 - **By:** to fill in
-- **Status:** candidate
+- **Status:** candidate; its skirt is repaired in [v03](a_unit_brave_v03.md)
 - **Parent:** [a_unit_brave_v01](a_unit_brave_v01.md)
 - **References given:** none
 - **Settings:** v01 with the chest flattened by a script, for a more androgynous Brave (the owner's request). The front of the tunic goes back
@@ -27,4 +27,4 @@ None: an edit of the model.
 
 **Works:** the ledge under the neckline is gone, and the texture is not visibly stretched.
 
-**Watch:** the dark patches on the skirt, as in v01: not corrected yet.
+**Watch:** the dark patches on the skirt, as in v01: corrected in v03.

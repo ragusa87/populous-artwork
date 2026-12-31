@@ -1,0 +1,32 @@
+# a_unit_brave_v03.glb
+
+![a_unit_brave_v03, front, side, back](a_unit_brave_v03_preview.png)
+
+![a_unit_brave_v03, from the game camera's angle (30 degrees down)](a_unit_brave_v03_gamecam.png)
+
+![The skirt: front, right side, back](a_unit_brave_v03_skirt.png)
+
+- **Prompt id:** none
+- **Tool / model:** Tripo3D, model version to fill in
+- **Plan / licence terms:** to fill in
+- **Date:** 2026-12-31 (download date)
+- **By:** to fill in
+- **Status:** candidate; the one used in the pose theatre
+- **Parent:** [a_unit_brave_v02](a_unit_brave_v02.md)
+- **References given:** the front, left and back views of [a_unit_brave_turnaround_v04](../images/a_unit_brave_turnaround_v04.md)
+- **Settings:** v02 with the clothes repaired by a script (the owner's request, shape kept). The outside of the skirt was painted again from
+  the three views; three gaps in the cloth were filled (282 small triangles); the skirt's pieces catch the light as one. 12,786 triangles.
+
+The images are three.js renders.
+
+## Prompt (exactly as sent)
+
+None: an edit of the model.
+
+## Rationale / review
+
+**Works:** no black patches any more, a clean zig-zag, an even blue, a clean belt.
+
+**Watch:**
+- From very close: two thin seam lines, and the zig-zag does not quite meet at the sides, where the views join.
+- The right side is a mirror of the left view.

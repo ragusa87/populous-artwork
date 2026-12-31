@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03 (3D model)</b></a><br>candidate; the Brave with the skirt repaired</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03, all round</b></a><br>candidate; the same model</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03, the skirt</b></a><br>front, right side, back</td>
+<td width="50%"></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02 (3D model)</b></a><br>candidate; the Brave with a flatter chest</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02, all round</b></a><br>candidate; the same model</td>
 </tr>
