@@ -29,5 +29,18 @@
   "tumble": "tumble__forward_rolls",
   "panic": "panic__arms_in_the_air",
   "pushup": "pushup__one_arm_showing_off"
+ },
+ "hold": {
+  "*": {
+   "glb": "../export/prop_bone.glb",
+   "joint": "gripR"
+  },
+  "pray": null,
+  "chop": null,
+  "drown": null,
+  "flung": null,
+  "tumble": null,
+  "panic": null,
+  "pushup": null
  }
 }

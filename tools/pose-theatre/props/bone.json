@@ -1,0 +1,24 @@
+{
+ "name": "bone",
+ "model": "concept/universes/universe-a/generated/models/a_prop_bone_v01.glb",
+ "length": 0.68,
+ "hand": 0.23,
+ "axis": [
+  [
+   -0.4,
+   0.096,
+   0.03
+  ],
+  [
+   0.335,
+   0.76,
+   0
+  ]
+ ],
+ "paint": {
+  "tripo_part_0": "#9a6b45",
+  "tripo_part_1": "#f3ecdb",
+  "tripo_part_2": "#ece2cb",
+  "tripo_part_3": "#f3ecdb"
+ }
+}

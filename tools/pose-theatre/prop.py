@@ -2,7 +2,8 @@
 Writes export/prop_<name>.glb and adds it to page/data/props.json. The model stands upright (Y up); in the result the hand is at
 the origin and the handle goes along +Z, as the joints gripL and gripR expect.
 props/<name>.json: name; length in metres; hand: where the hand holds it, 0 the foot, 1 the top; hue (if wanted): colours of the
-texture between two hues, in degrees, that move to another hue. flame: for a ball of fire without texture, its colours from the heart
+texture between two hues, in degrees, that move to another hue. axis: two points of the model, foot and top, for a
+model that does not stand upright. paint: for a model without texture, a colour for each part by name. flame: for a ball of fire without texture, its colours from the heart
 to the tips; it shines by itself (no shade), its middle is at the origin and it stays upright, flames towards +Y."""
 import sys,json,base64,io,struct
 import numpy as np
@@ -10,7 +11,11 @@ from PIL import Image
 D=json.load(open(sys.argv[1])); U=json.load(open(sys.argv[2])); P=[];N=[];T=[];Q=[];o=0; im={m.get('img') for m in D['parts']}
 assert len(im)==1,'one colour texture only'
 for m in D['parts']: p=np.array(m['p']).reshape(-1,3); P.append(p); N.append(np.array(m['n']).reshape(-1,3)); Q.append(np.array(m['u']).reshape(-1,2)); T.append(np.array(m['i'])+o); o+=len(p)
-P,N,Q,T=map(np.concatenate,(P,N,Q,T)); lo,hi=P.min(0),P.max(0); s=U['length']/(hi[1]-lo[1]); FL=U.get('flame'); at=lo[1]+U.get('hand',.5)*(hi[1]-lo[1]); near=np.abs(P[:,1]-at)<.04*(hi[1]-lo[1]); c=(P[near].min(0)+P[near].max(0))/2
+P,N,Q,T=map(np.concatenate,(P,N,Q,T)); 
+if 'axis' in U: # stand it up: the shortest turn that brings its axis on +Y
+    a=np.subtract(U['axis'][1],U['axis'][0]); a=a/np.linalg.norm(a); v=np.cross(a,[0,1,0]); K=np.array([[0,-v[2],v[1]],[v[2],0,-v[0]],[-v[1],v[0],0]]); R=np.eye(3)+K+K@K/(1+a[1]); P=P@R.T; N=N@R.T
+if 'paint' in U: L=[U['paint'][m['name']] for m in D['parts']]; Q=np.concatenate([np.full((len(m['p'])//3,2),[(z+.5)/len(L),.5]) for z,m in enumerate(D['parts'])])
+lo,hi=P.min(0),P.max(0); s=U['length']/(hi[1]-lo[1]); FL=U.get('flame'); at=lo[1]+U.get('hand',.5)*(hi[1]-lo[1]); near=np.abs(P[:,1]-at)<.04*(hi[1]-lo[1]); c=(P[near].min(0)+P[near].max(0))/2
 turn=lambda v:np.stack([v[:,0],-v[:,2],v[:,1]],1)
 if FL: # the ball under the flames: a sphere through the points that stay close to it
     k=np.ones(len(P),bool)
@@ -19,6 +24,7 @@ if FL: # the ball under the flames: a sphere through the points that stay close 
 else: P=turn((P-[c[0],at,c[2]])*s); N=turn(N)
 N/=np.maximum(np.linalg.norm(N,axis=1,keepdims=True),1e-9)
 if FL: C=np.array([[int(h[i:i+2],16) for i in(1,3,5)] for h in FL],float); g=np.linspace(0,len(C)-1,256); t=Image.fromarray(np.repeat(np.stack([np.interp(g,range(len(C)),C[:,i]) for i in range(3)],1)[None],16,0).round().astype('u1'))
+elif 'paint' in U: t=Image.fromarray(np.repeat(np.array([[int(h[i:i+2],16) for i in(1,3,5)] for h in L],'u1'),32,0)[None].repeat(32,0))
 else: t=Image.open(io.BytesIO(base64.b64decode(D['images'][im.pop()]['data']))).convert('RGB').resize((512,512),Image.LANCZOS)
 if U.get('hue'):
     a=np.array(t.convert('HSV')).astype(int); h=a[...,0]*360/255; k=(h>U['hue']['from'][0])&(h<U['hue']['from'][1])&(a[...,1]>110); a[...,0][k]=round(U['hue']['to']*255/360); t=Image.fromarray(a.astype('u1'),'HSV').convert('RGB'); print('recoloured',round(k.mean()*100,1),'% of the texture')

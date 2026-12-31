@@ -30,7 +30,7 @@ const keepMarks=()=>{try{localStorage.setItem('pose-marks-1',JSON.stringify(pick
 const NAMES={brave:'Brave',warrior:'Warrior',fire:'Fire warrior',preacher:'Preacher',spy:'Spy',wild:'Wildman',shaman:'Shaman'};
 /* the Shaman has fewer poses: is this one in the unit's list? */
 const can=(u,c)=>{const l=D.units&&D.units[u]&&D.units[u].slide;return !l||l[c.id]!=null};
-const opt={a:'brave',b:'warrior',cards:'own',play:!still,speed:1,match:'story',arm:'club',view:'close',detail:'4',trans:'on',pr:'game',ps:'1',show:'keep',unit:'own',yaw:32,cardplay:!still};
+const opt={a:'brave',b:'warrior',cards:'own',play:!still,speed:1,match:'story',arm:'bone',view:'close',detail:'4',trans:'on',pr:'game',ps:'1',show:'keep',unit:'own',yaw:32,cardplay:!still};
 const TR={blue:[47,98,201],red:[196,57,45]};
 // ---------- loading
 const got={},size={'data/bodies.json':1,'data/clips.json':1};
@@ -54,6 +54,7 @@ const me=(g,m,p=[0,0,0],r=[0,0,0],s)=>{const x=new T.Mesh(g,m);x.position.set(..
 const grp=(...a)=>{const g=new T.Group();g.add(...a);return g},H=Math.PI/2;
 /* hand props point along +z from the fist */
 const PROP={
+ bone:()=>REAL.bone?me(REAL.bone.g,REAL.bone.m,[0,0,0]):PROP.club(),
  club:()=>grp(me(cy(.026,.02,.40),WOOD,[0,0,.12],[H,0,0]),me(sp(.062),WOOD,[0,0,.40],[0,0,0],[1,1,1.9]),me(cy(.03,.03,.07),DARK,[0,0,.02],[H,0,0])),
  sabre:()=>{const s=new T.Shape();s.moveTo(-.02,0);s.quadraticCurveTo(-.03,.34,.10,.62);s.quadraticCurveTo(.06,.30,.03,0);const g=new T.ExtrudeGeometry(s,{depth:.012,bevelEnabled:true,bevelSize:.005,bevelThickness:.004,bevelSegments:1});return grp(me(g,BONE,[-.006,0,.06],[H,0,H]),me(cy(.02,.022,.15),DARK,[0,0,-.0],[H,0,0]),me(sp(.045),WOOD,[0,0,.06],[0,0,0],[.6,1.2,.35]))},
  axe:()=>grp(me(cy(.017,.02,.62),WOOD,[0,0,.17],[H,0,0]),me(sp(.075),STONE,[0,-.055,.42],[0,0,0],[.35,1.25,.75])),
@@ -78,7 +79,7 @@ class Actor{
  /* the Shaman keeps her staff: her hand slides along it, D.units.shaman.slide */
  staff(){const g=PROP.staff();g.position.set(-.07,-.028,.01);if(this.look==='ghost')g.traverse(o=>{if(o.isMesh){o.material=this.mesh.material;o.castShadow=false}});this.bones[10].add(g);this.stf=g;return this}
  hold(p,arm){if(this.stf&&!['water','shore','seat','smoke','flames','ember'].includes(p))return this;if(p==='arm'||p==='club')p=arm||opt.arm;const b=this.bones,hand=(i,o)=>{const g=PROP[p]();const s=i===10?-1:1;g.position.set(.07*s,-.028,.01);if(o)o(g);b[i].add(g);return g};
-  if(['club','sabre','axe','hammer','staff','torch','fruit'].includes(p))this.held=hand(10);else if(p==='book')hand(7);
+  if(['bone','club','sabre','axe','hammer','staff','torch','fruit'].includes(p))this.held=hand(10);else if(p==='book')hand(7);
   else if(p==='fireball'){this.ball=hand(this.hand||10,g=>g.position.set(this.hand?.09:-.09,-.09,0))}
   else if(p==='log_shoulder'){const g=PROP.log();g.position.set(-.17,.27,.10);g.rotation.x=.12;b[2].add(g)}else if(p==='log_front'){const g=PROP.log();g.position.set(0,-.07,.30);g.rotation.y=H;b[2].add(g)}else if(p==='log_head'){const g=PROP.log();g.position.set(0,.645,.03);g.rotation.y=H;b[2].add(g)}
   else if(p==='flames'){for(const[i,y,z]of[[4,.34,-.05],[2,.05,-.17],[0,-.1,-.17],[6,.0,0],[2,.18,-.14]]){const g=grp(me(sp(.07),FIRE2,[0,0,0],[0,0,0],[1,1.7,1]),me(sp(.04),FIRE,[0,-.02,0],[0,0,0],[1,1.6,1]));g.position.set(0,y,z);b[i].add(g);this.fire.push(g)}}
@@ -227,7 +228,7 @@ function seg(l,k,a,f){return `<fieldset><legend>${l}</legend><div class="seg">${
 function units(){const pickU=(id,l,v)=>`<label class="u" for="${id}"><b>${l}</b><select id="${id}">${[...Object.keys(NAMES),...Object.keys(B||{}).filter(k=>!NAMES[k])].map(k=>`<option value="${k}"${k===v?' selected':''}>${NAMES[k]||k}</option>`).join('')}</select></label>`;$('utl').innerHTML=pickU('ua','Blue unit',opt.a)+pickU('ub','Red unit',opt.b)+seg('Fight','match',[['story','One full fight'],['two','2 v 2'],['mix','2 v 2, mixed teams']])}
 function setCards(v){opt.cards=v;opt.unit=v==='own'?'own':opt.a;document.querySelectorAll('[data-k=cards]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.val===v));filter();once=1}
 function setUnits(a,b){const ch=a!==opt.a;opt.a=a;opt.b=b;$('ua').value=a;$('ub').value=b;if(opt.match==='story')big.n--;match();setCards(ch?'mine':opt.cards)}
-function ui(){units();$('ctl').innerHTML=`<button id="pp" aria-pressed="${opt.play}">${opt.play?'Pause':'Play'}</button>`+seg('Weapon','arm',[['club','Club'],['sabre','Sabre']])+seg('Speed','speed',[['0.25','¼'],['0.5','½'],['1','1']])+seg('View','view',[['close','Close'],['game','Like in the game']])+seg('Sprite detail','detail',[['1','1×'],['2','2×'],['4','4×']])+seg('Between poses','trans',[['on','Smooth, ideal'],['game','Game pictures'],['off','Straight cut']]);
+function ui(){units();$('ctl').innerHTML=`<button id="pp" aria-pressed="${opt.play}">${opt.play?'Pause':'Play'}</button>`+seg('Weapon','arm',[['bone','Bone'],['club','Club'],['sabre','Sabre']])+seg('Speed','speed',[['0.25','¼'],['0.5','½'],['1','1']])+seg('View','view',[['close','Close'],['game','Like in the game']])+seg('Sprite detail','detail',[['1','1×'],['2','2×'],['4','4×']])+seg('Between poses','trans',[['on','Smooth, ideal'],['game','Game pictures'],['off','Straight cut']]);
  $('dctl').innerHTML=seg('Show','show',[['keep','Kept so far'],['rest','Not kept'],['mark','Marked now'],['all','All']])+seg('Played by','cards',[['own','Usual unit of each pose'],['mine','Units chosen at the top']])+`<button id="cp" aria-pressed="${opt.cardplay}">${opt.cardplay?'Pause cards':'Play cards'}</button><label style="flex:1 1 220px;max-width:360px;font-weight:700;font-size:14px">Turn all the cards<input type="range" id="yaw" min="-180" max="180" value="${opt.yaw}"></label>`}
 function summary(){const g=v=>Object.keys(pick).filter(k=>pick[k]===v),k=g('keep'),d=g('drop');$('cnt').textContent=k.length+d.length?`${k.length} to keep, ${d.length} to drop. Everything else is undefined.`:'Everything is undefined. Use Keep or Drop on any card.';$('ptxt').value=[k.length?'KEEP\n'+k.join('\n'):'',d.length?'DROP\n'+d.join('\n'):''].filter(Boolean).join('\n\n');$('copy').disabled=$('clear').disabled=!(k.length+d.length)}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k){const k=b.dataset.k;opt[k]=k==='speed'?+b.dataset.val:b.dataset.val;document.querySelectorAll(`[data-k=${k}]`).forEach(x=>x.setAttribute('aria-pressed',x===b));if((k==='match'||k==='arm')&&big.p){if(k==='arm'&&opt.match==='story')big.n--;match()}if(k==='show')filter();if(k==='cards')setCards(opt.cards);if(k==='detail'&&opt.view!=='game')document.getElementById('view-game').click();if(k==='view')document.getElementById(b.dataset.val==='game'?'trans-game':'trans-on').click();if(k==='trans'&&b.dataset.val==='game'&&opt.view!=='game')document.getElementById('view-game').click();if(k==='view'||k==='detail')$('stage').classList.toggle('px',opt.view==='game'&&opt.detail!=='4');once=1}
