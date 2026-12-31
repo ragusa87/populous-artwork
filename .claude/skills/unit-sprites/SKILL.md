@@ -142,8 +142,8 @@ Show the owner the check picture and the size in MB, and say what was not tested
 
 ## Known limits
 
-- **Never loaded in the game.** The index follows its format (`unit-atlas 1`), but the game knows only some of the poses today and
-  does not play returns.
+- **In the game**: tried in a throw-away copy on 2026-12-31, all its client's tests pass ([what was seen](../../../specifications/open-populous3-units.md)).
+  Only with `bake/game.py`: the game refuses pose names it does not know, and does not play returns.
 - Colours and light are close to the game's baker, not identical.
 - All the Shaman's poses together make about 2,000 pictures, 22 MB: more than the game loads per unit today.
 - Hair and clothes do not move by themselves.

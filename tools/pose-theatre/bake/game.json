@@ -1,7 +1,8 @@
 {
- "about": "What open-populous3 can load today, used by bake/game.py. poses: the game's pose names (units/sheets.rs, pose_name), the pose of bake/<kind>.json each takes, and how many pictures the game's timing needs (units/art.rs, frame_index). later: poses the game does not know yet, only written with --later. Keys: see bake.js.",
+ "about": "What open-populous3 can load today, used by bake/game.py. poses: the game's pose names (units/sheets.rs, pose_name), the pose of bake/<kind>.json each takes, and how many pictures the game's timing needs (units/art.rs, frame_index). later: poses the game does not know yet, only written with --later. Keys: see bake.js. size, lift: as high as the game's units of today, and the front foot not too low on the ground (its test feet_on_the_ground).",
  "read_at": "open-populous3 6e124b6, 2026-12-31",
  "names": {"fire": "firewarrior", "wild": "wildman"},
+ "size": 1.06, "lift": 4,
  "poses": {
   "idle": {"frames": 6},
   "walk": {"frames": 13},

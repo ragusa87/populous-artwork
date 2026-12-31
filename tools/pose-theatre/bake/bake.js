@@ -4,6 +4,7 @@
 // pixels high, feet on the anchor, hard edges, dark outline. No water, ring or ripple is drawn on a drowning unit.
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const [cf,out,only]=process.argv.slice(2);if(!out){console.error('node bake/bake.js <unit.json> <out folder> [pose,pose]');process.exit(2)}
+// size, lift (bake/game.json): how much larger, and how many pixels higher, than the plain rule
 const cfg=JSON.parse(fs.readFileSync(cf)),here=p=>path.resolve(path.dirname(cf),p),moves=JSON.parse(fs.readFileSync(path.join(__dirname,'../export/moves.json'))).moves,by=Object.fromEntries(moves.map(m=>[m.name,m]));
 const three=process.env.THREE;if(!three)throw Error('THREE: path of three.min.js 0.147 inside its npm package');
 // a pose is a movement's name, or {move, frames, ...} (bake/game.py): from, to: the part of it used, 0 to 1; once: its last picture is its end;
@@ -34,9 +35,9 @@ const t0=Date.now(),r=await g.evaluate(async({b64,cfg,L})=>{const T=THREE,W=480,
   x.putImageData(I,0,0);const t=new T.CanvasTexture(c);t.flipY=o.material.map.flipY;t.encoding=T.sRGBEncoding;o.material.map=t}});
  const miss=cfg.tribe.filter(n=>!names.has(n));if(miss.length)throw Error('no material '+miss+' (there are: '+[...names]+')');
  const rr=new T.WebGLRenderer({antialias:false,alpha:true,preserveDrawingBuffer:true});rr.outputEncoding=T.sRGBEncoding;rr.setPixelRatio(1);rr.setSize(W,H);rr.setClearColor(0,0);
- const px=4*34/cfg.head,cam=new T.OrthographicCamera(-FX/px,(W-FX)/px,FY/px,-(H-FY)/px,.1,80),a=Math.PI/6;cam.position.set(0,Math.sin(a)*30,Math.cos(a)*30);cam.lookAt(0,0,0);
+ const px=4*34*(cfg.size||1)/cfg.head,cam=new T.OrthographicCamera(-FX/px,(W-FX)/px,FY/px,-(H-FY)/px,.1,80),a=Math.PI/6;cam.position.set(0,Math.sin(a)*30,Math.cos(a)*30);cam.lookAt(0,0,0);
  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d',{willReadFrequently:true}),mx=new T.AnimationMixer(G.scene),fr=[],warn=[];const hips=G.scene.getObjectByName('hips');const k0=hips.position.y/.8;
- for(const m of L){const A=G.animations.find(q=>q.name===m.name);if(!A)throw Error('no clip '+m.name);mx.stopAllAction();const act=mx.clipAction(A),en=m.enter?mx.clipAction(G.animations.find(q=>q.name==='idle__calm_breathing')):null;act.play();if(en)en.play();const n=m.pictures,D=A.duration,water=m.pose==='drown'?.32*k0:0;root.position.y=-water;let edge=0;
+ for(const m of L){const A=G.animations.find(q=>q.name===m.name);if(!A)throw Error('no clip '+m.name);mx.stopAllAction();const act=mx.clipAction(A),en=m.enter?mx.clipAction(G.animations.find(q=>q.name==='idle__calm_breathing')):null;act.play();if(en)en.play();const n=m.pictures,D=A.duration,water=m.pose==='drown'?.32*k0:0;root.position.y=-water;const up=water?0:cfg.lift||0;cam.top=(FY-up)/px;cam.bottom=-(H-FY+up)/px;cam.updateProjectionMatrix();let edge=0;
   for(let dir=0;dir<8;dir++)for(let f=0;f<n;f++){if(m.front&&dir){fr.push({...fr.find(q=>q.pose===m.pose&&q.f===f),dir,same:1});continue}const t=m.at?D*m.at[f][0]:m.name.startsWith('return__')?D*(f+1)/(n+1):m.loop?D*f/n:n>1?D*f/(n-1):0;if(en){act.setEffectiveWeight(m.at[f][1]);en.setEffectiveWeight(1-m.at[f][1])}mx.setTime(Math.min(t,D-1e-4));root.rotation.y=dir*Math.PI/4-(m.turns||0)*t/D*2*Math.PI;if(m.ground)root.position.y=k0*.8-hips.position.y;held(m,t/D);rr.render(sc,cam);x.clearRect(0,0,W,H);x.drawImage(rr.domElement,0,0);const I=x.getImageData(0,0,W,H),p=I.data;
    for(let i=3;i<p.length;i+=4){if(p[i]<128)p[i-3]=p[i-2]=p[i-1]=p[i]=0;else{p[i]=255;if(m.tint){const g=.3*p[i-3]+.59*p[i-2]+.11*p[i-1],c=m.tint==='pale'?[178+g*.29,176+g*.29,160+g*.29]:[16+g*.2,14+g*.19,13+g*.18];for(let k=0;k<3;k++)p[i-3+k]=c[k]}}}
    if(water)p.fill(0,FY*W*4); // under water: not drawn, and nothing at the water line

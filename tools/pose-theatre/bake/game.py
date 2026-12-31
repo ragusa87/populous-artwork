@@ -25,7 +25,7 @@ for k in KINDS:
     for n,o in {**G['poses'],**(G['later'] if '--later' in sys.argv else {})}.items():
         o=dict(o); u=o.pop('use',n)
         if u in P and not(k=='shaman' and n=='shoved_fall'): T[n]={'move':P[u],**o}
-    cf['poses']=T
+    cf.update(poses=T,size=G['size'],lift=G['lift'])
     for x in[cf]+[h for v in(cf.get('hold') or {}).values() if v for h in(v if isinstance(v,list) else [v])]+([cf['book']] if cf.get('book') else []):
         for q in('glb','turn','track'):
             if q in x: x[q]=os.path.normpath(os.path.join(HERE,x[q]))
