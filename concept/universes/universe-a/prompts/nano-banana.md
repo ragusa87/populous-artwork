@@ -357,7 +357,8 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
   Avoid: weapons, club, axe, sword, spear, shield, held objects, props, bent arms, lowered arms, A-pose, closed fists, overlapping views, a three-quarter view, short arms, short legs, a big head, childlike or chibi proportions, a fat or stocky body, shoulder pads, sleeves, capes, loose cloth, hanging straps, pouches, a feather headdress, horns, skulls, bones, a mask, a beard, long hair, metal, gold, jewellery, shoes, tattoos, red, yellow, green or turquoise clothing, real-world ethnic regalia or sacred symbols, 2D illustration, drawn outlines, photorealism, fine noisy texture, neon colours, glowing parts, scenery, other characters, different outfits between views, cropped hands, feet or crest, text, labels, logos, watermarks, any existing game's characters or style.
   ```
 
-- **Check:** arms as long as the figure is tall, hands empty, legs apart, one crest, blue on crest, sash and hip wrap in all views.
+- **Check:** arms as long as the figure is tall, hands empty, legs apart, blue on sash and hip wrap in all views.
+- **Result:** [a_unit_warrior_turnaround_v01](../generated/images/a_unit_warrior_turnaround_v01.md); the owner then removed the helmet with the edit `remove helmet`.
 
 ### `a.unit.firewarrior.turnaround`
 - **Shows:** the Fire Warrior: silhouette, clothing, equipment
