@@ -11,14 +11,27 @@
   "pray": "pray__deep_bow_to_the_ground",
   "cast": "cast__raise_the_staff",
   "fall": "fall__dramatic_death",
-  "drown": "drown__going_under_one_hand_up"
+  "drown": "drown__going_under_one_hand_up",
+  "jump": "jump__take_off_and_landing",
+  "strike": "strike__two_hand_shove",
+  "trade": "trade__heavy_punch",
+  "kick": "kick__push_kick_to_the_belly",
+  "reel": "reel__hit_in_the_chest",
+  "shoved": "shoved__knocked_onto_the_backside",
+  "hack": "hack__heavy_swings",
+  "flung": "flung__tilted_spin_head_low",
+  "tumble": "tumble__forward_rolls",
+  "carbonized": "carbonized__jolted_then_topples",
+  "spirit": "spirit__spiralling_up",
+  "pedal": "pedal__forward_for_boats",
+  "victory": "victory__jumping_for_joy"
  },
  "tribe_hue": [
   190,
   262
  ],
  "hold": {
-  "cast": {
+  "*": {
    "glb": "../export/prop_staff.glb",
    "joint": "gripR"
   }

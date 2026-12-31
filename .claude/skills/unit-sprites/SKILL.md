@@ -88,7 +88,12 @@ versions of a pose were kept, ask the owner which one, or whether to use them al
 
 **A tool or weapon in the hand:** make it light with `simplify.mjs`, write `props/<name>.json` (length, where the hand holds it,
 a colour to change), run `python3 prop.py <scratch>/light.json props/<name>.json`, then in `bake/<kind>.json`:
-`"hold": {"cast": {"glb": "../export/prop_staff.glb", "joint": "gripR"}}`, one line per pose. Example: `props/staff.json`.
+`"hold": {"*": {"glb": "../export/prop_staff.glb", "joint": "gripR"}}` (`"*"`: every pose, or one line per pose). Example:
+`props/staff.json`.
+
+**A long tool must not go through the unit.** `staff.py` does it for the Shaman: `HOLD` lists her poses and how she holds the staff
+in each, the solver moves arm, wrist and grip. After `export.py`, `python3 staff.py` checks every frame on the whole body: it must
+end with "0 to look at". Then look at the pictures too. For another unit with a long tool, give it its own list.
 A stone or metal that is not the tribe's must not be pink, nor look like a tribe's colour.
 
 ```sh
@@ -114,6 +119,7 @@ Show the owner the check picture and the size in MB, and say what was not tested
 - **Never loaded in the game.** The index follows its format (`unit-atlas 1`), but the game knows only some of the poses today and
   does not play returns.
 - Colours and light are close to the game's baker, not identical.
+- All the Shaman's poses together make about 2,000 pictures, 22 MB: more than the game loads per unit today.
 - Only the Shaman's staff exists as a real tool. Weapons, axe, log and book wait for their models (step 4, `hold`).
 - Hair and clothes do not move by themselves.
 - `drown` sinks by itself while the game sinks the body too: see `unit-poses.md`, "Differences with the game".

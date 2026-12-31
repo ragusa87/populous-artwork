@@ -26,7 +26,8 @@ const t0=Date.now(),r=await g.evaluate(async({b64,cfg,L})=>{const T=THREE,W=480,
  const rr=new T.WebGLRenderer({antialias:false,alpha:true,preserveDrawingBuffer:true});rr.outputEncoding=T.sRGBEncoding;rr.setPixelRatio(1);rr.setSize(W,H);rr.setClearColor(0,0);
  const px=4*34/cfg.head,cam=new T.OrthographicCamera(-FX/px,(W-FX)/px,FY/px,-(H-FY)/px,.1,80),a=Math.PI/6;cam.position.set(0,Math.sin(a)*30,Math.cos(a)*30);cam.lookAt(0,0,0);
  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d',{willReadFrequently:true}),mx=new T.AnimationMixer(G.scene),fr=[],warn=[];const hips=G.scene.getObjectByName('hips');const k0=hips.position.y/.8;
- for(const m of L){const A=G.animations.find(q=>q.name===m.name);if(!A)throw Error('no clip '+m.name);for(const k in props)props[k].visible=k===m.pose;mx.stopAllAction();const act=mx.clipAction(A);act.play();const n=m.pictures,D=A.duration,water=m.pose==='drown'?.32*k0:0;root.position.y=-water;let edge=0;
+ for(const m of L){const A=G.animations.find(q=>q.name===m.name);if(!A)throw Error('no clip '+m.name);for(const k in props)props[k].visible=k===(props[m.pose]?m.pose:'*'); // "*": in every pose
+  mx.stopAllAction();const act=mx.clipAction(A);act.play();const n=m.pictures,D=A.duration,water=m.pose==='drown'?.32*k0:0;root.position.y=-water;let edge=0;
   for(let dir=0;dir<8;dir++)for(let f=0;f<n;f++){const t=m.name.startsWith('return__')?D*(f+1)/(n+1):m.loop?D*f/n:n>1?D*f/(n-1):0;mx.setTime(Math.min(t,D-1e-4));root.rotation.y=dir*Math.PI/4;rr.render(sc,cam);x.clearRect(0,0,W,H);x.drawImage(rr.domElement,0,0);const I=x.getImageData(0,0,W,H),p=I.data;
    for(let i=3;i<p.length;i+=4){if(p[i]<128)p[i-3]=p[i-2]=p[i-1]=p[i]=0;else p[i]=255}
    if(water)p.fill(0,FY*W*4); // under water: not drawn, and nothing at the water line

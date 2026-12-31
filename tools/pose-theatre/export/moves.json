@@ -33,6 +33,7 @@
    "pictures_a_second": 6,
    "pictures": 6,
    "made_for": "brave",
+   "shaman": "holds her staff: plant",
    "source": "KayKit Character Animations 1.1",
    "original": "Idle_A",
    "licence": "CC0 1.0"
@@ -46,6 +47,7 @@
    "pictures_a_second": 6,
    "pictures": 15,
    "made_for": "brave",
+   "shaman": "holds her staff: plant",
    "source": "Universal Animation Library 1 (free)",
    "original": "Idle_Loop",
    "licence": "CC0 1.0"
@@ -73,6 +75,7 @@
    "pictures_a_second": 6,
    "pictures": 14,
    "made_for": "brave",
+   "shaman": "holds her staff: plant",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -86,6 +89,7 @@
    "pictures_a_second": 10,
    "pictures": 13,
    "made_for": "brave",
+   "shaman": "holds her staff: stick",
    "source": "Universal Animation Library 1 (free)",
    "original": "Walk_Loop",
    "licence": "CC0 1.0"
@@ -113,6 +117,7 @@
    "pictures_a_second": 8,
    "pictures": 26,
    "made_for": "brave",
+   "shaman": "holds her staff: offer",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -126,6 +131,7 @@
    "pictures_a_second": 8,
    "pictures": 21,
    "made_for": "brave",
+   "shaman": "holds her staff: knee",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -140,6 +146,7 @@
    "pictures": 16,
    "made_for": "shaman",
    "held_or_set": "staff",
+   "shaman": "holds her staff: thrust",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -154,6 +161,7 @@
    "pictures": 17,
    "made_for": "shaman",
    "held_or_set": "staff",
+   "shaman": "holds her staff: as made",
    "source": "KayKit Character Animations 1.1",
    "original": "Ranged_Magic_Raise",
    "licence": "CC0 1.0"
@@ -168,6 +176,7 @@
    "pictures": 34,
    "made_for": "shaman",
    "held_or_set": "staff",
+   "shaman": "holds her staff: raised",
    "source": "KayKit Character Animations 1.1",
    "original": "Ranged_Magic_Summon",
    "licence": "CC0 1.0"
@@ -182,6 +191,7 @@
    "pictures": 20,
    "made_for": "shaman",
    "held_or_set": "staff",
+   "shaman": "holds her staff: as made",
    "source": "KayKit Character Animations 1.1",
    "original": "Ranged_Magic_Spellcasting_Long",
    "licence": "CC0 1.0"
@@ -195,6 +205,7 @@
    "pictures_a_second": 8,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: cheer",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -264,6 +275,7 @@
    "pictures_a_second": 8,
    "pictures": 16,
    "made_for": "brave",
+   "shaman": "holds her staff: leap",
    "source": "Universal Animation Library 1 (free)",
    "original": "Jump_Start + Jump_Land",
    "licence": "CC0 1.0"
@@ -291,6 +303,7 @@
    "pictures": 9,
    "made_for": "brave",
    "contact_second": 0.292,
+   "shaman": "holds her staff: rap",
    "then": "return__after_straight_right",
    "source": "Universal Animation Library 1 (free)",
    "original": "Punch_Cross",
@@ -306,6 +319,7 @@
    "pictures": 9,
    "made_for": "brave",
    "contact_second": 0.417,
+   "shaman": "holds her staff: shove",
    "then_armed": "return__after_two_hand_shove_armed",
    "source": "Made for this project",
    "original": "",
@@ -353,6 +367,7 @@
    "pictures": 10,
    "made_for": "brave",
    "contact_second": 0.5,
+   "shaman": "holds her staff: jab",
    "then": "return__after_heavy_punch",
    "source": "KayKit Character Animations 1.1",
    "original": "Melee_Unarmed_Attack_Punch_A",
@@ -368,6 +383,7 @@
    "pictures": 9,
    "made_for": "brave",
    "contact_second": 0.417,
+   "shaman": "holds her staff: kick",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -382,6 +398,7 @@
    "pictures": 10,
    "made_for": "brave",
    "contact_second": 0.458,
+   "shaman": "holds her staff: kick",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -395,6 +412,7 @@
    "pictures_a_second": 8,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "then": "return__after_hit_in_the_chest",
    "then_armed": "return__after_hit_in_the_chest_armed",
    "source": "Universal Animation Library 1 (free)",
@@ -410,6 +428,7 @@
    "pictures_a_second": 8,
    "pictures": 6,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "then": "return__after_hit_in_the_face",
    "then_armed": "return__after_hit_in_the_face_armed",
    "source": "Universal Animation Library 1 (free)",
@@ -425,6 +444,7 @@
    "pictures_a_second": 8,
    "pictures": 8,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "then": "return__after_heavy_recoil",
    "then_armed": "return__after_heavy_recoil_armed",
    "source": "KayKit Character Animations 1.1",
@@ -440,6 +460,7 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "then": "return__after_folded_by_a_belly_blow",
    "then_armed": "return__after_folded_by_a_belly_blow_armed",
    "source": "Made for this project",
@@ -455,6 +476,7 @@
    "pictures_a_second": 8,
    "pictures": 8,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "then_armed": "return__after_spun_by_a_blow_to_the_jaw_armed",
    "source": "Made for this project",
    "original": "",
@@ -469,6 +491,7 @@
    "pictures_a_second": 8,
    "pictures": 18,
    "made_for": "brave",
+   "shaman": "holds her staff: knocked down",
    "then": "return__after_knocked_onto_the_backside",
    "then_armed": "return__after_knocked_onto_the_backside_armed",
    "source": "Made for this project",
@@ -485,6 +508,7 @@
    "pictures": 12,
    "made_for": "warrior",
    "held_or_set": "arm",
+   "shaman": "holds her staff: as made",
    "source": "Universal Animation Library 1 (free)",
    "original": "Sword_Attack",
    "licence": "CC0 1.0"
@@ -565,6 +589,7 @@
    "pictures_a_second": 8,
    "pictures": 26,
    "made_for": "brave",
+   "shaman": "holds her staff: die",
    "source": "Universal Animation Library 1 (free)",
    "original": "Death01",
    "licence": "CC0 1.0"
@@ -578,6 +603,7 @@
    "pictures_a_second": 8,
    "pictures": 20,
    "made_for": "brave",
+   "shaman": "holds her staff: drown",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -604,6 +630,7 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "shaman": "holds her staff: thrown",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -617,6 +644,7 @@
    "pictures_a_second": 8,
    "pictures": 6,
    "made_for": "brave",
+   "shaman": "holds her staff: roll",
    "source": "Universal Animation Library 1 (free)",
    "original": "Roll",
    "licence": "CC0 1.0"
@@ -645,6 +673,7 @@
    "pictures": 19,
    "made_for": "brave",
    "held_or_set": "smoke",
+   "shaman": "holds her staff: stiff",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -659,6 +688,7 @@
    "pictures": 21,
    "made_for": "brave",
    "held_or_set": "ghost",
+   "shaman": "holds her staff: ghost",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -673,6 +703,7 @@
    "pictures": 21,
    "made_for": "brave",
    "held_or_set": "ghost",
+   "shaman": "holds her staff: ghost",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -769,6 +800,7 @@
    "pictures": 4,
    "made_for": "brave",
    "held_or_set": "seat",
+   "shaman": "holds her staff: seat",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -783,6 +815,7 @@
    "pictures": 4,
    "made_for": "brave",
    "held_or_set": "seat",
+   "shaman": "holds her staff: seat",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -863,6 +896,7 @@
    "pictures_a_second": 6,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -890,6 +924,7 @@
    "pictures_a_second": 8,
    "pictures": 7,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -903,6 +938,7 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -916,6 +952,7 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -930,6 +967,7 @@
    "pictures": 39,
    "made_for": "brave",
    "held_or_set": "ghost",
+   "shaman": "holds her staff: ghost",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -943,6 +981,7 @@
    "pictures_a_second": 8,
    "pictures": 11,
    "made_for": "brave",
+   "shaman": "holds her staff: roll, up",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -997,6 +1036,7 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1052,6 +1092,7 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1065,6 +1106,7 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1092,6 +1134,7 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1119,6 +1162,7 @@
    "pictures_a_second": 12,
    "pictures": 3,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1146,6 +1190,7 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1187,6 +1232,7 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "brave",
+   "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"

@@ -163,6 +163,16 @@ to play them; it does not yet. The files: [tools/pose-theatre/export](../tools/p
 | `pushup` | a warrior or fire warrior standing for too long, with nobody in its place | 13 turns, once; fire warrior 25 |
 | `eat`, `drink` | a wildman at a tree, at the shore | loops |
 
+### The Shaman's poses
+
+She does not use them all (game project, `sheets.rs`, `animations.md`, `combat.md`): she never works, builds, throws fire, preaches,
+sits down to listen, taunts, waits `stranded` or runs in `panic` (she walks). Hers: `idle`, `walk`, `pray`, `cast`, `jump` (vehicles),
+the blows, `reel`, `shoved`, `hack`, `fall`, `drown`, `flung`, `tumble`, `carbonized`, `spirit`, `pedal`, `victory`.
+
+**She always holds her staff** (owner, 2026-12-31), and it never goes through her: hand, wrist and arm adapt. Only exception:
+`tumble`. She leans on it standing, walks with it as a stick, fights with both hands on it, lays it across before her in the deep bow,
+and falls with it at her side. How each pose holds it: `tools/pose-theatre/staff.py`.
+
 ### Differences with the game
 
 - **`stranded`**: the owner's meaning is a unit with no path to its destination. Today the game draws such a unit in plain

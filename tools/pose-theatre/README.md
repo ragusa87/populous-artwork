@@ -42,6 +42,7 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
 - `simplify.mjs`, `fit_model.py`, `units/`: put the shared skeleton in a new 3D model. `bake/`: a unit's pictures for the game.
   The steps: the skill [unit-sprites](../../.claude/skills/unit-sprites/SKILL.md).
 - `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff).
+- `staff.py`: the Shaman's own poses, always with her staff, which never goes through her (`data/staff/`: the saved results).
 - `tests/`: pictures and checks with Playwright, for example `node tests/sim.js` (long fights, no errors) and
   `node tests/sheet.js out.jpg taunt_hide,taunt_wave` (moments of each clip). `THREE` gives the path of `three.min.js`
   0.147.

@@ -1,9 +1,11 @@
 """Save the chosen movements for reuse: export/moves.glb (skeleton and movements), export/unit_<kind>.glb (body, skeleton and the
 movements fitted to it), export/moves.json (what each is). Also gives the page the movements fitted to each body of its own proportions. Needs only page/data."""
-import json,base64,re,struct,os,sys
+import json,base64,re,struct,os,sys,hashlib,pickle
+os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from adapt import *
+import staff
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 RATE=dict(idle=6,_guard=6,walk=10,_step=10,_back=10,taunt_hide=6,taunt_wave=6,taunt_punch=6,_return=12)      # as FPSG in page/app.js
 FLOAT=('flung','spirit','drown','pedal','jump','cast','tumble')       # not resting on the ground
@@ -21,8 +23,15 @@ def fitted(a):
     c,u=a; L,h=frames(c)
     if u not in _U: return L,h
     return adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
+def held(a):
+    """the Shaman with her staff (staff.py); kept in data/, as it takes a while: only what changed is done again"""
+    c,L,h,ref=a; k=hashlib.sha1(pickle.dumps((open('staff.py').read(),name(c),c.get('hit'),c['loop'],L.round(5).tolist(),h.round(5).tolist(),B['shaman']['pos'],B['shaman']['rest']))).hexdigest()[:16]; f='data/staff/'+name(c)+'.npz'
+    if os.path.exists(f):
+        z=np.load(f)
+        if str(z['k'])==k: return z['L'].astype(float),z['h'].astype(float),z['s'].astype(float)
+    L,h,s,_=staff.solve(name(c),c,L,h,B['shaman'],ref); np.savez_compressed(f,k=k,L=L.astype('f4'),h=h.astype('f4'),s=s.astype('f4')); return L.astype('f4').astype(float),h.astype('f4').astype(float),s
 _S=Skin(B['brave']); _U={u:Skin(b) for u,b in B.items() if b['rest']!=B['brave']['rest']}      # bodies of other proportions
-def glb(path,u,K,mov,mesh=True):
+def glb(path,u,K,mov,mesh=True,slide=None):
     b=B[u]; rest=np.array(b['rest']); buf=bytearray(); V=[]; Ac=[]
     def acc(a,ty,ct,norm=False,target=None,mm=False):
         while len(buf)%4: buf.append(0)
@@ -57,6 +66,7 @@ def glb(path,u,K,mov,mesh=True):
     times={}; g['animations']=[]
     for c,(L,h) in zip(K,mov):
         T=c['T']; ch=[]; sm=[]
+        gr=next(i for i,x in enumerate(nodes) if x['name']=='gripR')
         def add(i,p,a,o):
             if np.abs(a-a[:1]).max()<1e-6: t,out=acc_t(1),a[:1]
             else: t,out=acc_t(T),a
@@ -66,19 +76,24 @@ def glb(path,u,K,mov,mesh=True):
             return times[n]
         add(0,'translation',h,lambda a:acc(a.astype('<f4'),'VEC3',5126))
         for i in range(17): add(i,'rotation',np.round(L[:,i]*32767).astype('<i2'),lambda a:acc(a,'VEC4',5122,True))
+        if slide is not None: add(gr,'translation',np.array([-.07,-.028,.01])-slide[c['id']][:,None]*[0,0,1],lambda a:acc(a.astype('<f4'),'VEC3',5126)) # the hand slides along the staff
         g['animations'].append(dict(name=name(c),channels=ch,samplers=sm))
     while len(buf)%4: buf.append(0)
     g.update(scene=0,scenes=[dict(nodes=roots)],bufferViews=V,accessors=Ac,buffers=[dict(byteLength=len(buf))]); js=json.dumps(g,separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
     open(path,'wb').write(struct.pack('<III',0x46546C67,2,28+len(js)+len(buf))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(buf),0x004E4942)+bytes(buf)); print(path,round(os.path.getsize(path)/1e6,2),'MB')
 if __name__=='__main__':
     K=kept(); os.makedirs('export',exist_ok=True)
-    with ProcessPoolExecutor() as e: r=iter(e.map(fitted,[(c,u) for u in _U for c in K],chunksize=2)); S={u:[next(r) for c in K] for u in _U}
+    with ProcessPoolExecutor() as e:
+        r=iter(e.map(fitted,[(c,u) for u in _U for c in K],chunksize=2)); S={u:[next(r) for c in K] for u in _U}
+        G=next(i for i,c in enumerate(K) if name(c)=='guard__fists_up'); W=world(S['shaman'][G][0]); ref=W[0],fkr(W,S['shaman'][G][1],np.array(B['shaman']['rest']))[0]; own=[i for i,c in enumerate(K) if name(c) in staff.HOLD]; assert len(own)==len(staff.HOLD); os.makedirs('data/staff',exist_ok=True); SL={}
+        for i,(L,h,s) in zip(own,e.map(held,[(K[i],*S['shaman'][i],ref) for i in own])): S['shaman'][i]=(L,h); SL[K[i]['id']]=s
     M=[frames(c) for c in K]; D['units']={}
     for u,s in S.items():
         bad=[name(c) for c,(L,h) in zip(K,s) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,(u,bad)
         out=[];o=0;off={}
         for c,(L,h) in zip(K,s): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
         D['units'][u]=dict(off=off,data=base64.b64encode(b''.join(out)).decode())
+    D['units']['shaman']['slide']={i:s.round(3).tolist() for i,s in SL.items()} # her poses, and where her hand is on the staff
     json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
     if '--page' in sys.argv: sys.exit()
     J=[]
@@ -87,9 +102,11 @@ if __name__=='__main__':
         m=dict(name=name(c),pose=c['pose'],label=c['label'],loop=bool(c['loop']),seconds=round(d,3),pictures_a_second=r,pictures=c['pics'] if 'pics' in c else max(1,round(d*r)) if c['loop'] else int(d*r+1e-6)+1,made_for=c.get('who') or 'brave')
         if c.get('prop') and c['prop'] not in('water','shore'): m['held_or_set']=c['prop']     # water belongs to the game's ground
         if 'hit' in c: m['contact_second']=c['hit']
+        if name(c) in staff.HOLD: m['shaman']='holds her staff: '+staff.HOLD[name(c)]
         for x in ret: m['then_armed' if x['armed'] else 'then']=name(x)
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)
     json.dump(dict(fps=D['fps'],joints=D['joints'],grips=['gripL','gripR'],moves=J),open('export/moves.json','w'),ensure_ascii=False,indent=1)
     glb('export/moves.glb','brave',K,M,False)
-    for u in B: glb(f'export/unit_{u}.glb',u,K,S.get(u,M))
+    for u in B:
+        q=own if u=='shaman' else range(len(K)); m=S.get(u,M); glb(f'export/unit_{u}.glb',u,[K[i] for i in q],[m[i] for i in q],slide=SL if u=='shaman' else None)
     print(len(K),'movements,',sum(c['T'] for c in K),'frames')
