@@ -14,7 +14,7 @@ slug=lambda s:re.sub('[^a-z0-9]+','_',s.lower()).strip('_')
 def kept():
     """what the owner kept (specifications/unit-pose-sources.md), what the fights need, and the returns of those"""
     t=open('../../specifications/unit-pose-sources.md').read(); k={m[1]+':'+m[2] for m in re.finditer(r'^\| `(\w+)` \| (.*?) \| .*\| \*\*kept\*\*[^|]*\|$',t,re.M)}|{'combo:'+m[1] for m in re.finditer(r'^\| ([^`|]+?) \| [^|]*`[^|]*\| (?:\*\*kept\*\*|asked for by the owner) \|$',t,re.M)}
-    k|={'strike:Two-hand shove','_guard:Fists up','_guard:Weapon ready','_step:Shuffle forward','_back:Shuffle back','_step:Shuffle forward, armed','_back:Shuffle back, armed','_sway:Lean back'}; ids={c['pose']+':'+c['label'] for c in D['clips']}
+    k|={'carry_walk:Log under the arm','carry_idle:Log under the arm','strike:Two-hand shove','_guard:Fists up','_guard:Weapon ready','_step:Shuffle forward','_back:Shuffle back','_step:Shuffle forward, armed','_back:Shuffle back, armed','_sway:Lean back'}; ids={c['pose']+':'+c['label'] for c in D['clips']}
     assert k<=ids,k-ids
     return [c for c in D['clips'] if c['pose']+':'+c['label'] in k or c['pose']=='_return' and c['of'] in k]
 name=lambda c:slug(c['pose'])+'__'+slug(c['label'])
@@ -23,6 +23,9 @@ def fitted(a):
     c,u=a; L,h=frames(c)
     if u not in _U: return L,h
     L,h=adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
+    if c['label']=='Log under the arm': # the hand under the wood, as thick as the arm is long: see log_arm in page/app.js
+        r=np.array(B[u]['rest']); s=(r[8,0]-r[10,0])/.548; W=world(L); P=fkr(W,h,r); W=limb(W,h,r,8,P[:,2]+R.from_quat(W[:,2]).apply(r[8]-r[2]+np.array((-.075,-.268,.19))*s)); f=np.array((.30,.12,.94)); f/=np.linalg.norm(f); y=np.array((0,1.,0)); y-=(y@f)*f; y/=np.linalg.norm(y) # fingers forward, palm up
+        W[:,10]=(R.from_quat(W[:,2])*R.from_matrix(np.stack([-f,-y,np.cross(f,y)],1))).as_quat(); L=local(W)
     if u=='warrior' and c.get('atk')=='W': L,h,a=bone.aim(c,L,h,np.array(B[u]['rest'])); print(c['label'],'chest turned by',round(a),'degrees')
     if u=='preacher' and name(c) in book.HOLD: L,b=book.hold(book.HOLD[name(c)],L,h,np.array(B[u]['rest'])); L=L/np.linalg.norm(L,axis=2,keepdims=True)
     return L,h

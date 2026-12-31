@@ -74,11 +74,12 @@ def carry(base,mode):
     if mode=='shoulder': base=tuck(base,17)
     c=base.copy()
     if mode=='shoulder': c=lean(c,4,0,4); set_arm(c,'R',(-.20,.13,.24),elbow=(-.6,-.8,.1)); return c
+    if mode=='arm': c=lean(c,2,0,-4); set_arm(c,'R',(-.25,-.115,.20),elbow=(-1,-.35,-.25),wrist=(0,0,-70)); return c # clamped against the side, the hand under it
     if mode=='front': c=lean(c,-7); set_arm(c,'L',(.20,-.13,.27),elbow=(.8,-.7,-.3)); set_arm(c,'R',(-.20,-.13,.27),elbow=(-.8,-.7,-.3)); return c
     set_arm(c,'L',(.17,.56,.03),elbow=(1,.1,.2),space='c'); set_arm(c,'R',(-.17,.56,.03),elbow=(-1,.1,.2)); return c
 for nm,b in(('carry_walk','Walking_A'),('carry_idle','Idle_A')):
     f='movement-basic' if 'walk' in nm else 'general'
-    add(nm,'Log on the shoulder',carry(K(f,b),'shoulder'),'+K:'+b,prop='log_shoulder'); add(nm,'Log in both arms',carry(K(f,b),'front'),'+K:'+b,prop='log_front'); add(nm,'Log on the head',carry(K(f,b),'head'),'+K:'+b,prop='log_head')
+    add(nm,'Log on the shoulder',carry(K(f,b),'shoulder'),'+K:'+b,prop='log_shoulder'); add(nm,'Log in both arms',carry(K(f,b),'front'),'+K:'+b,prop='log_front'); add(nm,'Log on the head',carry(K(f,b),'head'),'+K:'+b,prop='log_head'); add(nm,'Log under the arm',carry(K(f,b),'arm'),'+K:'+b,prop='log_arm')
 add('hammer','Steady hammering',K('tools','Hammering'),'K:Hammering',prop='hammer')
 add('hammer','Work at chest height',K('tools','Working_A'),'K:Working_A',prop='hammer')
 add('hammer','Kneeling at a post',author([(0,dict(hp=(0,.46,-.04),hr=(12,0,0),fL=(.13,.09,.24),aL=(0,6,0),fR=(-.11,.09,-.36),aR=(62,0,0),kR=(-.1,-1,.5),hL=(.08,-.20,.38),hR=(-.24,.26,.14),nr=(14,0,0),wR=(0,0,0))),(.30,dict(hR=(-.25,.32,.06),cr=(-3,-8,0))),(.44,dict(hR=(-.05,-.08,.40),cr=(8,8,0))),(.58,dict(hR=(-.08,-.04,.38))),(.95,dict(hR=(-.24,.26,.14),cr=DEF['cr']))]),prop='hammer')

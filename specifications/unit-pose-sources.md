@@ -94,9 +94,11 @@ order, so it needs no extra drawing.
 | `carry_walk` | Log on the shoulder | KayKit | `Walking_A` | adapted | CC0 1.0 | dropped |
 | `carry_walk` | Log in both arms | KayKit | `Walking_A` | adapted | CC0 1.0 | dropped |
 | `carry_walk` | Log on the head | KayKit | `Walking_A` | adapted | CC0 1.0 | **kept** |
+| `carry_walk` | Log under the arm | KayKit | `Walking_A` | adapted | CC0 1.0 | to judge |
 | `carry_idle` | Log on the shoulder | KayKit | `Idle_A` | adapted | CC0 1.0 | dropped |
 | `carry_idle` | Log in both arms | KayKit | `Idle_A` | adapted | CC0 1.0 | dropped |
 | `carry_idle` | Log on the head | KayKit | `Idle_A` | adapted | CC0 1.0 | **kept** |
+| `carry_idle` | Log under the arm | KayKit | `Idle_A` | adapted | CC0 1.0 | to judge |
 | `hammer` | Steady hammering | KayKit | `Hammering` | as is | CC0 1.0 | dropped |
 | `hammer` | Work at chest height | KayKit | `Working_A` | as is | CC0 1.0 | dropped |
 | `hammer` | Kneeling at a post | ours |  | made | ours | **kept** |
