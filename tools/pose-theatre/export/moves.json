@@ -306,23 +306,6 @@
    "licence": "Yours: no third-party material"
   },
   {
-   "name": "carry_walk__log_on_the_head",
-   "pose": "carry_walk",
-   "label": "Log on the head",
-   "loop": true,
-   "seconds": 1.083,
-   "pictures_a_second": 8,
-   "pictures": 9,
-   "made_for": "brave",
-   "units": [
-    "brave"
-   ],
-   "held_or_set": "log_head",
-   "source": "KayKit Character Animations 1.1",
-   "original": "Walking_A",
-   "licence": "CC0 1.0"
-  },
-  {
    "name": "carry_walk__log_under_the_arm",
    "pose": "carry_walk",
    "label": "Log under the arm",
@@ -337,23 +320,6 @@
    "held_or_set": "log_arm",
    "source": "KayKit Character Animations 1.1",
    "original": "Walking_A",
-   "licence": "CC0 1.0"
-  },
-  {
-   "name": "carry_idle__log_on_the_head",
-   "pose": "carry_idle",
-   "label": "Log on the head",
-   "loop": true,
-   "seconds": 1.083,
-   "pictures_a_second": 8,
-   "pictures": 9,
-   "made_for": "brave",
-   "units": [
-    "brave"
-   ],
-   "held_or_set": "log_head",
-   "source": "KayKit Character Animations 1.1",
-   "original": "Idle_A",
    "licence": "CC0 1.0"
   },
   {

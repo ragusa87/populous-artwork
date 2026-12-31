@@ -57,6 +57,7 @@ python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fi
 python3 fit_model.py add <scratch>/light.json units/<kind>.json
 # joins visible at knees, ankles or elbows, or dark palms: first join.py (see units/brave.json, "join"), then add with joined.json
 # (cloth in many pieces, gaps at belt and shoulders: "lining" with "inside", see units/spy.json)
+# shoes: "shoes" in units/<kind>.json (model, colour, sole), see shoes.py; every unit wears some (owner, 2026-12-31). Bare feet in the model are best
 # python3 join.py <scratch>/light.json units/<kind>.json <scratch>/joined.json
 ```
 

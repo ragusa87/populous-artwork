@@ -64,14 +64,15 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
 ## 6. Characters
 - **Look**: realistic, not clay (section 2).
 - **Proportions**: natural adults, 6 to 7 heads tall, long arms; each kind with a clear silhouette of its own.
-- **Brave**: bare chest, tribe-coloured wrap with a zig-zag hem, topknot, empty hands (logs on the shoulder when
+- **Shoes**: every unit wears simple woven or wrapped shoes (owner, 2026-12-31), see [a_prop_shoes_v01](generated/models/a_prop_shoes_v01.md).
+- **Brave**: bare chest, tribe-coloured wrap with a zig-zag hem, topknot, empty hands (a log under the arm when
   carrying; a stone axe with a wooden haft to chop, never metal).
 - **Warrior**: widest silhouette; hardened-hide vest in rings, tribe sash across the chest, round woven cap with a
   short tribe-coloured bristle crest, a stout wooden club bound with rope.
 - **Fire Warrior**: lean, bare-armed, soot-darkened forearm wraps, flared hair, ember face paint; **no weapon**:
   a ball of golden fire forms in each open hand.
 - **Preacher**: a woman; rounded tribe-coloured hood with a short shoulder mantle, sleeveless tribe-coloured dress to the shins, cream
-  sash and chest band, charcoal forearm wraps, barefoot; **a brown book that opens and closes**, no religious symbol.
+  sash and chest band, charcoal forearm wraps; **a brown book that opens and closes**, no religious symbol.
 - **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a tribe-coloured hood lining and waist sash (the disguise colour), a small obsidian knife.
 - **Shaman**: young woman, slender; long dark hair; a **turquoise half-mask** over brow, eyes
   and cheekbones (mouth and chin visible); a tall **fan crown of feathers** in tribe colour, cream and ember;

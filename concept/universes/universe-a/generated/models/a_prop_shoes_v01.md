@@ -2,6 +2,10 @@
 
 ![The 8 shoes, with their numbers](a_prop_shoes_v01_preview.png)
 
+![Everyone in their shoes, standing and walking](a_prop_shoes_v01_units.png)
+
+![The same in the game's pictures; last row, the Brave with the log](a_prop_shoes_v01_units_sprites.png)
+
 ![A trial on the Warrior: shoes 7, 8 and 4](a_prop_shoes_v01_worn.png)
 
 ![The same trial in the game's pictures: bare feet, then shoes 7, 8 and 4](a_prop_shoes_v01_sprites.png)
@@ -30,10 +34,23 @@ None: image to 3D.
 - Nearly the same on both sides: one shoe does for both feet.
 - Light enough to be used as they are.
 
-**The trial on the Warrior** (not kept in the unit): one shoe on each foot, 30% wider and 10% longer to cover his feet, plain dark brown.
+**Every unit wears shoes** (owner, 2026-12-31), put on by [shoes.py](../../../../../tools/pose-theatre/shoes.py), settings in `units/`:
+
+| Unit | Shoe | Colour |
+|---|---|---|
+| Brave | 8, low | brown |
+| Warrior | 7, boot | dark brown |
+| Fire Warrior | 4, boot | dark red-brown |
+| Preacher | 1, low | grey-brown |
+| Spy | 2, boot | charcoal |
+| Shaman | 5, low, so that her ankle bands show | light brown |
+
+Which shoe and which colour are a proposal. The Wildman gets a pair when their model is there. Each shoe is sized to its foot; the foot inside
+is taken away, so no toe comes through. Checked standing, walking, kneeling, falling, kicking, rolling and jumping. The units' own `.glb` files and their older pictures still show bare feet.
+
+**The first trial, on the Warrior** (replaced): one shoe on each foot, 30% wider and 10% longer to cover his feet, plain dark brown.
 - Dark brown reads at the game's size; a light tan was too close to the skin.
 - 7 and 4 change the outline at the ankle, 8 only the colour of the foot.
 
 **Watch:**
-- The shoes are stiff and the feet are still inside: to look at in kneeling, falling and jumping before using them.
-- No unit wears shoes yet: which ones should is the owner's choice.
+- The shoes are stiff: the toes do not bend.

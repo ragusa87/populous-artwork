@@ -232,5 +232,10 @@
   "parts": "tripo_part_(8|9)",
   "from": 0.09,
   "to": 0.13
+ },
+ "shoes": {
+  "model": 1,
+  "colour": "#54402f",
+  "sole": "#a08a68"
  }
 }

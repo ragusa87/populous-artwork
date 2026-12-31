@@ -435,6 +435,28 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 
 - **Check:** silhouette distinct from the other five kinds at small size.
 
+### `a.unit.wildman.turnaround`
+- **Shows:** the Wildman, neutral: no tribe colour
+- **Aspect / size:** 16:9, largest offered
+- **Builds on:** none
+- **Attach:** none
+- **Send it alone**, without the preamble or the negative list, as for the last Brave and the Spy. Bare feet on purpose: the shoes are added in 3D.
+- **Prompt:**
+
+  ```
+  3D game character turnaround of one lean, wiry adult wild man: front, left side and back views in a row, wide 16:9 image, plain light-grey background.
+
+  Strict T-pose in all views: both arms straight out to the sides, horizontal at shoulder height, palms down, empty hands. Long arms, arm span equal to body height. Legs slightly apart. Empty space around each view.
+
+  Long messy dark brown hair to the shoulders, short rough beard, alert friendly eyes, warm brown skin with a little dust.
+
+  Short ragged brown animal-hide kilt to mid-thigh, tied with a plain cord, and one simple strip of hide across the chest. Only natural browns: no blue, no bright colours, no patterns. Bare arms, bare legs, bare feet. No weapons, no jewellery, no feathers, no symbols.
+
+  Stylised realistic 3D render, natural skin, real hide, even lighting, no shadows.
+  ```
+
+- **Check:** no blue anywhere; arms level; not to be confused with the Brave from behind.
+
 ### `a.unit.lineup`
 - **Shows:** the six kinds side by side, then tiny, for the silhouette test
 - **Aspect / size:** 16:9, largest offered

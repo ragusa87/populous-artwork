@@ -159,4 +159,5 @@ P,N,Q,T,W=map(np.concatenate,(P,N,Q,T,W)); assert len(P)<65536,'too many points:
 j4=np.argsort(-W,1)[:,:4]; ww=np.take_along_axis(W,j4,1); ww/=ww.sum(1,keepdims=True); ww=np.round(ww*255).astype(int); ww[:,0]+=255-ww.sum(1)
 f=io.BytesIO(); at.save(f,'JPEG',quality=85); q=lambda a,t:base64.b64encode(np.ascontiguousarray(a).astype(t).tobytes()).decode(); B=json.load(open('page/data/bodies.json'))
 B[U['kind']]=dict(name=U['kind'],n=len(P),tris=len(T),pos=q(np.round(P*10000),'<i2'),nor=q(np.round(N*127),'i1'),uv=q(np.round(Q*65535),'<u2'),ji=q(j4,'u1'),jw=q(ww,'u1'),idx=q(T,'<u2'),tri=q(np.array(F),'u1'),rest=rest.round(4).tolist(),tex='data:image/jpeg;base64,'+base64.b64encode(f.getvalue()).decode())
+if 'shoes' in U: import shoes; shoes.put(B[U['kind']],U['shoes'])
 json.dump(B,open('page/data/bodies.json','w')); print(U['kind'],len(P),'points,',len(T),'triangles, tribe',sum(F))

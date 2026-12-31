@@ -14,7 +14,7 @@ slug=lambda s:re.sub('[^a-z0-9]+','_',s.lower()).strip('_')
 def kept():
     """what the owner kept (specifications/unit-pose-sources.md), what the fights need, and the returns of those"""
     t=open('../../specifications/unit-pose-sources.md').read(); k={m[1]+':'+m[2] for m in re.finditer(r'^\| `(\w+)` \| (.*?) \| .*\| \*\*kept\*\*[^|]*\|$',t,re.M)}|{'combo:'+m[1] for m in re.finditer(r'^\| ([^`|]+?) \| [^|]*`[^|]*\| (?:\*\*kept\*\*|asked for by the owner) \|$',t,re.M)}
-    k|={'carry_walk:Log under the arm','carry_idle:Log under the arm','strike:Two-hand shove','_guard:Fists up','_guard:Weapon ready','_step:Shuffle forward','_back:Shuffle back','_step:Shuffle forward, armed','_back:Shuffle back, armed','_sway:Lean back'}; ids={c['pose']+':'+c['label'] for c in D['clips']}
+    k|={'strike:Two-hand shove','_guard:Fists up','_guard:Weapon ready','_step:Shuffle forward','_back:Shuffle back','_step:Shuffle forward, armed','_back:Shuffle back, armed','_sway:Lean back'}; ids={c['pose']+':'+c['label'] for c in D['clips']}
     assert k<=ids,k-ids
     return [c for c in D['clips'] if c['pose']+':'+c['label'] in k or c['pose']=='_return' and c['of'] in k]
 name=lambda c:slug(c['pose'])+'__'+slug(c['label'])

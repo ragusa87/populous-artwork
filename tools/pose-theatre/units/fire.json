@@ -103,5 +103,10 @@
   "top": 0.8,
   "full": 0.62,
   "split": 0.12
+ },
+ "shoes": {
+  "model": 4,
+  "colour": "#5c3022",
+  "sole": "#8a6a44"
  }
 }

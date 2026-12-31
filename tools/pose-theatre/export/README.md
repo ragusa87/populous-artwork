@@ -1,7 +1,9 @@
 # Movements to reuse
 
-Every movement the owner kept (2026-12-31), with the guards, steps and returns to guard the fights need, and two still to judge (`log_under_the_arm`): 89 in all, 24
+Every movement the owner kept (2026-12-31), with the guards, steps and returns to guard the fights need: 87 in all, 24
 moments a second. Made by [export.py](../export.py); do not edit by hand.
+
+All units but the Wildman wear their shoes, which are part of the unit.
 
 **Each unit's file holds only the movements that unit has in the game** (`units` in `moves.json`, rules in [who.py](../who.py)): the staff is
 the Shaman's, the fireball the Fire Warrior's, the bone the Warrior's, the book the Preacher's, wood and building the Brave's.
@@ -14,7 +16,7 @@ the Shaman's, the fireball the Fire Warrior's, the bone the Warrior's, the book 
 | `unit_brave.glb` | the Brave (from [a_unit_brave_v03](../../../concept/universes/universe-a/generated/models/a_unit_brave_v03.md)) with the Brave's movements, fitted. The log is apart: `prop_log.glb`. Axe and hammer have no model yet |
 | `unit_preacher.glb` | the Preacher (from [a_unit_preacher_v01](../../../concept/universes/universe-a/generated/models/a_unit_preacher_v01.md)) with her movements, fitted to her. Her book is apart: `prop_book.glb` |
 | `prop_book.glb`, `book.json` | her book, which opens and closes: joints `spine`, `coverL`, `coverR`, movement `close`. `book.json`: for each movement where she holds it, for each moment, where it is from the hips (3 numbers), its turn (4) and how closed it is (0 to 1). Model: Kay Lousberg, KayKit Adventurers 1.0, **CC0 1.0** ([source](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0), [licence](../props/kaykit/LICENSE.txt)); hinge and colours ours |
-| `unit_spy.glb` | the Spy (from [a_unit_spy_v01](../../../concept/universes/universe-a/generated/models/a_unit_spy_v01.md)) with the Spy's movements, fitted. The flame has no model yet |
+| `unit_spy.glb` | the Spy (from [a_unit_spy_v01](../../../concept/universes/universe-a/generated/models/a_unit_spy_v01.md)) with the Spy's movements, fitted. Empty hands: the game draws the fire on the wall (owner, 2026-12-31) |
 | `unit_wild.glb` | a clay test figure |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |

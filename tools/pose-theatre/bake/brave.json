@@ -16,8 +16,8 @@
   "pray": "pray__deep_bow_to_the_ground",
   "victory": "victory__jumping_for_joy",
   "chop": "chop__side_swing_at_the_trunk",
-  "carry_walk": "carry_walk__log_on_the_head",
-  "carry_idle": "carry_idle__log_on_the_head",
+  "carry_walk": "carry_walk__log_under_the_arm",
+  "carry_idle": "carry_idle__log_under_the_arm",
   "hammer": "hammer__kneeling_at_a_post",
   "jump": "jump__take_off_and_landing",
   "strike": "strike__straight_right",
@@ -38,34 +38,22 @@
    "glb": "../export/prop_log.glb",
    "joint": "chest",
    "at": [
-    0,
-    0.635,
-    0.03
+    -0.1865,
+    0.0554,
+    0.0075
    ],
    "rot": [
+    3.4,
     0,
-    90,
     0
+   ],
+   "scale": [
+    0.677,
+    0.677,
+    0.9
    ]
   },
   "carry_idle": {
-   "glb": "../export/prop_log.glb",
-   "joint": "chest",
-   "at": [
-    0,
-    0.635,
-    0.03
-   ],
-   "rot": [
-    0,
-    90,
-    0
-   ]
-  }
- },
- "other": {
-  "note": "log under the arm, not chosen yet: movements carry_walk__log_under_the_arm and carry_idle__log_under_the_arm, with this hold",
-  "hold": {
    "glb": "../export/prop_log.glb",
    "joint": "chest",
    "at": [

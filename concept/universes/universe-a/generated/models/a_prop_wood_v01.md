@@ -39,7 +39,7 @@ None: image to 3D.
 ## Rationale / review
 
 **The Brave's log** ([tools/pose-theatre](../../../../../tools/pose-theatre/README.md), `props/log.json`, `export/prop_log.glb`): piece 14, 1,200 triangles,
-60 KB. Only its middle was made longer: 92 cm for 13 cm across, about 9 cm across under the arm. Dark bark, pale cut ends with rings.
+60 KB. Only its middle was made longer: 92 cm for 13 cm across, about 9 cm across under the arm. **Carried under the arm** (owner, 2026-12-31), not on the head. Dark bark, pale cut ends with rings.
 
 **Watch:**
 - 16 pieces of the sheet's 24: most split logs became round ones, the shavings are missing.
