@@ -8,12 +8,12 @@
 
 ![back, arms lengthened](a_unit_brave_turnaround_v03_back.png)
 
-- **Prompt id:** `a.unit.brave.turnaround` (own variant: T-pose, empty hands, androgynous)
+- **Prompt id:** `a.unit.brave.turnaround` (own variant: T-pose, empty hands, meant to be androgynous)
 - **Tool / model:** Nano Banana (exact version to confirm)
 - **Plan / licence terms:** to confirm
 - **Date:** 2026-12-31 (date received)
 - **By:** to fill in
-- **Status:** candidate
+- **Status:** candidate; still too feminine for the owner, who wanted an androgynous Brave
 - **Parent:** [v02](a_unit_brave_turnaround_v02.md), edited (to confirm)
 - **References given:** v02's sheet (to confirm)
 - **Settings:** the sheet, 1024 x 1024 JPEG, as received. The three views, 1600 x 1600 PNG, are cut from it at the same scale and
@@ -40,13 +40,14 @@ The owner also asked for no breasts and a more non-binary person (exact words no
 
 ## Rationale / review
 
-The Brave as an androgynous person in a T-pose, three matching views for Tripo3D.
+The Brave, less girly than v02, in a T-pose, three matching views for Tripo3D.
 
 **Works:**
-- Neutral, serious face and a flat chest; same clothes as v02, so both could be villagers of one tribe.
+- A more serious face and a flatter chest than v02, same clothes.
 - **The belt has no knot any more**: easier to animate than v02's.
 - A true T-pose in all three views.
 
 **To watch:**
+- **Not androgynous, as was asked**: the chest band, the narrow waist and the hips still read as a woman.
 - The sheet came back **square**, so the arms were short again.
 - The skirt overlaps in front and hangs lower there.
