@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.md"><b>a_unit_brave_turnaround_v03, the sheet</b></a><br>candidate; the Brave, androgynous, empty hands</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.md"><b>a_unit_brave_turnaround_v03, front</b></a><br>candidate; T-pose for Tripo3D, arms lengthened</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_left.png"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_left.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.md"><b>a_unit_brave_turnaround_v03, left</b></a><br>candidate; T-pose for Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_back.png"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v03.md"><b>a_unit_brave_turnaround_v03, back</b></a><br>candidate; T-pose for Tripo3D, arms lengthened</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02.md"><b>a_unit_brave_turnaround_v02, the sheet</b></a><br>candidate; the Brave, a young woman, empty hands</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v02.md"><b>a_unit_brave_turnaround_v02, front</b></a><br>candidate; T-pose for Tripo3D</td>
 </tr>
