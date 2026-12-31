@@ -122,8 +122,8 @@ def contact(c,L,hip,slide,body,foe,fL,fh):
     """how far apart the two must stand for the staff to land at the moment of contact: the nearest distance at which it goes 2 cm in, on a foe on guard"""
     k=int(round(c['hit']*24)); W=world(L[k:k+1]); P=fkr(W,hip[k:k+1],np.array(body['rest'])); h=R.from_quat(W[0,10]); g=P[0,10]+h.apply(OFF['R']); d=h.apply((0,0,1)); z=np.linspace(FOOT,.80,60); A=g+d*(z-slide[k])[:,None]; ra=np.interp(z,ZS,RS)-.02
     r=np.array(foe['rest']); V,J,w=points(foe,.02); keep=~np.isin(J[:,0],(6,7,9,10)); W=world(fL[:1]); X=skin(V[keep],J[keep],w[keep],W,fkr(W,fh[:1],r),r)[0]*[-1,1,-1] # face to face; his arms do not count
-    for D in np.arange(2.2,.5,-.01):
-        q=np.linalg.norm(X[:,None]+[0,0,D]-A[None],axis=2)-ra
+    for deep,D in [(p,D) for p in(0,.021,.03) for D in np.arange(2.2,.5,-.01)]: # on a slim foe a blow may only graze: then the skin is enough
+        q=np.linalg.norm(X[:,None]+[0,0,D]-A[None],axis=2)-ra-deep
         if q.min()<0: a,b=np.unravel_index(q.argmin(),q.shape); return round(float(D),2),round(float(X[a,1]),2),round(float(z[b]),2)
     raise ValueError('never lands')
 def crossing(body,L,hip,slide,skip=()):

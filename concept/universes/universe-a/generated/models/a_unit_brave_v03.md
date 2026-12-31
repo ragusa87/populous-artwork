@@ -6,6 +6,8 @@
 
 ![The skirt: front, right side, back](a_unit_brave_v03_skirt.png)
 
+![In the pose theatre: standing, walking, chopping, carrying, building, on guard](a_unit_brave_v03_poses.png)
+
 - **Prompt id:** none
 - **Tool / model:** Tripo3D, model version to fill in
 - **Plan / licence terms:** to fill in
@@ -30,3 +32,8 @@ None: an edit of the model.
 **Watch:**
 - From very close: two thin seam lines, and the zig-zag does not quite meet at the sides, where the views join.
 - The right side is a mirror of the left view.
+- In a high kick the leg comes out through the front of the skirt.
+
+**Done in [tools/pose-theatre](../../../../../tools/pose-theatre/README.md)** (`units/brave.json`, `bake/brave.json`): skeleton put in, the Brave's own movements
+fitted. Axe, hammer and log are simple shapes of the page: they have no model yet and are not in the game pictures.
+Result: `export/unit_brave.glb`.

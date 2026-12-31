@@ -11,9 +11,10 @@ the Shaman's, the fireball the Fire Warrior's, the bone the Warrior's, the book 
 | `moves.glb` | the skeleton and the movements, no body |
 | `unit_warrior.glb` | the Warrior (from [a_unit_warrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_warrior_v01.md)) with his movements, fitted to him. His weapon is apart: `prop_bone.glb` |
 | `unit_fire.glb` | the Fire Warrior (from [a_unit_firewarrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.md)) with his movements, fitted to him. His fire is apart: `prop_fireball.glb`, half size in each hand, full size when thrown |
+| `unit_brave.glb` | the Brave (from [a_unit_brave_v03](../../../concept/universes/universe-a/generated/models/a_unit_brave_v03.md)) with the Brave's movements, fitted. Axe, hammer and log have no model yet |
 | `unit_preacher.glb` | the Preacher (from [a_unit_preacher_v01](../../../concept/universes/universe-a/generated/models/a_unit_preacher_v01.md)) with her movements, fitted to her. Her book is apart: `prop_book.glb` |
 | `prop_book.glb`, `book.json` | her book, which opens and closes: joints `spine`, `coverL`, `coverR`, movement `close`. `book.json`: for each movement where she holds it, for each moment, where it is from the hips (3 numbers), its turn (4) and how closed it is (0 to 1). Model: Kay Lousberg, KayKit Adventurers 1.0, **CC0 1.0** ([source](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0), [licence](../props/kaykit/LICENSE.txt)); hinge and colours ours |
-| `unit_brave.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure |
+| `unit_spy.glb`, `unit_wild.glb` | a clay test figure |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `prop_bone.glb` | the Warrior's bone club (from [a_prop_bone_v01](../../../concept/universes/universe-a/generated/models/a_prop_bone_v01.md), made lighter, coloured), hand at the origin, for `gripR`. `turn` in `props/bone.json`: how much to tilt it in the hand in some poses, so that it stays out of his head. In `moves.json`, `warrior_distance` is how far apart, in metres, the two stand when it lands, for each enemy |
@@ -37,7 +38,7 @@ to guard; a move without `then` already ends there.
 ## To know
 
 - **Not tried in the game yet.** Its baker expects its own model and movement names.
-- The three clay figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
+- The two clay figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
   Shaman and the Warrior, `tribe` holds the clothes, trim included: only the blue in it changes (`tribe_hue` in
   `bake/shaman.json` and `bake/warrior.json`). The wildman has none.
 - Kneeling, the skirt or toes of the figures go up to 13 cm under the ground: hidden on the page, to check once baked.

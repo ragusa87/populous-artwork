@@ -33,7 +33,7 @@ def held(a):
         z=np.load(f)
         if str(z['k'])==k: return z['L'].astype(float),z['h'].astype(float),z['s'].astype(float)
     L,h,s,_=staff.solve(name(c),c,L,h,B['shaman'],ref); np.savez_compressed(f,k=k,L=L.astype('f4'),h=h.astype('f4'),s=s.astype('f4')); return L.astype('f4').astype(float),h.astype('f4').astype(float),s
-_S=Skin(B['brave']); _U={u:Skin(b) for u,b in B.items() if b['rest']!=B['brave']['rest']}      # bodies of other proportions
+_S=Skin(B['base']); _U={u:Skin(b) for u,b in B.items() if b['rest']!=B['base']['rest']}      # bodies of other proportions
 def glb(path,u,K,mov,mesh=True,slide=None):
     b=B[u]; rest=np.array(b['rest']); buf=bytearray(); V=[]; Ac=[]
     def acc(a,ty,ct,norm=False,target=None,mm=False):
@@ -90,7 +90,7 @@ if __name__=='__main__':
         r=iter(e.map(fitted,[(c,u) for u in _U for c in K],chunksize=2)); S={u:[next(r) for c in K] for u in _U}
         G=next(i for i,c in enumerate(K) if name(c)=='guard__fists_up'); W=world(S['shaman'][G][0]); ref=W[0],fkr(W,S['shaman'][G][1],np.array(B['shaman']['rest']))[0]; own=[i for i,c in enumerate(K) if name(c) in staff.HOLD]; assert len(own)==len(staff.HOLD); os.makedirs('data/staff',exist_ok=True); SL={}
         for i,(L,h,s) in zip(own,e.map(held,[(K[i],*S['shaman'][i],ref) for i in own])): S['shaman'][i]=(L,h); SL[K[i]['id']]=s
-        GW=next(c for c in K if name(c)=='guard__weapon_ready'); FOE=dict(brave=(B['brave'],*frames(K[G])),warrior=(B['warrior'],*frames(GW)),shaman=(B['shaman'],*S['shaman'][G]))
+        GW=next(c for c in K if name(c)=='guard__weapon_ready'); FOE=dict(brave=(B['brave'],*S['brave'][G]),warrior=(B['warrior'],*frames(GW)),shaman=(B['shaman'],*S['shaman'][G]))
         REACH={K[i]['id']:{u:staff.contact(K[i],*S['shaman'][i],SL[K[i]['id']],B['shaman'],*f)[0] for u,f in FOE.items()} for i in own if staff.HOLD[name(K[i])] in staff.BLOW}; print('her staff lands at',REACH)
     HITS={c['id']:{u:round(float(bone.touch(*S['warrior'][i],B['warrior'],*f)[round(c['hit']*24),0]),2) for u,f in FOE.items()} for i,c in enumerate(K) if c.get('atk')=='W'}; print('his bone lands at',HITS); assert all(x>.5 for h in HITS.values() for x in h.values())
     for c in D['clips']: c['for']=who.units(c,name(c),staff.HOLD)
@@ -121,7 +121,8 @@ if __name__=='__main__':
         for x in ret: m['then_armed' if x['armed'] else 'then']=name(x)
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)
     json.dump(dict(fps=D['fps'],joints=D['joints'],grips=['gripL','gripR'],moves=J),open('export/moves.json','w'),ensure_ascii=False,indent=1)
-    glb('export/moves.glb','brave',K,M,False)
+    glb('export/moves.glb','base',K,M,False)
     for u in B:
+        if u=='base': continue     # the figure the movements were made on: not a unit
         q=[i for i,c in enumerate(K) if u in c['for']]; m=S.get(u,M); glb(f'export/unit_{u}.glb',u,[K[i] for i in q],[m[i] for i in q],slide=SL if u=='shaman' else None)
     print(len(K),'movements,',sum(c['T'] for c in K),'frames')

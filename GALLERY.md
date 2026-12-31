@@ -19,7 +19,7 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03, the skirt</b></a><br>front, right side, back</td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>The Brave at work</b></a><br>in the pose theatre; axe, hammer and log are simple shapes</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02 (3D model)</b></a><br>candidate; the Brave with a flatter chest</td>

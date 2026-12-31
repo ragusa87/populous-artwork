@@ -414,7 +414,7 @@
    "contact_second": 0.292,
    "shaman": "holds her staff: rap",
    "shaman_distance": {
-    "brave": 1.46,
+    "brave": 1.41,
     "warrior": 1.42,
     "shaman": 1.47
    },
@@ -443,7 +443,7 @@
    "contact_second": 0.417,
    "shaman": "holds her staff: shove",
    "shaman_distance": {
-    "brave": 0.9,
+    "brave": 0.82,
     "warrior": 0.82,
     "shaman": 0.9
    },
@@ -467,7 +467,7 @@
    "held_or_set": "arm",
    "contact_second": 0.417,
    "warrior_distance": {
-    "brave": 1.11,
+    "brave": 1.09,
     "warrior": 1.06,
     "shaman": 1.13
    },
@@ -491,7 +491,7 @@
    "held_or_set": "arm",
    "contact_second": 0.75,
    "warrior_distance": {
-    "brave": 1.87,
+    "brave": 1.85,
     "warrior": 1.81,
     "shaman": 1.88
    },
@@ -520,7 +520,7 @@
    "contact_second": 0.5,
    "shaman": "holds her staff: jab",
    "shaman_distance": {
-    "brave": 1.48,
+    "brave": 1.35,
     "warrior": 1.43,
     "shaman": 1.5
    },

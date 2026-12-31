@@ -1,0 +1,210 @@
+{
+ "kind": "brave",
+ "model": "concept/universes/universe-a/generated/models/a_unit_brave_v03.glb",
+ "height": 1.6,
+ "top": 0.966,
+ "joints": {
+  "hips": [
+   0.001,
+   0.53,
+   0.006
+  ],
+  "spine": [
+   0.001,
+   0.592,
+   0.008
+  ],
+  "chest": [
+   0.001,
+   0.665,
+   0.002
+  ],
+  "neck": [
+   0.002,
+   0.802,
+   -0.012
+  ],
+  "head": [
+   0.003,
+   0.853,
+   -0.004
+  ],
+  "armL": [
+   0.086,
+   0.768,
+   -0.018
+  ],
+  "foreL": [
+   0.2,
+   0.769,
+   -0.018
+  ],
+  "handL": [
+   0.31,
+   0.769,
+   0.012
+  ],
+  "armR": [
+   -0.083,
+   0.768,
+   -0.018
+  ],
+  "foreR": [
+   -0.197,
+   0.769,
+   -0.021
+  ],
+  "handR": [
+   -0.307,
+   0.769,
+   0.01
+  ],
+  "thighL": [
+   0.045,
+   0.5,
+   0.004
+  ],
+  "shinL": [
+   0.046,
+   0.271,
+   0.002
+  ],
+  "footL": [
+   0.05,
+   0.049,
+   -0.014
+  ],
+  "thighR": [
+   -0.042,
+   0.5,
+   0.004
+  ],
+  "shinR": [
+   -0.043,
+   0.271,
+   0.002
+  ],
+  "footR": [
+   -0.045,
+   0.049,
+   -0.014
+  ]
+ },
+ "bind": {
+  "tripo_part_(2|3|4|14|23)": "head",
+  "tripo_part_10": [
+   "chest",
+   "neck",
+   "head"
+  ],
+  "tripo_part_22": [
+   "chest",
+   "neck"
+  ],
+  "tripo_part_0": [
+   "chest",
+   "spine",
+   "hips"
+  ],
+  "tripo_part_20": [
+   "spine",
+   "hips"
+  ],
+  "tripo_part_(11|12|13|19)": "skirt"
+ },
+ "tribe": [
+  "tripo_part_4_material",
+  "tripo_part_20_material",
+  "tripo_part_11_material",
+  "tripo_part_13_material",
+  "tripo_part_19_material"
+ ],
+ "lining": {
+  "colour": [
+   180,
+   115,
+   82
+  ],
+  "tubes": [
+   {
+    "part": "tripo_part_21",
+    "like": [
+     0.285,
+     0.322
+    ],
+    "from": 0.315,
+    "to": 0.4,
+    "size": [
+     0.86,
+     0.82,
+     0.76,
+     0.66,
+     0.5
+    ],
+    "end": [
+     0.046,
+     0.4,
+     -0.004
+    ],
+    "bind": [
+     "thighL",
+     "hips"
+    ]
+   },
+   {
+    "part": "tripo_part_15",
+    "like": [
+     0.285,
+     0.322
+    ],
+    "from": 0.315,
+    "to": 0.4,
+    "size": [
+     0.86,
+     0.82,
+     0.76,
+     0.66,
+     0.5
+    ],
+    "end": [
+     -0.043,
+     0.4,
+     -0.004
+    ],
+    "bind": [
+     "thighR",
+     "hips"
+    ]
+   }
+  ]
+ },
+ "skirt": {
+  "top": 0.86,
+  "full": 0.62,
+  "split": 0.14
+ },
+ "skin": [
+  {
+   "parts": "tripo_part_(15|21|9|18|5|7|24)",
+   "colour": [
+    186,
+    120,
+    86
+   ],
+   "even": 0.7
+  }
+ ],
+ "sleeve": {
+  "parts": "tripo_part_(8|16)",
+  "from": 0.075,
+  "to": 0.12
+ },
+ "under": [
+  {
+   "parts": "tripo_part_(15|21)",
+   "thin": 0.84,
+   "from": 0.285,
+   "to": 0.32
+  }
+ ]
+}

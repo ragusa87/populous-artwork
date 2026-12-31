@@ -35,7 +35,7 @@ const TR={blue:[47,98,201],red:[196,57,45]};
 // ---------- loading
 const got={},size={'data/bodies.json':1,'data/clips.json':1};
 async function load(u,w){const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);const rd=r.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;got[u]=n;const s=Object.values(got).reduce((a,b)=>a+b,0);$('lt').textContent='Loading the units: '+(s/1e6).toFixed(1)+' MB';$('lb').style.width=Math.min(97,s/BYTES*100)+'%'}return JSON.parse(await new Blob(ch).text())}
-const BYTES=8.8e6;
+const BYTES=10.1e6;
 const b64=(s,C)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new C(u.buffer)};
 // ---------- bodies
 const V=(x,y,z)=>new T.Vector3(x,y,z),geo={},mats={};
@@ -68,7 +68,7 @@ const PROP={
  log:()=>grp(me(cy(.07,.075,.95),WOOD,[0,0,0],[H,0,0]),me(cy(.058,.058,.956),M('#d8a868'),[0,0,0],[H,0,0]))};
 const PLANT=new Set(['idle','walk','_guard','strike','trade','kick','reel','_sway','_duck','_block','_parry','_catch','_hopback','taunt_hide','taunt_wave','taunt_punch']),STEP=.17;
 /* ground covered per second by a walking clip, for a unit of size 1: how fast its lowest foot goes back */
-function pace(c){if(c.pc)return c.pc;const o=[];let l=null;for(let i=0;i<c.T-1;i++){const s=sample(c,i/D.fps,1),y=[11,14].map(j=>{const r=B.brave.rest,q=s.q[0].clone(),p=s.h.clone();let par=0;for(const b of[j,j+1,j+2]){p.add(V(...r[b]).sub(V(...r[par])).applyQuaternion(q));q.multiply(s.q[b]);par=b}return p});const k=y[0].y<y[1].y?0:1;if(l&&l.k===k)o.push((l.p.z-y[k].z)*D.fps);l={k,p:y[k]}}o.sort((a,b)=>a-b);return c.pc=Math.max(.3,o[o.length>>1])}
+function pace(c){if(c.pc)return c.pc;const o=[];let l=null;for(let i=0;i<c.T-1;i++){const s=sample(c,i/D.fps,1),y=[11,14].map(j=>{const r=B.base.rest,q=s.q[0].clone(),p=s.h.clone();let par=0;for(const b of[j,j+1,j+2]){p.add(V(...r[b]).sub(V(...r[par])).applyQuaternion(q));q.multiply(s.q[b]);par=b}return p});const k=y[0].y<y[1].y?0:1;if(l&&l.k===k)o.push((l.p.z-y[k].z)*D.fps);l={k,p:y[k]}}o.sort((a,b)=>a-b);return c.pc=Math.max(.3,o[o.length>>1])}
 const RET={};
 /* the moment of the ready-made picture shown at t */
 function still_(c,t){const d=(c.T-1)/D.fps,r=FPSG[c.pose]||8;if(c.pics)return Math.min(c.pics,Math.floor(t*12+1e-6)+1)/(c.pics+1)*d;if(c.loop){const n=Math.max(1,Math.round(d*r));return(Math.floor(t/d*n+1e-6)%n)/n*d}return Math.min(d,Math.floor(t*r+1e-6)/r)}
@@ -135,7 +135,7 @@ const SPIRIT='combo:Spirit: out of the body, then spiralling up',fade=s=>{const 
 const gap=(c,k,u,foe)=>{const r=D.units[u]?.reach?.[c.id];return r?r[foe]??r.brave:(k==='w'?Math.max(.95,c.reach+.12):Math.max(.74,c.reach+.10))};
 // ---------- a pair of fighters
 /* ground covered per second by a shuffle, either way */
-function glide(c){if(c.gl)return c.gl;const o=[];let l=null;for(let i=0;i<c.T;i++){const s=sample(c,i/D.fps,1),y=[11,14].map(j=>{const r=B.brave.rest,q=s.q[0].clone(),p=s.h.clone();let par=0;for(const b of[j,j+1,j+2]){p.add(V(...r[b]).sub(V(...r[par])).applyQuaternion(q));q.multiply(s.q[b]);par=b}return p}),k=y[0].y<y[1].y?0:1;if(l&&l.k===k)o.push(Math.abs(l.p.z-y[k].z)*D.fps);l={k,p:y[k]}}o.sort((a,b)=>a-b);return c.gl=Math.max(.35,o[o.length>>1])}
+function glide(c){if(c.gl)return c.gl;const o=[];let l=null;for(let i=0;i<c.T;i++){const s=sample(c,i/D.fps,1),y=[11,14].map(j=>{const r=B.base.rest,q=s.q[0].clone(),p=s.h.clone();let par=0;for(const b of[j,j+1,j+2]){p.add(V(...r[b]).sub(V(...r[par])).applyQuaternion(q));q.multiply(s.q[b]);par=b}return p}),k=y[0].y<y[1].y?0:1;if(l&&l.k===k)o.push(Math.abs(l.p.z-y[k].z)*D.fps);l={k,p:y[k]}}o.sort((a,b)=>a-b);return c.gl=Math.max(.35,o[o.length>>1])}
 /* the same moves, done with her staff */
 const STAFF={'Straight right':'Staff to the head','Heavy punch':'Staff thrust','Two-hand shove':'Shove with the staff'},moveName=(e,me)=>me.stf&&STAFF[e[0]]||e[0];
 class Pair{
@@ -231,7 +231,7 @@ const OPENP=[];
 function filter(){document.querySelectorAll('#dg .card,#lib .card,#cg .card,#og .card').forEach(c=>{const id=c.dataset.id,k=st(id)==='keep';c.hidden=!c._o.ok()||(c.closest('#cg,#og')?false:{keep:!k,rest:k,mark:!pick[id],all:false}[opt.show])});document.querySelectorAll('#lib .pose,#lib section').forEach(x=>{x.hidden=!x.querySelector('.card:not([hidden])')});$('nod').hidden=!!document.querySelector('#dg .card:not([hidden])')}
 // ---------- page
 function seg(l,k,a,f){return `<fieldset><legend>${l}</legend><div class="seg">${a.map(([v,t])=>`<button id="${k}-${v}" data-k="${k}" data-val="${v}" aria-pressed="${String(opt[k])===String(v)}">${t}</button>`).join('')}</div></fieldset>`}
-function units(){const pickU=(id,l,v)=>`<label class="u" for="${id}"><b>${l}</b><select id="${id}">${[...Object.keys(NAMES),...Object.keys(B||{}).filter(k=>!NAMES[k])].filter(k=>k!=='wild'/* wildmen never fight */).map(k=>`<option value="${k}"${k===v?' selected':''}>${NAMES[k]||k}</option>`).join('')}</select></label>`;$('utl').innerHTML=pickU('ua','Blue unit',opt.a)+pickU('ub','Red unit',opt.b)+seg('Fight','match',[['story','One full fight'],['two','2 v 2'],['mix','2 v 2, mixed teams']])}
+function units(){const pickU=(id,l,v)=>`<label class="u" for="${id}"><b>${l}</b><select id="${id}">${[...Object.keys(NAMES),...Object.keys(B||{}).filter(k=>!NAMES[k]&&k!=='base')].filter(k=>k!=='wild'/* wildmen never fight */).map(k=>`<option value="${k}"${k===v?' selected':''}>${NAMES[k]||k}</option>`).join('')}</select></label>`;$('utl').innerHTML=pickU('ua','Blue unit',opt.a)+pickU('ub','Red unit',opt.b)+seg('Fight','match',[['story','One full fight'],['two','2 v 2'],['mix','2 v 2, mixed teams']])}
 function setCards(v){opt.cards=v;opt.unit=v==='own'?'own':opt.a;document.querySelectorAll('[data-k=cards]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.val===v));filter();once=1}
 function setUnits(a,b){const ch=a!==opt.a;opt.a=a;opt.b=b;$('ua').value=a;$('ub').value=b;if(opt.match==='story')big.n--;match();setCards(ch?'mine':opt.cards)}
 function ui(){units();$('ctl').innerHTML=`<button id="pp" aria-pressed="${opt.play}">${opt.play?'Pause':'Play'}</button>`+seg('Weapon','arm',[['bone','Bone'],['club','Club'],['sabre','Sabre']])+seg('Speed','speed',[['0.25','¼'],['0.5','½'],['1','1']])+seg('View','view',[['close','Close'],['game','Like in the game']])+seg('Sprite detail','detail',[['1','1×'],['2','2×'],['4','4×']])+seg('Between poses','trans',[['on','Smooth, ideal'],['game','Game pictures'],['off','Straight cut']]);
