@@ -87,6 +87,8 @@ if __name__=='__main__':
         r=iter(e.map(fitted,[(c,u) for u in _U for c in K],chunksize=2)); S={u:[next(r) for c in K] for u in _U}
         G=next(i for i,c in enumerate(K) if name(c)=='guard__fists_up'); W=world(S['shaman'][G][0]); ref=W[0],fkr(W,S['shaman'][G][1],np.array(B['shaman']['rest']))[0]; own=[i for i,c in enumerate(K) if name(c) in staff.HOLD]; assert len(own)==len(staff.HOLD); os.makedirs('data/staff',exist_ok=True); SL={}
         for i,(L,h,s) in zip(own,e.map(held,[(K[i],*S['shaman'][i],ref) for i in own])): S['shaman'][i]=(L,h); SL[K[i]['id']]=s
+        GW=next(c for c in K if name(c)=='guard__weapon_ready'); FOE=dict(brave=(B['brave'],*frames(K[G])),warrior=(B['warrior'],*frames(GW)),shaman=(B['shaman'],*S['shaman'][G]))
+        REACH={K[i]['id']:{u:staff.contact(K[i],*S['shaman'][i],SL[K[i]['id']],B['shaman'],*f)[0] for u,f in FOE.items()} for i in own if staff.HOLD[name(K[i])] in staff.BLOW}; print('her staff lands at',REACH)
     M=[frames(c) for c in K]; D['units']={}
     for u,s in S.items():
         bad=[name(c) for c,(L,h) in zip(K,s) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,(u,bad)
@@ -94,6 +96,7 @@ if __name__=='__main__':
         for c,(L,h) in zip(K,s): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
         D['units'][u]=dict(off=off,data=base64.b64encode(b''.join(out)).decode())
     D['units']['shaman']['slide']={i:s.round(3).tolist() for i,s in SL.items()} # her poses, and where her hand is on the staff
+    D['units']['shaman']['reach']=REACH # how far apart the two stand when her staff lands
     json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
     if '--page' in sys.argv: sys.exit()
     J=[]
@@ -103,6 +106,7 @@ if __name__=='__main__':
         if c.get('prop') and c['prop'] not in('water','shore'): m['held_or_set']=c['prop']     # water belongs to the game's ground
         if 'hit' in c: m['contact_second']=c['hit']
         if name(c) in staff.HOLD: m['shaman']='holds her staff: '+staff.HOLD[name(c)]
+        if c['id'] in REACH: m['shaman_distance']=REACH[c['id']]
         for x in ret: m['then_armed' if x['armed'] else 'then']=name(x)
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)
     json.dump(dict(fps=D['fps'],joints=D['joints'],grips=['gripL','gripR'],moves=J),open('export/moves.json','w'),ensure_ascii=False,indent=1)

@@ -17,11 +17,12 @@ GUARD=dict(g=(-.18,.85,.18),d=(.5,.8,.33),two=.34)                        # both
 HOLD={'idle__calm_breathing':'plant','idle__relaxed_slow':'plant','idle__hands_on_hips':'plant','walk__natural_stride':'stick','pray__one_knee_head_down':'knee','pray__deep_bow_to_the_ground':'offer',
  'cast__leap_and_thrust':'thrust','cast__raise_the_staff':'as made','cast__long_summoning':'raised','cast__hovering_incantation':'as made','victory__jumping_for_joy':'cheer','jump__take_off_and_landing':'leap',
  'guard__fists_up':'guard','step__shuffle_forward':'guard','back__shuffle_back':'guard','sway__lean_back':'guard','strike__two_hand_shove':'shove','strike__straight_right':'rap','trade__heavy_punch':'jab','kick__push_kick_to_the_belly':'kick','kick__roundhouse':'kick',
- 'reel__hit_in_the_chest':'guard','reel__hit_in_the_face':'guard','reel__heavy_recoil':'guard','reel__folded_by_a_belly_blow':'guard','reel__spun_by_a_blow_to_the_jaw':'guard','shoved__knocked_onto_the_backside':'knocked down','hack__heavy_swings':'as made',
+ 'reel__hit_in_the_chest':'guard','reel__hit_in_the_face':'guard','reel__heavy_recoil':'guard','reel__folded_by_a_belly_blow':'lean','reel__spun_by_a_blow_to_the_jaw':'guard','shoved__knocked_onto_the_backside':'knocked down','hack__heavy_swings':'as made',
  **{'return__after_'+k:'guard' for k in('straight_right','heavy_punch','hit_in_the_chest','hit_in_the_face','heavy_recoil','folded_by_a_belly_blow','knocked_onto_the_backside')},
  'fall__dramatic_death':'die','carbonized__jolted_then_topples':'stiff','drown__going_under_one_hand_up':'drown','flung__tilted_spin_head_low':'thrown','tumble__forward_rolls':'roll','combo__lands_rolling_gets_up':'roll, up',
  'spirit__sitting_up_out_of_the_body':'ghost','spirit__spiralling_up':'ghost','combo__spirit_out_of_the_body_then_spiralling_up':'ghost','pedal__forward_for_boats':'seat','pedal__backward_for_balloons':'seat'}
 FREE=('drown','roll','roll, up','thrown')   # the ground does not stop the staff
+BLOW=('rap','jab','shove')                  # the staff strikes: see contact()
 LOOSE=('roll',)                             # rolling: it may pass through her (owner)
 def ease(x): x=np.clip(x,0,1); return x*x*(3-2*x)
 def yaw(W): f=R.from_quat(W).apply([0,0,1]); return R.from_rotvec(np.arctan2(f[:,0],f[:,2])[:,None]*[0,1,0])
@@ -46,11 +47,12 @@ def wish(how,c,W,P,ref):
     if how=='leap':
         g=P[:,2]*[1,1,1]+Y.apply((-.31,-.12,.18)); g[:,1]=np.minimum(g[:,1],P[:,8,1]-.10); floor=P[:,[13,16],1].min(1)-.1; return g,o(N(np.array((-.06,1,.05)))),np.clip(g[:,1]-np.maximum(floor,0)-.58,0,.36),two
     if how=='guard': return G,GD,0*one,GUARD['two']*one
-    if how in('jab','shove'):
-        h=c.get('hit') or .4; e=ease(1-np.abs(t-h)/np.where(t<h,.26,.42)); fw=Y.apply((0,0,1)); d=cg.apply(N(np.array((.22,.18,1.)))) if how=='jab' else Y.apply(N(np.array((1.,.3,.12))))
-        return G+e[:,None]*(fw*.13+(Y.apply((-.15,.06,0)) if how=='jab' else o((0,.1,0)))),N(mix(GD,d,e)),0*one,.34*(1-ease(e*2.5) if how=='jab' else one)
-    if how=='rap': # the head of the staff comes down in front of her
-        h=c.get('hit') or .4; e=ease(1-np.abs(t-h)/np.where(t<h,.26,.42)); hp=yaw(W[:,0]); return mix(G,P[:,8]+hp.apply((-.15,-.06,.28)),e),N(mix(GD,hp.apply(N(np.array((.05,.8,.6)))),e)),0*one,.34*(1-ease(e*2.5))
+    if how in BLOW: # the staff is what hits: drawn back, then its head (or, for the shove, its middle) is on the enemy at the moment of contact
+        h=c['hit']; hp=yaw(W[:,0]); k=int(round(h*24)); q=lambda v:np.tile(P[k,0]*[1,0,1]+hp[k].apply(v),(T,1)); e=ease((t-h+.15)/.15)*ease((h+.42-t)/.34); b=ease((t-h+.40)/.16)*ease((h-.02-t)/.14); u=lambda v:o(hp[k].apply(N(np.array(v,float)))) # e: on the enemy, b: drawn back
+        G0,D0,s0,G1,D1,s1,l1=dict(rap=((-.22,1.10,.05),(-.25,1,-.35),-.05,(-.13,1.03,.36),(.10,.30,1),0,0),jab=((-.26,.86,-.10),(.05,.30,1),.30,(-.31,.90,.06),(.17,.16,1),.32,0),shove=((-.18,.92,.17),(1,.25,.05),0,(-.17,.98,.42),(1,.10,.04),0,.34))[how]
+        g=mix(mix(G,q(G0) if how!='jab' else P[:,0]*[1,0,1]+o(G0),b),q(G1),e); d=N(mix(mix(GD,u(D0),b),u(D1),e)); m=np.maximum(e,b); return g,d,s0*b*(1-e)+s1*e,.34*(1-ease(m*2.5)*(l1==0))
+    if how=='lean': # hit in the belly: the staff goes to her right, on the ground, and she hangs on to it
+        e=ease(t/.10)*ease((t[-1]-t)/.24); return mix(G,P[:,0]*[1,0,1]+o((-.32,.80,.26)),e),N(mix(GD,o(N(np.array((-.08,1,.05)))),e)),.24*e,.34*(1-ease(e*2.5))
     if how=='kick': # out of the way of the leg: upright at her right, the left hand lets go
         e=ease(t/.22)*ease((t[-1]-t)/.24); hp=yaw(W[:,0]); return mix(G,P[:,8]+hp.apply((-.24,-.20,.12)),e),N(mix(GD,hp.apply(N(np.array((-.25,1,.05)))),e)),0*one,.34*(1-ease(e*2.5))
     if how=='knocked down':
@@ -86,10 +88,12 @@ def solve(name,c,L,hip,body,ref):
     core=[P[:,0],P[:,1],P[:,2],P[:,3],P[:,4]+R.from_quat(W[:,4]).apply((0,.12,0)),(P[:,2]+P[:,3])/2]+[P[:,a]*(1-k)+P[:,b]*k for a,b in((11,12),(14,15),(12,13),(15,16)) for k in(.15,.4,.65,.9)]; cr=np.array([.09,.09,.09,.05,.09,.08]+[.055]*8+[.035]*8)
     S=np.concatenate([S,np.stack(core,1)],1).astype('f4'); rad=np.concatenate([np.full(ok.sum(),.014),cr]).astype('f4'); fr=slice(0,n); lim=RS+.010; hard=0. if how in LOOSE else 1.
     B=[S[t] for t in range(n)]; P_,W_=P[fr],W[fr]; g0,d0,s_,tw=g0[fr],d0[fr],sl[fr],two[fr]
+    sure=np.ones((n,1))
+    if how in BLOW: sure+=3*np.exp(-((np.arange(n)/24-c['hit'])/.05)**2)[:,None]
     def res(x):
         x=x.reshape(n,7); g,dv,psi=x[:,:3],x[:,3:6],x[:,6]; m=np.linalg.norm(dv,axis=1); d=dv/m[:,None]; E,H,M,far,near,al=arm(P_,W_,g,d,psi,'R',rest); C=g[:,None]+d[:,None]*(ZS[None,:,None]-s_[:,None,None])
         v=Sn-g[:,None].astype('f4'); z=np.clip(np.einsum('tva,ta->tv',v,d.astype('f4'))+s_[:,None],ZS[0],ZS[-1]); q=np.sqrt(((v-(z-s_[:,None])[...,None]*d[:,None])**2).sum(2)); u=(z-ZS[0])/(ZS[1]-ZS[0]); k0=np.minimum(u.astype(int),16); hit=np.maximum(0,lim[k0]+(lim[k0+1]-lim[k0])*(u-k0)+rad[None]-q); bn=(u*.4999).astype(int)+np.arange(n)[:,None]*9; col=np.sqrt(np.bincount(bn.ravel(),(hit**2).ravel(),n*9).reshape(n,9)+1e-10)*30*hard
-        flo=np.maximum(0,RS*.8-C[:,:,1])*(0 if how in FREE else 18); r=[2.2*(g-g0),1.3*(d-d0),(m-1)[:,None],.10*psi[:,None],col,flo,30*np.maximum(0,far+.004)[:,None],15*np.maximum(0,near)[:,None],1.6*np.maximum(0,np.abs(al)-.55)[:,None]]
+        flo=np.maximum(0,RS*.8-C[:,:,1])*(0 if how in FREE else 18); r=[2.2*sure*(g-g0),1.3*sure*(d-d0),(m-1)[:,None],.10*psi[:,None],col,flo,30*np.maximum(0,far+.004)[:,None],15*np.maximum(0,near)[:,None],1.6*np.maximum(0,np.abs(al)-.55)[:,None]]
         if both: E2,H2,_,far2,near2,al2=arm(P_,W_,g+d*np.maximum(tw,.05)[:,None],d,0*psi,'L',rest); k=ease(tw/.2)[:,None]; r+=[18*k*np.maximum(0,far2+.004)[:,None],10*k*np.maximum(0,near2)[:,None],.8*k*np.maximum(0,np.abs(al2)-.6)[:,None]]
         z=np.concatenate([g-g0,d-d0,.25*psi[:,None],g*.35,d*.2],1); v=(np.roll(z,-1,0)-z); a=np.roll(z,-1,0)+np.roll(z,1,0)-2*z
         if not loop: v[-1]=0; a[0]=a[-1]=0
@@ -114,6 +118,14 @@ def solve(name,c,L,hip,body,ref):
     put('R',g,d,psi,np.ones(T))
     if both: put('L',g+d*np.maximum(two,.05)[:,None],d,0*psi,ease(two/two.max()))
     return local(W2),hip,sl,best.cost/n
+def contact(c,L,hip,slide,body,foe,fL,fh):
+    """how far apart the two must stand for the staff to land at the moment of contact: the nearest distance at which it goes 2 cm in, on a foe on guard"""
+    k=int(round(c['hit']*24)); W=world(L[k:k+1]); P=fkr(W,hip[k:k+1],np.array(body['rest'])); h=R.from_quat(W[0,10]); g=P[0,10]+h.apply(OFF['R']); d=h.apply((0,0,1)); z=np.linspace(FOOT,.80,60); A=g+d*(z-slide[k])[:,None]; ra=np.interp(z,ZS,RS)-.02
+    r=np.array(foe['rest']); V,J,w=points(foe,.02); keep=~np.isin(J[:,0],(6,7,9,10)); W=world(fL[:1]); X=skin(V[keep],J[keep],w[keep],W,fkr(W,fh[:1],r),r)[0]*[-1,1,-1] # face to face; his arms do not count
+    for D in np.arange(2.2,.5,-.01):
+        q=np.linalg.norm(X[:,None]+[0,0,D]-A[None],axis=2)-ra
+        if q.min()<0: a,b=np.unravel_index(q.argmin(),q.shape); return round(float(D),2),round(float(X[a,1]),2),round(float(z[b]),2)
+    raise ValueError('never lands')
 def crossing(body,L,hip,slide,skip=()):
     """on the whole mesh: how many triangles the core of the staff crosses, per frame, right forearm and hand left out"""
     rest=np.array(body['rest']); V=b64(body['pos'],'<i2').reshape(-1,3)/1e4; J=b64(body['ji'],'u1').reshape(-1,4); w=b64(body['jw'],'u1').reshape(-1,4)/255; I=b64(body['idx'],'<u2').reshape(-1,3); W=world(L); P=fkr(W,hip,rest); X=skin(V,J,w,W,P,rest); own=np.isin(J[I[:,0],0],(9,10)+tuple(skip)); I=I[~own]; h=R.from_quat(W[:,10]); out=[]; low=[]
@@ -129,7 +141,7 @@ if __name__=='__main__':
     import export as X
     B=X.B['shaman']; U=X.D['units']['shaman']; raw=b64(U['data'],'<i2').reshape(-1,71).astype(float); bad=0
     global one
-    def one(c): a=raw[U['off'][str(c['id'])]:][:c['T']]; n=X.name(c); h=HOLD[n]; return n,h,*crossing(B,N(a[:,:68].reshape(-1,17,4)),a[:,68:]/8000,np.array(U['slide'][str(c['id'])]),(6,7) if h in('guard','rap','kick','jab','shove','offer','knocked down') else ())
+    def one(c): a=raw[U['off'][str(c['id'])]:][:c['T']]; n=X.name(c); h=HOLD[n]; return n,h,*crossing(B,N(a[:,:68].reshape(-1,17,4)),a[:,68:]/8000,np.array(U['slide'][str(c['id'])]),(6,7) if h in('guard','lean','rap','kick','jab','shove','offer','knocked down') else ())
     K=[c for c in X.kept() if X.name(c) in HOLD]
     with ProcessPoolExecutor() as e:
         for n,h,x,lo in e.map(one,K):

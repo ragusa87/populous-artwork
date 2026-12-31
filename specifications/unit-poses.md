@@ -170,7 +170,9 @@ sits down to listen, taunts, waits `stranded` or runs in `panic` (she walks). He
 the blows, `reel`, `shoved`, `hack`, `fall`, `drown`, `flung`, `tumble`, `carbonized`, `spirit`, `pedal`, `victory`.
 
 **She always holds her staff** (owner, 2026-12-31), and it never goes through her: hand, wrist and arm adapt. Only exception:
-`tumble`. She leans on it standing, walks with it as a stick, fights with both hands on it, lays it across before her in the deep bow,
+`tumble`. **Her blows land with it** (owner, 2026-12-31): `strike` is a blow of the staff's stone on the head, `trade` a lunging thrust
+to the chest, the shove pushes with the staff across. Kicks stay kicks, the staff held aside. The two blows are made for fighters about
+1.45 m apart: the game's fixed fight distance (179 of 512 per cell, a unit being 0.39 cell tall). She leans on it standing, walks with it as a stick, fights with both hands on it, lays it across before her in the deep bow,
 and falls with it at her side. How each pose holds it: `tools/pose-theatre/staff.py`.
 
 ### Differences with the game

@@ -304,6 +304,11 @@
    "made_for": "brave",
    "contact_second": 0.292,
    "shaman": "holds her staff: rap",
+   "shaman_distance": {
+    "brave": 1.46,
+    "warrior": 1.45,
+    "shaman": 1.47
+   },
    "then": "return__after_straight_right",
    "source": "Universal Animation Library 1 (free)",
    "original": "Punch_Cross",
@@ -320,6 +325,11 @@
    "made_for": "brave",
    "contact_second": 0.417,
    "shaman": "holds her staff: shove",
+   "shaman_distance": {
+    "brave": 0.9,
+    "warrior": 0.84,
+    "shaman": 0.9
+   },
    "then_armed": "return__after_two_hand_shove_armed",
    "source": "Made for this project",
    "original": "",
@@ -368,6 +378,11 @@
    "made_for": "brave",
    "contact_second": 0.5,
    "shaman": "holds her staff: jab",
+   "shaman_distance": {
+    "brave": 1.48,
+    "warrior": 1.45,
+    "shaman": 1.5
+   },
    "then": "return__after_heavy_punch",
    "source": "KayKit Character Animations 1.1",
    "original": "Melee_Unarmed_Attack_Punch_A",
@@ -460,7 +475,7 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
-   "shaman": "holds her staff: guard",
+   "shaman": "holds her staff: lean",
    "then": "return__after_folded_by_a_belly_blow",
    "then_armed": "return__after_folded_by_a_belly_blow_armed",
    "source": "Made for this project",

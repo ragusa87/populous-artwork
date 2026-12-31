@@ -7,7 +7,7 @@ moments a second. Made by [export.py](../export.py); do not edit by hand.
 |---|---|
 | `moves.glb` | the skeleton and the movements, no body |
 | `unit_brave.glb`, `unit_warrior.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
-| `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them |
+| `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `moves.json` | for each movement: pose, loop or not, length, number of pictures for the game, moment of contact, which return follows (`then`, or `then_armed` with a weapon), source and licence |
 
