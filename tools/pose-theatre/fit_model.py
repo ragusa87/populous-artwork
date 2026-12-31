@@ -4,7 +4,13 @@
     python3 fit_model.py add     light.json units/<kind>.json        writes the body; then run export.py
 units/<kind>.json: kind; height in metres (rest pose, from the feet to the top of the head, without feathers or hat);
 top: where that head top is in the model's own units; joints: 17 points in the model's own units; bind: which joints a part may
-follow, by part name (a joint, a list, or "skirt"); tribe: the names of the materials in tribe colour."""
+follow, by part name (a joint, a list, or "skirt"); tribe: the names of the materials in tribe colour.
+arms (if the owner wants them longer): add, the length to add to each arm; between, the stretches of bare arm that take it, as
+distances from the middle, so that bracelets and hands keep their shape; parts, the pattern of the arm parts. All in the model's
+own units; joints are given before lengthening.
+under (what clothes hide, so that no hole and no skin shows when the unit moves): a list of
+  {parts, tuck: how far the lower edge goes down inside the clothes, edge: height of that edge band}  and
+  {parts, thin: thickness left (0.7), from, to: the heights between which the limb gets thinner}."""
 import sys,json,base64,io,re
 import numpy as np
 from PIL import Image,ImageDraw
@@ -20,6 +26,23 @@ if cmd=='guess':
         if len(q)>8: j[i,2]=(q[:,2].min()+q[:,2].max())/2
     json.dump(dict(kind='NAME',height=1.62,top=round(top,4),joints={n:j[i].round(4).tolist() for i,n in enumerate(J)},bind={},tribe=[]),open(uf,'w'),indent=1); print('correct by hand:',uf); sys.exit()
 U=json.load(open(uf)); R0=np.array([U['joints'][n] for n in J],float)
+if U.get('arms'):
+    a=U['arms']; mid=R0[0,0]; x=np.linspace(0,1.2*max(abs(A[:,0]-mid)),4001); m=(x[1:]+x[:-1])/2; st=lambda a,b,v:(lambda u:u*u*(3-2*u))(np.clip((v-a)/(b-a),0,1))
+    w=sum(st(f,f+.006,m)*(1-st(t-.006,t,m)) for f,t in a['between']); new=np.concatenate([[0],np.cumsum((1+a['add']*w/(w@np.diff(x)))*np.diff(x))]); far=lambda v:mid+np.sign(v-mid)*np.interp(np.abs(v-mid),x,new)
+    print('bare arm stretched',round(1+a['add']/sum(t-f for f,t in a['between']),2),'times')
+    for m in parts:
+        if re.fullmatch(a['parts'],m['name']): m['p'][:,0]=far(m['p'][:,0])
+    R0[5:11,0]=far(R0[5:11,0]); A=np.concatenate([m['p'] for m in parts]); lo,hi=A.min(0),A.max(0)
+for q in U.get('under',[]):
+    for m in parts:
+        if not re.fullmatch(q['parts'],m['name']): continue
+        P=m['p']
+        if 'tuck' in q:
+            c=P.mean(0); a=np.arctan2(P[:,2]-c[2],P[:,0]-c[0]); b=((a+np.pi)/(2*np.pi)*24).astype(int)%24; low=np.array([P[b==i,1].min() if (b==i).any() else 9e9 for i in range(24)])[b]; w=np.clip(1-(P[:,1]-low)/q['edge'],0,1)
+            P[:,1]-=w*q['tuck']; P[:,[0,2]]+=(c[[0,2]]-P[:,[0,2]])*w[:,None]*.06
+        else:
+            s='L' if P[:,0].mean()>R0[0,0] else 'R'; h,k=R0[I['thigh'+s]],R0[I['shin'+s]]; t=np.clip((P[:,1]-k[1])/(h[1]-k[1]),0,1)[:,None]; ax=k+(h-k)*t; u=np.clip((P[:,1]-q['from'])/(q['to']-q['from']),0,1); f=1-(1-q['thin'])*(u*u*(3-2*u))[:,None]
+            P[:,[0,2]]=ax[:,[0,2]]+(P-ax)[:,[0,2]]*f
 if cmd=='picture':
     H=900; s=(H-60)/(hi[1]-lo[1]); W=[int((hi[a]-lo[a])*s)+60 for a in(0,2)]; im=Image.new('RGB',(sum(W),H),'#e9dcc0'); d=ImageDraw.Draw(im); o=0
     for a,w in zip((0,2),W):

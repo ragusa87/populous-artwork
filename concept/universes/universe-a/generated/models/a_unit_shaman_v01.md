@@ -35,6 +35,11 @@ Image to 3D. Text hint, if any, to fill in.
 - **Every feather is a part**, and so are the top, the sash and the mask: easy to recolour.
 - The crown and the turquoise face make her the Shaman even at 34 px.
 
+**Done in [tools/pose-theatre](../../../../../tools/pose-theatre/README.md)** (2026-12-31, settings in `units/shaman.json`, this file
+unchanged): skeleton, all the chosen movements, arms lengthened as the owner asked, and the blue of her clothes and side feathers
+turned to the tribe's colour. Result: `export/unit_shaman.glb`. The list below is what was planned before that; still open: the
+half-mask and the staff.
+
 **To do before the game's unit baker** (it takes a rigged, animated model and turns it into sprites):
 - **Join the 68 parts**: they are open shells side by side, and would split at the joints once she moves.
 - **Rig and animations**: idle, walk, pray, cast, fall, drown.

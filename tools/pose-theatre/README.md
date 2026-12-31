@@ -33,7 +33,7 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
 
 - `poses.py`: every variation, as body positions at a few moments, or taken from a library.
 - `rig.py`, `arms.py`: the shared skeleton of 17 joints, arm and leg solving, moving library clips onto it.
-- `bodies.py`, `shaman.py`: the clay test figures and the Shaman, simplified, in `data/`.
+- `bodies.py`: the clay test figures. The Shaman is a real model, `a_unit_shaman_v01.glb`, settings in `units/shaman.json`.
 - `returns.py`: the short returns to guard, and the steps with a weapon in hand.
 - `out.py`: writes `page/data/clips.json`.
 - `adapt.py`: fits a movement to a body of other proportions. `export.py`: writes [export/](export/README.md), the files to reuse.

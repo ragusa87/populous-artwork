@@ -1,14 +1,20 @@
 {
-  "kind": "shaman",
-  "glb": "../export/unit_shaman.glb",
-  "head": 1.62,
-  "tribe": [],
-  "poses": {
-    "idle": "idle__calm_breathing",
-    "walk": "walk__natural_stride",
-    "pray": "pray__deep_bow_to_the_ground",
-    "cast": "cast__raise_the_staff",
-    "fall": "fall__dramatic_death",
-    "drown": "drown__going_under_one_hand_up"
-  }
+ "kind": "shaman",
+ "glb": "../export/unit_shaman.glb",
+ "head": 1.6,
+ "tribe": [
+  "tribe"
+ ],
+ "poses": {
+  "idle": "idle__calm_breathing",
+  "walk": "walk__natural_stride",
+  "pray": "pray__deep_bow_to_the_ground",
+  "cast": "cast__raise_the_staff",
+  "fall": "fall__dramatic_death",
+  "drown": "drown__going_under_one_hand_up"
+ },
+ "tribe_hue": [
+  190,
+  262
+ ]
 }

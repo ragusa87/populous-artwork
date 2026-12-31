@@ -38,7 +38,7 @@ python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fi
 ```
 
 **Look at both pictures** (`fit.png`, the joints; `fit_parts.png`, the parts with their numbers), correct
-`units/<kind>.json`, and draw again until it is right. The guess is only a start. Example: `units/shaman_v01.json`.
+`units/<kind>.json`, and draw again until it is right. The guess is only a start. Example: `units/shaman.json`.
 
 - `joints`: shoulder, elbow and wrist in the middle of the arm; hip joints inside the pelvis, not at the belt; `head` at the top
   of the neck; `foot` at the ankle. Left (`L`) is the unit's own left, +X.
@@ -57,8 +57,12 @@ python3 fit_model.py add <scratch>/light.json units/<kind>.json
 To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
 original as `brave` and name the new model otherwise (`brave_v01`).
 
-Shorter arms than the shared body are normal: `adapt.py` handles them. `shaman.py` shows how arms were made longer on the
-owner's request.
+Shorter arms than the shared body are normal: `adapt.py` handles them. Two more settings, both used in `units/shaman.json`:
+
+- `arms`: longer arms, **only if the owner asks**. The bare skin between the bracelets takes the length, so bracelets and hands
+  keep their shape. Up to about 1.6 times the skin's length was fine on the Shaman.
+- `under`: for models made of open parts. `tuck` pushes the lower edge of the belly inside the belt (cures pinholes at the
+  waist); `thin` makes the thigh thinner under the skirt (cures skin showing through in a stride).
 
 ## 3. Fit the movements, and judge them
 
@@ -76,7 +80,9 @@ The movements themselves are the owner's choice: do not change one to hide a fau
 ## 4. Draw the pictures
 
 Copy `bake/shaman.json` to `bake/<kind>.json`: `glb`, `head` (the `height` of step 2), `tribe` (`["tribe"]` if step 2 named some),
-`armed` (`true` for a unit that goes back to guard with a weapon), and `poses`: the game's pose and the movement to use.
+`tribe_hue` (the hues, in degrees, that
+turn to the tribe's colour inside those materials, `[190, 262]` for blue, so painted trim stays; without it the whole material
+turns), `armed` (`true` for a unit that goes back to guard with a weapon), and `poses`: the game's pose and the movement to use.
 Which poses a unit needs: [unit-poses.md](../../../specifications/unit-poses.md). Names: `export/moves.json`. When several
 versions of a pose were kept, ask the owner which one, or whether to use them all.
 

@@ -1,5 +1,5 @@
 {
- "kind": "shaman_v01",
+ "kind": "shaman",
  "height": 1.6,
  "top": 0.885,
  "joints": {
@@ -34,12 +34,12 @@
    0.0016
   ],
   "foreL": [
-   0.158,
+   0.144,
    0.643,
    -0.0046
   ],
   "handL": [
-   0.232,
+   0.217,
    0.643,
    0.0086
   ],
@@ -49,12 +49,12 @@
    0.0002
   ],
   "foreR": [
-   -0.158,
+   -0.144,
    0.643,
    -0.0045
   ],
   "handR": [
-   -0.232,
+   -0.217,
    0.643,
    0.0087
   ],
@@ -96,7 +96,7 @@
    "neck"
   ],
   "tripo_part_(2|4|7|3|62|55|48|8|35|58|60|63|65)": "skirt",
-  "tripo_part_(6|44|32)": [
+  "tripo_part_(6|44|32|51|56)": [
    "chest",
    "spine",
    "hips"
@@ -104,7 +104,50 @@
  },
  "tribe": [
   "tripo_part_2_material_001_12",
+  "tripo_part_3_material_001_23",
   "tripo_part_4_material_001_34",
-  "tripo_part_6_material_001_56"
+  "tripo_part_6_material_001_56",
+  "tripo_part_7_material_001_65",
+  "tripo_part_8_material_001_66",
+  "tripo_part_17_material_001_9",
+  "tripo_part_25_material_001_18",
+  "tripo_part_28_material_001_21",
+  "tripo_part_35_material_001_29",
+  "tripo_part_43_material_001_38",
+  "tripo_part_48_material_001_43",
+  "tripo_part_55_material_001_51",
+  "tripo_part_58_material_001_54",
+  "tripo_part_60_material_001_57",
+  "tripo_part_62_material_001_59",
+  "tripo_part_63_material_001_60",
+  "tripo_part_65_material_001_62"
+ ],
+ "model": "concept/universes/universe-a/generated/models/a_unit_shaman_v01.glb",
+ "arms": {
+  "add": 0.056,
+  "between": [
+   [
+    0.075,
+    0.106
+   ],
+   [
+    0.13,
+    0.192
+   ]
+  ],
+  "parts": "tripo_part_(13|14|15|27|33|38|45|46|47|49|50|52)"
+ },
+ "under": [
+  {
+   "parts": "tripo_part_(32|51|56)",
+   "tuck": 0.035,
+   "edge": 0.012
+  },
+  {
+   "parts": "tripo_part_(11|12)",
+   "thin": 0.6,
+   "from": 0.24,
+   "to": 0.32
+  }
  ]
 }

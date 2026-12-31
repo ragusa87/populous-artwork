@@ -15,7 +15,12 @@ await g.setContent('<html></html>');await g.addScriptTag({path:three});await g.a
 const t0=Date.now(),r=await g.evaluate(async({b64,cfg,L})=>{const T=THREE,W=480,H=384,FX=240,FY=296,OUT=[30,18,10,255];
  const buf=Uint8Array.from(atob(b64),c=>c.charCodeAt(0)).buffer,G=await new Promise((k,e)=>new T.GLTFLoader().parse(buf,'',k,e)),sc=new T.Scene(),root=new T.Group();root.add(G.scene);sc.add(root);
  sc.add(new T.HemisphereLight(0xffffff,0xb8a898,.62));const d=new T.DirectionalLight(0xffffff,.85);d.position.set(-3,6,5);sc.add(d);
- const names=new Set();G.scene.traverse(o=>{if(!o.isMesh)return;o.frustumCulled=false;names.add(o.material.name);if(cfg.tribe.includes(o.material.name)){o.material=o.material.clone();o.material.map=null;o.material.color.setRGB(.75,0,.75).convertSRGBToLinear()}});
+ const names=new Set();G.scene.traverse(o=>{if(!o.isMesh)return;o.frustumCulled=false;names.add(o.material.name);if(cfg.tribe.includes(o.material.name)){o.material=o.material.clone();const im=o.material.map&&o.material.map.image;
+  if(!im||!cfg.tribe_hue){o.material.map=null;o.material.color.setRGB(.75,0,.75).convertSRGBToLinear();return}
+  // only the tribe colour of the texture turns to the key hue (pink, 300 degrees), its shading kept: the trim stays as painted
+  const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.drawImage(im,0,0);const I=x.getImageData(0,0,c.width,c.height),p=I.data,[h0,h1]=cfg.tribe_hue;
+  for(let i=0;i<p.length;i+=4){const r=p[i],g=p[i+1],b=p[i+2],M=Math.max(r,g,b),d=M-Math.min(r,g,b);if(d<M*.18)continue;const h=((M===r?(g-b)/d+6:M===g?(b-r)/d+2:(r-g)/d+4)*60)%360;if(h<h0||h>h1)continue;p[i]=p[i+2]=Math.min(255,M*1.15);p[i+1]=Math.max(0,M-Math.max(d,M*.6))}
+  x.putImageData(I,0,0);const t=new T.CanvasTexture(c);t.flipY=o.material.map.flipY;t.encoding=T.sRGBEncoding;o.material.map=t}});
  const miss=cfg.tribe.filter(n=>!names.has(n));if(miss.length)throw Error('no material '+miss+' (there are: '+[...names]+')');
  const rr=new T.WebGLRenderer({antialias:false,alpha:true,preserveDrawingBuffer:true});rr.outputEncoding=T.sRGBEncoding;rr.setPixelRatio(1);rr.setSize(W,H);rr.setClearColor(0,0);
  const px=4*34/cfg.head,cam=new T.OrthographicCamera(-FX/px,(W-FX)/px,FY/px,-(H-FY)/px,.1,80),a=Math.PI/6;cam.position.set(0,Math.sin(a)*30,Math.cos(a)*30);cam.lookAt(0,0,0);
