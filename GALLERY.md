@@ -14,6 +14,18 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02 (3D model)</b></a><br>candidate; the Brave with a flatter chest</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02, all round</b></a><br>candidate; the same model</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_chest.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_chest.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02, the chest</b></a><br>v01 above, v02 below</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v01.md"><b>a_unit_brave_v01 (3D model)</b></a><br>candidate; the Brave by parts, textured, Tripo3D</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v01.md"><b>a_unit_brave_v01, all round</b></a><br>candidate; the same model</td>
+<td width="50%"></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04.md"><b>a_unit_brave_turnaround_v04, the sheet</b></a><br>candidate; the Brave, non-binary, in a tunic, empty hands</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_brave_turnaround_v04.md"><b>a_unit_brave_turnaround_v04, front</b></a><br>candidate; T-pose for Tripo3D, arms lengthened</td>
 </tr>
