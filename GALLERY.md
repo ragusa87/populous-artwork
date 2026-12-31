@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.md"><b>a_unit_wildman_turnaround_v01, the sheet</b></a><br>candidate; the Wildman, empty hands</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.md"><b>a_unit_wildman_turnaround_v01, front</b></a><br>candidate; for Tripo3D</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_right.png"><img src="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_right.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.md"><b>a_unit_wildman_turnaround_v01, right side</b></a><br>candidate; for Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_back.png"><img src="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_wildman_turnaround_v01.md"><b>a_unit_wildman_turnaround_v01, back</b></a><br>candidate; for Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_units.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_units.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>Everyone in their shoes</b></a><br>six units, standing and walking</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_units_sprites.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_units_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>The same in the game's pictures</b></a><br>last row: the Brave with the log under the arm</td>
 </tr>
