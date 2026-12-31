@@ -35,3 +35,5 @@ Numbered from left to right, top row 1 to 4, bottom row 5 to 8.
 - 2 has blue bands, 5 red and green ones: they would be read as tribe colours.
 - Drawn with outlines and hatching, not the units' realistic 3D look.
 - One view only, one foot only.
+
+3D model made from it: [a_prop_shoes_v01.glb](../models/a_prop_shoes_v01.md).

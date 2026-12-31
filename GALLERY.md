@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>a_prop_shoes_v01 (3D model)</b></a><br>candidate; 8 shoes, shape only, Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_worn.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_worn.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>A trial on the Warrior</b></a><br>shoes 7, 8 and 4; our colour</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_sprites.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>The trial in the game's pictures</b></a><br>bare feet, then shoes 7, 8 and 4</td>
+<td width="50%"></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_prop_shoes_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_prop_shoes_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_prop_shoes_v01.md"><b>a_prop_shoes_v01</b></a><br>candidate; a sheet of 8 woven shoes</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_prop_shoes_v01_transparent.png"><img src="concept/universes/universe-a/generated/images/a_prop_shoes_v01_transparent.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_prop_shoes_v01.md"><b>a_prop_shoes_v01, no background</b></a><br>candidate; the same, transparent</td>
 </tr>
