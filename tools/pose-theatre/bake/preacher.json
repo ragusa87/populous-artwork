@@ -28,7 +28,15 @@
   "preach": "preach__calm_explaining",
   "preach_raise": "preach_raise__slow_lift_two_hands",
   "preach_hold": "preach_hold__head_bowed_over_it",
-  "preach_high": "preach_high__both_arms_up_still"
+  "preach_high": "preach_high__both_arms_up_still",
+  "pedal": "pedal__forward_for_boats",
+  "pedal_back": "pedal__backward_for_balloons",
+  "stranded": "stranded__one_arm_reaching_up",
+  "taunt_hide": "taunt_hide__knees_bend_a_little_firm_on_guard",
+  "taunt_wave": "taunt_wave__switching_feet_then_back",
+  "taunt_punch": "taunt_punch__crouch_then_uppercut",
+  "carbonized": "carbonized__jolted_then_topples",
+  "spirit": "spirit__spiralling_up"
  },
  "book": {
   "glb": "../export/prop_book.glb",

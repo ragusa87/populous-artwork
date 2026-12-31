@@ -25,6 +25,12 @@
   "flung": "flung__tilted_spin_head_low",
   "tumble": "tumble__forward_rolls",
   "panic": "panic__arms_in_the_air",
-  "set_fire": "set_fire__kneeling_at_work"
+  "set_fire": "set_fire__kneeling_at_work",
+  "pedal": "pedal__forward_for_boats",
+  "pedal_back": "pedal__backward_for_balloons",
+  "stranded": "stranded__one_arm_reaching_up",
+  "listen": "listen__cross_legged_nodding",
+  "carbonized": "carbonized__jolted_then_topples",
+  "spirit": "spirit__spiralling_up"
  }
 }

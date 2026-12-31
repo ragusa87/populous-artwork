@@ -122,6 +122,11 @@ node bake/bake.js bake/<kind>.json <scratch>/out             # all
 node bake/bake.js bake/<kind>.json <scratch>/out idle,walk   # a few
 ```
 
+**For the game**, all units or some, with the game's pose names, timing and 255 colours: `python3 bake/game.py <scratch>/game [brave,wild]`.
+Which picture goes where is in `bake/game.json`. How to put them in the game:
+[open-populous3-units.md](../../../specifications/open-populous3-units.md). A pose in `bake/<kind>.json` can also be an object (`from`, `to`, `frames`, `tint`...):
+see the top of `bake/bake.js`.
+
 It writes the packed pictures, their index, and `<kind>_check.png`: **look at it**. The returns to guard are added by themselves
 as `<pose>_return`.
 
@@ -141,6 +146,5 @@ Show the owner the check picture and the size in MB, and say what was not tested
   does not play returns.
 - Colours and light are close to the game's baker, not identical.
 - All the Shaman's poses together make about 2,000 pictures, 22 MB: more than the game loads per unit today.
-- Only the Shaman's staff exists as a real tool. Weapons, axe, log and book wait for their models (step 4, `hold`).
 - Hair and clothes do not move by themselves.
 - `drown` sinks by itself while the game sinks the body too: see `unit-poses.md`, "Differences with the game".
