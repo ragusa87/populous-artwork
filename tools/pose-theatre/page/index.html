@@ -44,6 +44,7 @@ section{padding-block:clamp(30px,4.5vw,60px)}section>.in{display:grid;gap:18px}
 .card>div{padding:10px 12px 12px;display:grid;gap:3px;flex:1;align-content:start}
 .card strong{line-height:1.2}.card small{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
 .bar button{background:#5a3a24}.bar button[aria-pressed=true]{background:var(--straw)}
+.u{display:grid;gap:10px;font-size:14px;flex:0 1 200px}@media(max-width:600px){.u{flex:1 1 130px}}.u select{min-height:44px;background:#5a3a24}button:disabled{opacity:.5;cursor:default}.card .v [data-v=""]{grid-column:1/-1}.card .v [data-v=""][aria-pressed=true]{background:var(--ink);color:var(--cream)}
 .card .v{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto;padding-top:8px}
 .card .v button{background:#c9a565;color:var(--ink);padding:0 6px;font-size:14px}
 .card .v button[data-v=keep][aria-pressed=true]{background:#23724f;color:#fff}.card .v button[data-v=drop][aria-pressed=true]{background:#a32c22;color:#fff}
@@ -55,7 +56,8 @@ textarea{width:100%;min-height:110px;font:16px/1.4 "Nunito Sans",sans-serif;bord
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.duo{grid-template-columns:minmax(0,1fr)}#stage{height:54vh}table{font-size:14px}}
 [hidden]{display:none!important}
 </style></head><body>
-<header><div class="in"><h1>Unit pose theatre</h1><p>Every pose has a chosen version. Below, a whole fight plays in the order the game follows, from the first shove to the winner. “Like in the game” shows only ready-made pictures, as the game would, with short returns to guard between the moves.</p></div></header>
+<header><div class="in"><h1>Unit pose theatre</h1><p>Every pose has a chosen version. Choose who fights: a whole fight plays in the order the game follows, from the first shove to the winner. “Like in the game” shows only ready-made pictures, as the game would, with short returns to guard between the moves.</p></div></header>
+<div style="background:var(--um2)"><div class="in bar" id="utl"></div></div>
 <div id="stage"><canvas id="big" aria-label="A fight between a blue and a red unit on a village green, from the approach to the winner"></canvas><div id="say" aria-hidden="true"><p id="s0"></p><p id="s1"></p></div><div id="load"><span id="lt">Loading the animations</span><i><b id="lb"></b></i></div></div>
 <div style="background:var(--um2)"><div class="in bar" id="ctl"></div></div>
 <nav><div class="in"><a href="#open">Back to guard</a><a href="#combined">Combined</a><a href="#duels">Duels</a><a href="#basics">Basics</a><a href="#work">Work</a><a href="#fight">Fight</a><a href="#hurt">Hurt and dying</a><a href="#sermon">Sermon</a><a href="#other">Other</a><a href="#pick">Your choices</a><a href="#src">Sources</a></div></nav>
@@ -63,9 +65,9 @@ textarea{width:100%;min-height:110px;font:16px/1.4 "Nunito Sans",sans-serif;bord
 <section id="combined" class="duo" style="background:#6d2f1d"><div class="in"><h2>Combined moves</h2><p>Made by joining poses you kept. The spirit is the one you asked for; the others are suggestions.</p><div class="grid duo" id="cg"></div></div></section>
 
 <div style="background:var(--um2)"><div class="in bar" id="dctl"></div></div>
-<section id="duels" class="duo"><div class="in"><h2>Duels: one strikes, the other answers</h2><p>The red mark is the moment of contact. The answer is timed from it, and the distance between the two is set from the measured reach of the blow. “Fights back” means the defender attacks in the same breath.</p><div class="grid duo" id="dg"></div></div></section>
+<section id="duels" class="duo"><div class="in"><h2>Duels: one strikes, the other answers</h2><p>The red mark is the moment of contact. The answer is timed from it, and the distance between the two is set from the measured reach of the blow. “Fights back” means the defender attacks in the same breath.</p><p id="nod" hidden>No duel here for these units: weapon blows need a warrior as the blue unit.</p><div class="grid duo" id="dg"></div></div></section>
 <div id="lib"></div>
-<section id="pick"><div class="in"><h2>Your choices</h2><p id="cnt">Nothing marked yet. Use Keep and Drop on any card.</p><p>A duel you keep also keeps its attack and its reaction.</p><textarea id="ptxt" readonly aria-label="Your choices as text"></textarea><button id="copy">Copy my choices</button></div></section>
+<section id="pick"><div class="in"><h2>Your choices</h2><p id="cnt"></p><p>Only what you mark is listed. Your earlier decisions stay as they are until you mark the opposite.</p><p>A duel you keep also keeps its attack and its reaction.</p><textarea id="ptxt" readonly aria-label="Your choices as text"></textarea><div style="display:flex;flex-wrap:wrap;gap:8px"><button id="copy">Copy my choices</button><button id="clear">Set all back to undefined</button></div></div></section>
 <section id="src"><div class="in"><h2>Sources and licences</h2><p>Nothing here needs a credit or limits commercial use. The downloaded clips were moved onto one shared skeleton, so they differ slightly from the originals.</p><div class="scroll"><table><thead><tr><th>Source</th><th>Author</th><th>Licence</th><th>Clips used</th></tr></thead><tbody id="st"></tbody></table></div><p id="sn"></p></div></section>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="app.js"></script>
