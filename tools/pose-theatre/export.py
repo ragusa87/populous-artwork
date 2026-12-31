@@ -1,5 +1,5 @@
 """Save the chosen movements for reuse: export/moves.glb (skeleton and movements), export/unit_<kind>.glb (body, skeleton and the
-movements fitted to it), export/moves.json (what each is). Also gives the page the Shaman's fitted movements. Needs only page/data."""
+movements fitted to it), export/moves.json (what each is). Also gives the page the movements fitted to each body of its own proportions. Needs only page/data."""
 import json,base64,re,struct,os,sys
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
@@ -19,9 +19,9 @@ name=lambda c:slug(c['pose'])+'__'+slug(c['label'])
 def frames(c): a=A[c['off']:c['off']+c['T']].astype(float); L=a[:,:68].reshape(-1,17,4); return L/np.linalg.norm(L,axis=2,keepdims=True),a[:,68:]/8000
 def fitted(a):
     c,u=a; L,h=frames(c)
-    if u!='shaman': return L,h
+    if u not in _U: return L,h
     return adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
-_S=Skin(B['brave']); _U={'shaman':Skin(B['shaman'])}
+_S=Skin(B['brave']); _U={u:Skin(b) for u,b in B.items() if b['rest']!=B['brave']['rest']}      # bodies of other proportions
 def glb(path,u,K,mov,mesh=True):
     b=B[u]; rest=np.array(b['rest']); buf=bytearray(); V=[]; Ac=[]
     def acc(a,ty,ct,norm=False,target=None,mm=False):
@@ -51,7 +51,8 @@ def glb(path,u,K,mov,mesh=True):
             pr=[dict(attributes=at,indices=ix(I[m]),material=j) for j,m in enumerate((~tr,tr)) if m.any()]
         else:
             uv=(b64(b['uv'],'<u2').reshape(-1,2)/65535).astype('<f4'); at['TEXCOORD_0']=acc(uv,'VEC2',5126,target=34962); im=np.frombuffer(base64.b64decode(b['tex'].split(',')[1]),'u1'); acc(im,'SCALAR',5121); Ac.pop()
-            V[-1].pop('target',None); g['images']=[dict(name='shaman',mimeType='image/jpeg',bufferView=len(V)-1)]; g['textures']=[dict(source=0)]; g['materials']=[dict(name='body',pbrMetallicRoughness=pbr(baseColorTexture=dict(index=0)))]; pr=[dict(attributes=at,indices=ix(I),material=0)]
+            V[-1].pop('target',None); g['images']=[dict(name=u,mimeType='image/jpeg',bufferView=len(V)-1)]; g['textures']=[dict(source=0)]; tx=pbr(baseColorTexture=dict(index=0)); tr=b64(b['tri'],'u1')>0 if 'tri' in b else np.zeros(len(I),bool)
+            g['materials']=[dict(name='body',pbrMetallicRoughness=tx),dict(name='tribe',pbrMetallicRoughness=tx)][:2 if tr.any() else 1]; pr=[dict(attributes=at,indices=ix(I[m]),material=j) for j,m in enumerate((~tr,tr)) if m.any()]
         g['meshes']=[dict(name=u,primitives=pr)]; roots.append(len(nodes)); nodes.append(dict(name=u,mesh=0,skin=0))
     times={}; g['animations']=[]
     for c,(L,h) in zip(K,mov):
@@ -71,11 +72,14 @@ def glb(path,u,K,mov,mesh=True):
     open(path,'wb').write(struct.pack('<III',0x46546C67,2,28+len(js)+len(buf))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(buf),0x004E4942)+bytes(buf)); print(path,round(os.path.getsize(path)/1e6,2),'MB')
 if __name__=='__main__':
     K=kept(); os.makedirs('export',exist_ok=True)
-    with ProcessPoolExecutor() as e: S=list(e.map(fitted,[(c,'shaman') for c in K],chunksize=2))
-    M=[frames(c) for c in K]; bad=[name(c) for c,(L,h) in zip(K,S) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,bad
-    out=[];o=0;off={}
-    for c,(L,h) in zip(K,S): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
-    D['units']=dict(shaman=dict(off=off,data=base64.b64encode(b''.join(out)).decode())); json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
+    with ProcessPoolExecutor() as e: r=iter(e.map(fitted,[(c,u) for u in _U for c in K],chunksize=2)); S={u:[next(r) for c in K] for u in _U}
+    M=[frames(c) for c in K]; D['units']={}
+    for u,s in S.items():
+        bad=[name(c) for c,(L,h) in zip(K,s) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,(u,bad)
+        out=[];o=0;off={}
+        for c,(L,h) in zip(K,s): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
+        D['units'][u]=dict(off=off,data=base64.b64encode(b''.join(out)).decode())
+    json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
     if '--page' in sys.argv: sys.exit()
     J=[]
     for c in K:
@@ -87,5 +91,5 @@ if __name__=='__main__':
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)
     json.dump(dict(fps=D['fps'],joints=D['joints'],grips=['gripL','gripR'],moves=J),open('export/moves.json','w'),ensure_ascii=False,indent=1)
     glb('export/moves.glb','brave',K,M,False)
-    for u in B: glb(f'export/unit_{u}.glb',u,K,S if u=='shaman' else M)
+    for u in B: glb(f'export/unit_{u}.glb',u,K,S.get(u,M))
     print(len(K),'movements,',sum(c['T'] for c in K),'frames')

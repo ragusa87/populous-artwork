@@ -62,6 +62,7 @@ specifications/
 templates/                      sidecar and prompt-entry templates
 tools/
   pose-theatre/                 the unit animations, and the page to compare and choose them
+                                (new 3D unit to game pictures: .claude/skills/unit-sprites/)
   unit-motion/                  rig a unit, its poses, and a page to review and correct them
 references/
   gameplay/                     gameplay facts the art must serve (written by us, no original art)

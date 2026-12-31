@@ -1,0 +1,108 @@
+---
+name: unit-sprites
+description: Turn a unit's 3D model (a Tripo3D .glb of a brave, warrior, preacher, spy, fire warrior, wildman or Shaman) into an animated unit and then into the game's sprite pictures, with the movements already chosen by the owner. Use it when a new or changed unit model arrives, or when asked to rig, animate, bake or make sprites for a unit.
+---
+
+# From a unit's 3D model to the game's pictures
+
+The movements are chosen and saved (`tools/pose-theatre/export/`). This skill puts them on a new model and draws the pictures.
+Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to finish on `a_unit_shaman_v01.glb` (2026-12-31).
+
+## Before you start
+
+- **Is there a real model?** Only units with their own 3D model go through this. The six clay figures in `page/data/bodies.json`
+  (brave, warrior, fire, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
+- Pull only the model you need, the owner's connection is slow: `git lfs pull -I "<path of the .glb>"`.
+- The model must be a T-pose, facing the front view, without skeleton. FBX: export it as GLB first.
+- **Nothing goes in `production/`** until the owner has selected a direction. Trial pictures go to a scratch folder; show them,
+  commit them only if asked, with a sidecar and a line in `GALLERY.md` (`AGENTS.md`).
+- The game project (`open-populous3`) is read only: propose changes there, never make them without the owner's agreement.
+- Needs: Python with NumPy, SciPy, Pillow and scikit-image; Node with Playwright; the npm packages `three@0.147` and
+  `meshoptimizer`, installed outside the repository:
+  `export NODE_MODULES=<folder>/node_modules THREE=$NODE_MODULES/three/build/three.min.js`.
+
+## 1. Make the model light
+
+```sh
+node simplify.mjs <model>.glb <scratch>/light.json 20000
+```
+
+It keeps the parts and their textures. "Shape off by" should stay under about 1%; if not, ask for more triangles (at most
+65,000 points in all).
+
+## 2. Put the skeleton in
+
+```sh
+python3 fit_model.py guess   <scratch>/light.json units/<kind>.json
+python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fit.png
+```
+
+**Look at both pictures** (`fit.png`, the joints; `fit_parts.png`, the parts with their numbers), correct
+`units/<kind>.json`, and draw again until it is right. The guess is only a start. Example: `units/shaman_v01.json`.
+
+- `joints`: shoulder, elbow and wrist in the middle of the arm; hip joints inside the pelvis, not at the belt; `head` at the top
+  of the neck; `foot` at the ankle. Left (`L`) is the unit's own left, +X.
+- `top`: the top of the **head**, not of feathers or a hat. `height`: 1.6 for a normal adult.
+- `kind`: replace `NAME`.
+- `bind`: what each loose part follows, by part name (a pattern). Hair, mask, hat, feathers: `"head"`. Long braids:
+  `["head","neck"]`. Skirt, belt and what hangs on them: `"skirt"`. Top: `["chest","spine","hips"]`. Limbs need nothing.
+- `tribe`: the names of the materials in tribe colour (`mat` in `light.json`). It works when the model comes in parts; if the
+  colour is painted together with skin in one part, tell the owner that the part must be split
+  ([tribe-colour.md](../../../specifications/tribe-colour.md)).
+
+```sh
+python3 fit_model.py add <scratch>/light.json units/<kind>.json
+```
+
+To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
+original as `brave` and name the new model otherwise (`brave_v01`).
+
+Shorter arms than the shared body are normal: `adapt.py` handles them. `shaman.py` shows how arms were made longer on the
+owner's request.
+
+## 3. Fit the movements, and judge them
+
+```sh
+python3 export.py                                  # writes export/unit_<kind>.glb, with all the movements
+node tests/units.js <kind> <scratch>/moves.jpg     # three moments of each movement
+```
+
+Look for: feet above or under the ground, hands through the body or not meeting, bits floating behind the unit (a part bound to the
+wrong joint: step 2), a torn skirt, a neck that folds. Also open the page (`README.md` "See it"): the new unit is in the "Unit"
+choice. The page's private copy on claude.ai is the owner's: update it, do not make another.
+
+The movements themselves are the owner's choice: do not change one to hide a fault of the model.
+
+## 4. Draw the pictures
+
+Copy `bake/shaman.json` to `bake/<kind>.json`: `glb`, `head` (the `height` of step 2), `tribe` (`["tribe"]` if step 2 named some),
+`armed` (`true` for a unit that goes back to guard with a weapon), and `poses`: the game's pose and the movement to use.
+Which poses a unit needs: [unit-poses.md](../../../specifications/unit-poses.md). Names: `export/moves.json`. When several
+versions of a pose were kept, ask the owner which one, or whether to use them all.
+
+```sh
+node bake/bake.js bake/<kind>.json <scratch>/out             # all
+node bake/bake.js bake/<kind>.json <scratch>/out idle,walk   # a few
+```
+
+It writes the packed pictures, their index, and `<kind>_check.png`: **look at it**. The returns to guard are added by themselves
+as `<pose>_return`.
+
+- **Drowning: only the body**, cut at the water. No ring, no ripple, no splash (owner, 2026-12-31). The game's own `unit-baker`
+  still draws a line of ripples (`finish.rs`): tell the owner if the pictures are to be made there.
+- Pink is right: it is the key colour the game replaces by the tribe's.
+- A line `WARNING ... goes out of the cell` means a cut picture: make the cell larger (`W`, `H`, `FX`, `FY` in `bake.js`).
+
+## 5. Show and save
+
+Show the owner the check picture and the size in MB, and say what was not tested. Commit on `main` (`AGENTS.md`): the
+`units/` and `bake/` settings, `page/data/` and `export/`, after the owner has seen the result.
+
+## Known limits
+
+- **Never loaded in the game.** The index follows its format (`unit-atlas 1`), but the game knows only some of the poses today and
+  does not play returns.
+- Colours and light are close to the game's baker, not identical.
+- Weapons, staff, axe, log and book are not drawn yet: they go on the joints `gripL` and `gripR`.
+- Hair and clothes do not move by themselves.
+- `drown` sinks by itself while the game sinks the body too: see `unit-poses.md`, "Differences with the game".

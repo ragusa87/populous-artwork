@@ -1,0 +1,16 @@
+// A new unit's model, made light: node simplify.mjs model.glb out.json [triangles, 20000]
+// model.glb: a T-pose without skeleton, any number of parts and textures. Needs the npm packages three 0.147 and meshoptimizer: NODE_MODULES=<their folder>
+import fs from 'fs';import path from 'path';import {pathToFileURL as U} from 'url';
+const [inp,out,max=20000]=process.argv.slice(2),nm=p=>import(U(path.join(process.env.NODE_MODULES,p)).href);globalThis.self=globalThis;
+const T=await nm('three/build/three.module.js'),{GLTFLoader}=await nm('three/examples/jsm/loaders/GLTFLoader.js'),{MeshoptSimplifier:S}=await nm('meshoptimizer/meshopt_simplifier.module.js').catch(()=>nm('meshoptimizer/index.js'));await S.ready;
+const b=fs.readFileSync(inp),jl=b.readUInt32LE(12),j=JSON.parse(b.subarray(20,20+jl)),bin=b.subarray(28+jl),imgs=(j.images||[]).map(i=>{const v=j.bufferViews[i.bufferView];return{mime:i.mimeType,data:bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength).toString('base64')}});
+const tex=(j.materials||[]).map(m=>{const t=m.pbrMetallicRoughness?.baseColorTexture;return t?j.textures[t.index].source??j.textures[t.index].extensions?.EXT_texture_webp?.source:null});
+delete j.images;delete j.textures;delete j.extensionsRequired;(j.materials||[]).forEach(m=>{for(const k of['normalTexture','occlusionTexture','emissiveTexture','extensions'])delete m[k];const p=m.pbrMetallicRoughness;if(p){delete p.baseColorTexture;delete p.metallicRoughnessTexture}});
+(j.materials||[]).forEach((m,i)=>{m.name=i+'|'+(m.name||'')});let s=Buffer.from(JSON.stringify(j));s=Buffer.concat([s,Buffer.alloc((4-s.length%4)%4,32)]);const h=Buffer.alloc(20);[0x46546C67,2,20+s.length+b.length-20-jl,s.length,0x4E4F534A].forEach((v,i)=>h.writeUInt32LE(v,i*4));const f=Buffer.concat([h,s,b.subarray(20+jl)]);
+const g=await new GLTFLoader().parseAsync(f.buffer.slice(f.byteOffset,f.byteOffset+f.length),'');g.scene.updateMatrixWorld(true);const ms=[];g.scene.traverse(o=>o.isMesh&&ms.push(o));
+let total=0;const parts=ms.map(m=>{const q=m.geometry.clone().applyMatrix4(m.matrixWorld);if(!q.index)q.setIndex([...Array(q.attributes.position.count).keys()]);if(!q.attributes.normal)q.computeVertexNormals();total+=q.index.count/3;return{name:m.name,mat:m.material.name,g:q}});
+const R=parts.map(({name,mat:mt,g})=>{const[mi,mat]=mt.split('|');const P=new Float32Array(g.attributes.position.array),N=g.attributes.normal,n=P.length/3,uv=g.attributes.uv,A=new Float32Array(n*5);for(let i=0;i<n;i++){A[i*5]=uv?uv.getX(i):0;A[i*5+1]=uv?uv.getY(i):0;A[i*5+2]=N.getX(i);A[i*5+3]=N.getY(i);A[i*5+4]=N.getZ(i)}
+ const I=new Uint32Array(g.index.array),want=Math.min(I.length/3,Math.max(60,Math.round(I.length/3*max/total)))*3,[o,err]=want===I.length?[I,0]:S.simplifyWithAttributes(I,P,3,A,5,[1,1,.1,.1,.1],null,want,.05,[]);const at=new Map(),q={name,mat,img:tex[+mi]??null,p:[],n:[],u:[],i:[]};
+ for(const v of o){let k=at.get(v);if(k===undefined){k=at.size;at.set(v,k);q.p.push(...P.slice(v*3,v*3+3));q.n.push(...A.slice(v*5+2,v*5+5));q.u.push(A[v*5],A[v*5+1])}q.i.push(k)}q.err=err;return q});
+fs.writeFileSync(out,JSON.stringify({parts:R,images:imgs}));
+const t=R.reduce((a,q)=>a+q.i.length/3,0);console.log(`${R.length} parts, ${imgs.length} textures, ${total} -> ${t} triangles, shape off by ${(Math.max(...R.map(q=>q.err))*100).toFixed(2)}% at most`);
