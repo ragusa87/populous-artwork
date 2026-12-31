@@ -29,7 +29,7 @@ to guard; a move without `then` already ends there.
 - **Not tried in the game yet.** Its baker expects its own model and movement names.
 - The six figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
   Shaman, `tribe` holds the clothes and side feathers, trim included: only the blue in it changes (`tribe_hue` in
-  `bake/shaman.json`).
+  `bake/shaman.json`). The wildman has none.
 - Kneeling, the skirt or toes of the figures go up to 13 cm under the ground: hidden on the page, to check once baked.
 - Hair and clothes have no movement of their own.
 - Checked: glTF validator without errors, all movements read by a second program, feet within 1 cm of the ground standing and
