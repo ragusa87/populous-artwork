@@ -35,7 +35,7 @@ const TR={blue:[47,98,201],red:[196,57,45]};
 // ---------- loading
 const got={},size={'data/bodies.json':1,'data/clips.json':1};
 async function load(u,w){const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);const rd=r.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;got[u]=n;const s=Object.values(got).reduce((a,b)=>a+b,0);$('lt').textContent='Loading the units: '+(s/1e6).toFixed(1)+' MB';$('lb').style.width=Math.min(97,s/BYTES*100)+'%'}return JSON.parse(await new Blob(ch).text())}
-const BYTES=10.1e6;
+const BYTES=10.3e6;
 const b64=(s,C)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new C(u.buffer)};
 // ---------- bodies
 const V=(x,y,z)=>new T.Vector3(x,y,z),geo={},mats={};

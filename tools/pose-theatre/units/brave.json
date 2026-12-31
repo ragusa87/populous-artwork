@@ -127,7 +127,7 @@
   ],
   "tubes": [
    {
-    "part": "tripo_part_21",
+    "part": "legL",
     "like": [
      0.285,
      0.322
@@ -152,7 +152,7 @@
     ]
    },
    {
-    "part": "tripo_part_15",
+    "part": "legR",
     "like": [
      0.285,
      0.322
@@ -183,28 +183,64 @@
   "full": 0.62,
   "split": 0.14
  },
- "skin": [
-  {
-   "parts": "tripo_part_(15|21|9|18|5|7|24)",
-   "colour": [
-    186,
-    120,
-    86
-   ],
-   "even": 0.7
-  }
- ],
+ "skin": [],
  "sleeve": {
-  "parts": "tripo_part_(8|16)",
+  "parts": "arm[LR]",
   "from": 0.075,
   "to": 0.12
  },
  "under": [
   {
-   "parts": "tripo_part_(15|21)",
+   "parts": "leg[LR]",
    "thin": 0.84,
    "from": 0.285,
    "to": 0.32
   }
- ]
+ ],
+ "join": {
+  "step": 0.0018,
+  "seam": 0.012,
+  "colour": [
+   190,
+   134,
+   104
+  ],
+  "even": 0.92,
+  "limbs": {
+   "legL": {
+    "parts": "tripo_part_(21|18|24|7)",
+    "faces": 2600
+   },
+   "legR": {
+    "parts": "tripo_part_(15|9|5)",
+    "faces": 2600
+   },
+   "armL": {
+    "parts": "tripo_part_(8|1)",
+    "faces": 3600,
+    "wrap": [
+     0.269,
+     0.3085
+    ],
+    "wrapcolour": [
+     164,
+     140,
+     110
+    ]
+   },
+   "armR": {
+    "parts": "tripo_part_(16|17|6)",
+    "faces": 3600,
+    "wrap": [
+     0.269,
+     0.3085
+    ],
+    "wrapcolour": [
+     164,
+     140,
+     110
+    ]
+   }
+  }
+ }
 }

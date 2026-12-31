@@ -55,6 +55,8 @@ python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fi
 
 ```sh
 python3 fit_model.py add <scratch>/light.json units/<kind>.json
+# joins visible at knees, ankles or elbows, or dark palms: first join.py (see units/brave.json, "join"), then add with joined.json
+# python3 join.py <scratch>/light.json units/<kind>.json <scratch>/joined.json
 ```
 
 **Then look at the unit large, from the back, with raised arms, stepping, sitting and bowing**: small pictures hide the faults of

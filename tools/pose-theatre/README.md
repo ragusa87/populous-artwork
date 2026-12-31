@@ -42,6 +42,7 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
   Feet stay planted and step when the unit moves or changes pose (`feet` in `Actor`).
 - `simplify.mjs`, `fit_model.py`, `units/`: put the shared skeleton in a new 3D model. `bake/`: a unit's pictures for the game.
   The steps: the skill [unit-sprites](../../.claude/skills/unit-sprites/SKILL.md).
+- `join.py`: makes one skin of an arm or leg that Tripo delivered in several pieces.
 - `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff, the Fire Warrior's fireball, the Warrior's bone).
 - `book.py`, `props/book.json`, `props/kaykit/`: the Preacher's book, which opens and closes, and how she holds it. The book is KayKit's
   (Kay Lousberg, Adventurers 1.0, CC0 1.0: `props/kaykit/LICENSE.txt`).

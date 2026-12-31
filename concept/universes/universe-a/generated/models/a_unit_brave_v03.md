@@ -35,5 +35,6 @@ None: an edit of the model.
 - In a high kick the leg comes out through the front of the skirt.
 
 **Done in [tools/pose-theatre](../../../../../tools/pose-theatre/README.md)** (`units/brave.json`, `bake/brave.json`): skeleton put in, the Brave's own movements
-fitted. Axe, hammer and log are simple shapes of the page: they have no model yet and are not in the game pictures.
+fitted. There, each arm and leg is made into one skin (`join.py`): no joins at knees, ankles and elbows, and the dark shadow Tripo
+painted on the palms is gone. This `.glb` still has the separate pieces. Axe, hammer and log are simple shapes of the page: they have no model yet and are not in the game pictures.
 Result: `export/unit_brave.glb`.
