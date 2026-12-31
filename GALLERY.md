@@ -14,6 +14,14 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.md"><b>a_unit_firewarrior_turnaround_v01, the sheet</b></a><br>candidate; the Fire Warrior, arms lengthened, plain hair</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.md"><b>a_unit_firewarrior_turnaround_v01, front</b></a><br>candidate; T-pose for Tripo3D</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_left.png"><img src="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_left.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.md"><b>a_unit_firewarrior_turnaround_v01, left</b></a><br>candidate; T-pose for Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_back.png"><img src="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_firewarrior_turnaround_v01.md"><b>a_unit_firewarrior_turnaround_v01, back</b></a><br>candidate; T-pose for Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01.md"><b>a_unit_warrior_turnaround_v01, the sheet</b></a><br>candidate; the Warrior, helmet removed</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_warrior_turnaround_v01.md"><b>a_unit_warrior_turnaround_v01, front</b></a><br>candidate; T-pose for Tripo3D</td>
 </tr>

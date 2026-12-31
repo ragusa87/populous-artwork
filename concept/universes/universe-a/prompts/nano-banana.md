@@ -398,6 +398,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
   ```
 
 - **Check:** hands empty and no fire anywhere, slimmer than the warrior, arms as long as he is tall, blue on strap and hip wrap in all views.
+- **Result:** [a_unit_firewarrior_turnaround_v01](../generated/images/a_unit_firewarrior_turnaround_v01.md); the owner then asked for longer arms and no colours in the hair.
 
 ### `a.unit.preacher.turnaround`
 - **Shows:** the Preacher: silhouette, clothing, equipment
