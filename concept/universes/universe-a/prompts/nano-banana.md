@@ -8,7 +8,8 @@ naming, sizes, sidecars and the order of work: [specifications/generation-pipeli
 prompts build on them. Magic comes last; the master board is assembled from approved images, never generated in one
 shot.
 
-**How to send a prompt:** style preamble + the entry's prompt + negative list, as one message.
+**How to send a prompt:** style preamble + the entry's prompt + negative list, as one message. For the units of step 4, use the **unit
+preamble** instead: buildings are clay, people are not (owner, 2026-12-31).
 **Attach** only what the entry's *Attach* line says:
 - *none*: a new image from text alone. "Builds on" lists the approved images it must match: their look is carried by
   the preamble, the palette and the descriptions, not by attaching them (an attached image gets edited, not imitated).
@@ -20,7 +21,15 @@ the same style as the attached:".
 ## Style preamble
 
 ```
-Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like stop-motion claymation figures and sets photographed from above. Every person, building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes, soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
+Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like a stop-motion set photographed from above. Every building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes. Every person is a high-quality stylised 3D game character, not clay: realistic adult anatomy with slightly simplified shapes, natural skin, real woven cloth with sharp natural folds. Soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
+```
+
+## Unit preamble
+
+```
+Original character concept art for an original tribal god game: a high-quality stylised 3D game character render, like a polished modern fantasy strategy game. Realistic adult anatomy with slightly simplified shapes, crisp clean modelling, natural skin with subtle muscle and bone definition, real woven cloth with sharp natural folds and thin edges. Semi-matte materials, fine hand-painted colour shading. Not clay, not plasticine, not a toy. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, natural off-white linen, charcoal, tan and brown hide, flat saturated blue as the only tribe colour. Invented culture of river-valley people. No magic or magical light.
+
+Avoid also: clay, plasticine, claymation, fingerprints, dents, lumpy surfaces, thick doughy edges, plastic toy, vinyl figure, chibi proportions, big head.
 ```
 
 ## Negative list
@@ -302,7 +311,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 - **Prompt:**
 
   ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the brave: a humble stocky male worker, about five heads tall, big hands and feet, bare chest, a wrap around the hips in flat blue with a zig-zag hem, hair tied in a topknot, empty hands, barefoot. Plain light-grey background, even flat lighting.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the brave: a humble, strong male worker with natural adult proportions, about six and a half heads tall, long arms, bare chest, a wrap around the hips in flat blue with a zig-zag hem, hair tied in a topknot, empty hands, barefoot. Plain light-grey background, even flat lighting.
   ```
 
 - **Check:** silhouette distinct from the other five kinds at small size.
@@ -315,7 +324,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 - **Prompt:**
 
   ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the shaman: a young woman, slender among stocky people, long dark hair; a turquoise half-mask covering brow, eyes and cheekbones, leaving the mouth and chin visible; a tall fan-shaped crown of feathers in flat blue, cream and ember red; a flat-blue wrap dress with a zig-zag hem; a wooden staff topped with a round turquoise stone. The most distinctive figure of the tribe. Plain light-grey background, even flat lighting.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the shaman: a slender young woman, long dark hair; a turquoise half-mask covering brow, eyes and cheekbones, leaving the mouth and chin visible; a tall fan-shaped crown of feathers in flat blue, cream and ember red; a flat-blue wrap dress with a zig-zag hem; a wooden staff topped with a round turquoise stone. The most distinctive figure of the tribe. Plain light-grey background, even flat lighting.
   ```
 
 - **Check:** half-mask (mouth and chin visible), feathers dominate the silhouette, young and feminine; not a full-face mask.
@@ -336,7 +345,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 **Variant for the 3D model** (T-pose, empty hands, muscular; three views to cut apart for Tripo3D; complete, nothing to add):
 
   ```
-  Original concept art for an original tribal god game: a 3D render of a clay figurine, like a stop-motion claymation character. The figure is sculpted from matte modelling clay with soft finger-pressed surfaces, smooth rounded edges and clean simple shapes. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, tan and brown hide, bone cream, flat saturated blue as the only tribe colour.
+  Original character concept art for an original tribal god game: a high-quality stylised 3D game character render, like a polished modern fantasy strategy game. Realistic adult anatomy with slightly simplified shapes, crisp clean modelling, natural skin with subtle muscle and bone definition, real woven cloth with sharp natural folds and thin edges. Semi-matte materials, fine hand-painted colour shading. Not clay, not plasticine, not a toy. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, tan and brown hide, bone cream, flat saturated blue as the only tribe colour.
 
   Character turnaround sheet of one single character, the warrior, the strongest fighter of the tribe. Three full-body views side by side in one row, well spaced so that no arms touch or overlap between views, all at the same scale with the feet on the same line: front, exact left side, back. Exactly the same character, clothes and accessories in every view.
 
@@ -376,7 +385,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 **Variant for the 3D model** (T-pose, empty hands, no fire: the game adds it; three views to cut apart for Tripo3D; complete, nothing to add):
 
   ```
-  Original concept art for an original tribal god game: a 3D render of a clay figurine, like a stop-motion claymation character. The figure is sculpted from matte modelling clay with soft finger-pressed surfaces, smooth rounded edges and clean simple shapes. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, charcoal black, a little ember orange, flat saturated blue as the only tribe colour.
+  Original character concept art for an original tribal god game: a high-quality stylised 3D game character render, like a polished modern fantasy strategy game. Realistic adult anatomy with slightly simplified shapes, crisp clean modelling, natural skin with subtle muscle and bone definition, real woven cloth with sharp natural folds and thin edges. Semi-matte materials, fine hand-painted colour shading. Not clay, not plasticine, not a toy. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, charcoal black, a little ember orange, flat saturated blue as the only tribe colour.
 
   Character turnaround sheet of one single character, the fire warrior, who throws fire with his bare hands. Three full-body views side by side in one row, well spaced so that no arms touch or overlap between views, all at the same scale with the feet on the same line: front, exact left side, back. Exactly the same character, clothes and accessories in every view.
 
@@ -386,7 +395,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 
   The fire warrior:
   - barefoot, with a sharp, intense, focused face, clean-shaven, fully visible;
-  - thick dark umber hair swept up and back into five or six large, chunky, pointed locks, like a flame made of clay, with ember orange tips; the hair does not cover his face or hang on his shoulders;
+  - thick dark umber hair swept up and back into five or six large, chunky, pointed locks, like a flame, with ember orange tips; the hair does not cover his face or hang on his shoulders;
   - one wide stripe of ember orange face paint across the eyes and cheekbones;
   - a bare chest and bare shoulders, with one wide flat saturated blue strap across the chest and the back, from the right shoulder to the left hip, tight to the body, with no loose ends;
   - a flat saturated blue cloth wrap around the hips, ending just above the knees, with a plain charcoal hem and a simple charcoal cloth belt; nothing hangs from the belt;
@@ -408,7 +417,7 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 - **Prompt:**
 
   ```
-  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the preacher: a calm robed figure: a tall rounded hood and a bell-shaped robe to the ground in flat blue, a cream band at the waist, a small clay rattle held in one hand; non-violent, the tallest rounded shape. Plain light-grey background, even flat lighting.
+  Character turnaround sheet, front, side, back and three-quarter views, full body, A-pose, of the preacher: a calm, commanding woman: a rounded hood with a short shoulder mantle and a sleeveless dress to the middle of the shins in flat blue, a wide cream sash and a cream band across the chest, charcoal forearm wraps, barefoot, a closed plain brown book in one hand, no sign or symbol anywhere. Plain light-grey background, even flat lighting.
   ```
 
 - **Check:** silhouette distinct from the other five kinds at small size.
@@ -478,7 +487,7 @@ Terrain, village and people together from the game camera, no magic: the coheren
 - **Prompt:** complete as below (preamble and avoid list included, do not add them again)
 
   ```
-  Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like stop-motion claymation figures and sets photographed from above. Every person, building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes, soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
+  Original concept art for an original tribal god game: a 3D render of a miniature clay diorama, like a stop-motion set photographed from above. Every building and tree is sculpted from matte modelling clay with visible soft finger-pressed shapes and rounded edges, thick simple volumes. Every person is a high-quality stylised 3D game character, not clay: realistic adult anatomy with slightly simplified shapes, natural skin, real woven cloth with sharp natural folds. Soft warm late-afternoon light with gentle shadows. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: sunbaked ochre, terracotta, thatch straw, kiln umber, valley green, deep meadow green, river jade, deep lagoon blue, bone cream; golden light and turquoise are reserved for spells: do not use them anywhere else. Invented culture of river-valley people who build with clay, reed, thatch and timber. No magic, spell effects or magical light unless the prompt asks for a spell.
 
   A wide view of a tribal village in a lush river valley, seen from a high strategy-game camera about 50 degrees down, far enough that people are small next to the huts. Terrain: a winding jade river with deep blue water in the middle, a pale sand rim, bright valley grass, deep meadow with flat-topped umbrella trees and round trees, red-earth slopes and low ochre sandstone mesas in the distance with horizontal red and ochre strata on their cliffs. Calm, low-contrast ground so people and buildings stand out.
 
@@ -489,11 +498,11 @@ Terrain, village and people together from the game camera, no magic: the coheren
   - a guard tower: a squat tapering clay tower built solid from the ground, its door at its foot, a drum lookout under a small thatch hat at the top;
   - a boat hut: an open thatched shed standing on the river bank, its door and floor on land, only a short reed jetty on posts running into the water, reed boats beside it.
 
-  People, small at this distance, stocky (about five heads tall), barefoot, every one of them wearing their tribe colour as flat saturated blue:
+  People, small at this distance, with natural adult proportions, barefoot, every one of them wearing their tribe colour as flat saturated blue:
   - braves with a blue hip wrap with a zig-zag hem, bare chest, topknot: two cutting a tree with stone axes on wooden hafts, one carrying logs on his shoulder, one walking into a hut through its door;
   - a warrior, the broadest figure, hide-plate vest, blue chest sash, round woven cap with a blue bristle crest, a wooden club with a blue rope binding;
   - a fire warrior, lean, bare arms with soot-dark forearm wraps, blue hip wrap and shoulder strap, no weapon of any kind, a small ball of golden fire above each open palm;
-  - a preacher in a tall rounded hood and a bell-shaped blue robe to the ground, a clay rattle with a blue band;
+  - a preacher, a woman in a rounded blue hood and a blue dress to the shins with a cream sash, holding an open plain brown book;
   - a spy, hunched and low, dark umber hood with a blue lining, a wide blue waist sash, a cloth over the lower face;
   - in the foreground, clearly visible and slightly larger than the others, the shaman, a young slender woman with long dark hair, a turquoise half-mask covering only brow, eyes and cheekbones with her mouth and chin clearly visible, a fan-shaped crown of upright feathers in blue, cream and ember red standing above her head (not a headband or a bonnet trailing down her back), a blue wrap dress with a zig-zag hem, a wooden staff with blue ribbons and a round turquoise stone.
 

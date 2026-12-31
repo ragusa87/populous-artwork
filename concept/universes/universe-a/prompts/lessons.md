@@ -31,7 +31,8 @@ outputs and their full prompts are in [../generated/images/](../generated/images
 3. **Describe what the player sees, with a size, not a material or a motion** (v02): "molten gold falls from the sky"
    gave a stream of liquid metal; Universe A's magic is now a flat golden shockwave on the ground.
 4. **Name the rendering style explicitly** (v03): "hand-painted surfaces" and "outlines" gave a 2D drawing; "a 3D
-   render of a miniature clay diorama ... not a 2D drawing, no outlines" gave clay (v04). The preamble now says it.
+   render of a miniature clay diorama ... not a 2D drawing, no outlines" gave clay (v04). The preamble now says it, for buildings and land only: **people are not clay** (owner, 2026-12-31; a first
+   Preacher in clay was rejected).
 5. **Say what to avoid by name** (v01, v04): feather bonnet, teal clothing, metal axes, platforms with steps; generic
    words ("no real regalia", "no metal") are not enough.
 6. **Gameplay words work** (v03, v04): "one door at ground level in the middle of its front wall", "flat saturated

@@ -8,7 +8,7 @@ Jump to: [A — Sunfired Clay](#a--sunfired-clay) · [B — Mistwood](#b--mistwo
 
 ## A — Sunfired Clay
 
-Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shockwave magic.
+Warm river valleys, rounded clay and thatch buildings, realistic people, golden shockwave magic.
 
 [direction](concept/universes/universe-a/README.md) · [prompts](concept/universes/universe-a/prompts/nano-banana.md) · [lessons](concept/universes/universe-a/prompts/lessons.md) · [3D inputs](concept/universes/universe-a/prompts/tripo3d.md)
 

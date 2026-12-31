@@ -10,13 +10,13 @@ square image (front, side, back) for Tripo's multiview input. The text field is 
 
 ### `a.unit.shaman`
 - **Input:** `a.unit.shaman.turnaround` (front, side, back crops)
-- **Text hint:** stylised young tribal woman, half-mask, tall feather fan crown, wrap dress, staff, rounded clay-figure style
+- **Text hint:** stylised young tribal woman, half-mask, tall feather fan crown, wrap dress, staff, stylised realistic game character, not clay
 - **Settings:** multiview; A-pose; up to ~8k triangles; 1024 px texture; no rig in the concept phase
 - **Check:** headdress and mask survive; feathers not merged into a blob; rendered from the game camera at 34 px, still the Shaman.
 
 ### `a.unit.brave`
 - **Input:** `a.unit.brave.turnaround` (front, side, back crops)
-- **Text hint:** stylised stocky tribal worker, bare chest, hip wrap, topknot, rounded clay-figure style
+- **Text hint:** strong tribal worker, natural adult proportions, bare chest, hip wrap, topknot, stylised realistic game character, not clay
 - **Settings:** multiview; A-pose; up to ~8k triangles; 1024 px texture
 - **Check:** reads as a plain worker at 34 px; tribe-coloured area cleanly separable later.
 

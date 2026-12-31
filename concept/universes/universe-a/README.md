@@ -5,17 +5,19 @@ Board: [board/](board/README.md).
 
 ## 1. Manifesto
 A world of warm river valleys under a big sun, where people build with what the riverbank gives them: clay, reed,
-thatch and timber. Everything is **rounded, thick and hand-pressed**, like it was shaped between two palms. People
-are stocky, sturdy and friendly to look at; their tribes are told apart by woven bands of colour. Magic is the
+thatch and timber. What they build is **rounded, thick and hand-pressed**, like it was shaped between two palms. People
+are strong and natural in shape, with real skin and cloth, not clay; their tribes are told apart by woven bands of colour. Magic is the
 only thing that is not made of earth: **golden light** with a thin **turquoise** edge, heavy and grounded, hitting the
 ground as shockwaves and thrown earth.
 
 ## 2. Mood and atmosphere
 Late-afternoon warmth, long soft shadows, dust in the air. Calm, generous, lived-in; danger comes from rival tribes
-and from the sky when a Shaman casts. Close to a stylised clay-animation feel, seen from far away.
-Degree of stylisation: **medium-high** — a **3D clay diorama**: matte modelling clay, finger-pressed rounded
-volumes, no photographic detail, no drawn outlines (decided 2026-12-19 after `a_env_overview_v03` came out as a 2D
+and from the sky when a Shaman casts. The settlements have a stylised clay-model feel, seen from far away.
+Degree of stylisation: **medium-high** — a **3D clay diorama** for buildings and land: matte modelling clay, finger-pressed
+rounded volumes, no photographic detail, no drawn outlines (decided 2026-12-19 after `a_env_overview_v03` came out as a 2D
 illustration and `v04` as clay; see their sidecars).
+**People are not clay** (owner, 2026-12-31): stylised realistic 3D characters, natural skin, real woven cloth with sharp folds,
+no finger marks, no doughy edges. The Shaman, Warrior, Fire Warrior and Preacher models show the look.
 
 ## 3. Palette
 
@@ -60,17 +62,18 @@ than the green tribe, and no large area uses saturated blue, red or yellow.
   2026-12-30).
 
 ## 6. Characters
-- **Proportions**: stocky, about 5 heads tall, big hands and feet, rounded shoulders; readable chunky silhouettes.
+- **Look**: realistic, not clay (section 2).
+- **Proportions**: natural adults, 6 to 7 heads tall, long arms; each kind with a clear silhouette of its own.
 - **Brave**: bare chest, tribe-coloured wrap with a zig-zag hem, topknot, empty hands (logs on the shoulder when
   carrying; a stone axe with a wooden haft to chop, never metal).
 - **Warrior**: widest silhouette; hardened-hide vest in rings, tribe sash across the chest, round woven cap with a
   short tribe-coloured bristle crest, a stout wooden club bound with rope.
 - **Fire Warrior**: lean, bare-armed, soot-darkened forearm wraps, flared hair, ember face paint; **no weapon**:
   a ball of golden fire forms in each open hand.
-- **Preacher**: tall rounded hood and a bell-shaped tribe robe to the ground, a clay rattle in one hand: the
-  tallest, roundest-topped shape.
+- **Preacher**: a woman; rounded tribe-coloured hood with a short shoulder mantle, sleeveless tribe-coloured dress to the shins, cream
+  sash and chest band, charcoal forearm wraps, barefoot; **a brown book that opens and closes**, no religious symbol.
 - **Spy**: lower, hunched, dark umber reed-and-cloth hood, face band, a tribe-coloured hood lining and waist sash (the disguise colour), a small obsidian knife.
-- **Shaman**: young woman, slender among stocky people; long dark hair; a **turquoise half-mask** over brow, eyes
+- **Shaman**: young woman, slender; long dark hair; a **turquoise half-mask** over brow, eyes
   and cheekbones (mouth and chin visible); a tall **fan crown of feathers** in tribe colour, cream and ember;
   tribe wrap dress with zig-zag hem; a wooden staff topped with a turquoise stone.
 
@@ -130,7 +133,7 @@ The same designs for all four tribes; only the **tribe element** (garments and a
 | Brave | hip wrap with zig-zag hem |
 | Warrior | chest sash, cap crest and the club's rope binding |
 | Fire Warrior | hip wrap and shoulder strap |
-| Preacher | the whole robe and the clay rattle's painted band |
+| Preacher | hood, mantle and dress |
 | Spy | hood lining and waist sash |
 | Shaman | wrap dress, the feather crown's main feathers and ribbons on the staff |
 | Buildings | painted band around the walls and a pennant on the roof tip; from the bare frame on, a pennant on a post |

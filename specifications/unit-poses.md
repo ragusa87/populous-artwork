@@ -207,4 +207,4 @@ each page before downloading.
 ## The preacher's object
 
 **A book that opens and closes** (owner, 2026-12-31): closed when walking, standing and held to the chest, open when reading and held
-high. No religious symbol on it. How each pose holds it: `tools/pose-theatre/book.py`. Universe A's text still says a clay rattle.
+high. No religious symbol on it. How each pose holds it: `tools/pose-theatre/book.py`.

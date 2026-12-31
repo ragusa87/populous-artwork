@@ -16,7 +16,7 @@ Production (final models, textures, animations, VFX) does not start until one is
 
 | Universe | Name | One line |
 |---|---|---|
-| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded sculpted clay and thatch, stocky people, golden shockwave magic |
+| [A](concept/universes/universe-a/README.md) | Sunfired Clay | warm river valleys, rounded clay and thatch buildings, realistic people, golden shockwave magic |
 | [B](concept/universes/universe-b/README.md) | Mistwood | cool rainforest highlands, tall lean people, carved timber and antler, pale spirit magic |
 | [C](concept/universes/universe-c/README.md) | Reef Lacquer | graphic tropical archipelago, flat colour and bold outlines, big-headed people, painted-shape magic |
 | [D](concept/universes/universe-d/README.md) | Windloom | retro late-90s low-poly with pixel textures, a windswept plateau of wind-weavers, rotors and streamers, magic that stops the wind |
