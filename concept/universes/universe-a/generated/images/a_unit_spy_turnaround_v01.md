@@ -50,3 +50,5 @@ The Spy in a T-pose, three matching views for Tripo3D.
 - Less tribe colour than the Preacher or the Brave: check at the game's size; a blue hem on the tunic would add some.
 - Differs from the universe's text ([README](../../README.md), section 6): upright and in charcoal, instead of hunched and in umber.
 - The tunic is open at the sides: the thighs may show through when the legs move.
+
+3D model made from it: [a_unit_spy_v01.glb](../models/a_unit_spy_v01.md).

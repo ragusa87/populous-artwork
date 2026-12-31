@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_spy_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01.md"><b>a_unit_spy_v01 (3D model)</b></a><br>candidate; the Spy by parts, textured, Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_spy_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01.md"><b>a_unit_spy_v01, all round</b></a><br>candidate; the same model</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01_poses.png"><img src="concept/universes/universe-a/generated/models/a_unit_spy_v01_poses.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01.md"><b>The Spy in motion</b></a><br>in the pose theatre, limbs in one skin</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01_sprites.png"><img src="concept/universes/universe-a/generated/models/a_unit_spy_v01_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_spy_v01.md"><b>The Spy in the game's pictures</b></a><br>a trial: standing, walking, striking, lighting a fire</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>a_prop_shoes_v01 (3D model)</b></a><br>candidate; 8 shoes, shape only, Tripo3D</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01_worn.png"><img src="concept/universes/universe-a/generated/models/a_prop_shoes_v01_worn.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_shoes_v01.md"><b>A trial on the Warrior</b></a><br>shoes 7, 8 and 4; our colour</td>
 </tr>

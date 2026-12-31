@@ -22,11 +22,24 @@ def smooth(P,ref,val,s,k=48,w=None):
     d,i=cKDTree(ref).query(P,k=min(k,len(ref))); e=np.exp(-(d/s)**2)+1e-9
     if w is not None: e=e*w[i]
     return (val[i]*e[...,None]).sum(1)/e.sum(1,keepdims=True)
+def shut_ends(p,f,u): # a lid on every open end, or an open tube has no inside
+    _,b=np.unique(np.round(p,6),axis=0,return_inverse=True); b=b.ravel(); e={}
+    for t in f:
+        for i in range(3): e[(b[t[i]],b[t[(i+1)%3]])]=(t[i],t[(i+1)%3])
+    nx={j:(i,v) for (i,j),v in e.items() if (j,i) not in e}; F=[f]; P=[p]; W=[u]; n=len(p)
+    while nx:
+        s=c=next(iter(nx)); r=[]
+        while c in nx: c,v=nx.pop(c); r.append(v)
+        if c!=s or len(r)<3: continue
+        k=[v[0] for v in r]; P.append(p[k].mean(0)[None]); W.append(u[k].mean(0)[None]); F.append(np.array([[v[1],v[0],n] for v in r])); n+=1
+    P,F,W=map(np.concatenate,(P,F,W)); q=(P-P.mean(0))[F]
+    if (q[:,0]*np.cross(q[:,1],q[:,2])).sum()<0: F=F[:,::-1] # a piece delivered inside out
+    return P,F,W
 for name,L in Q['limbs'].items():
     M=[m for m in D['parts'] if m['i'] and re.fullmatch(L['parts'],m['name'])]; assert M,name; S=[]
     for m in M:
-        p=np.array(m['p'],float).reshape(-1,3); f=np.array(m['i']).reshape(-1,3); _,a,b=np.unique(np.round(p,6),axis=0,return_index=True,return_inverse=True); g=b.ravel()[f]
-        S.append(dict(p=p,f=f,u=np.array(m['u'],float).reshape(-1,2),V=np.ascontiguousarray(p[a]),F=np.ascontiguousarray(g.astype(np.int64)),im=np.asarray(Image.open(io.BytesIO(base64.b64decode(D['images'][m['img']]['data']))).convert('RGB')).astype(float)))
+        p=np.array(m['p'],float).reshape(-1,3); f=np.array(m['i']).reshape(-1,3); p,f,mu=shut_ends(p,f,np.array(m['u'],float).reshape(-1,2)); _,a,b=np.unique(np.round(p,6),axis=0,return_index=True,return_inverse=True); g=b.ravel()[f]
+        S.append(dict(p=p,f=f,u=mu,V=np.ascontiguousarray(p[a]),F=np.ascontiguousarray(g.astype(np.int64)),im=np.asarray(Image.open(io.BytesIO(base64.b64decode(D['images'][m['img']]['data']))).convert('RGB')).astype(float)))
     lo=np.min([s['p'].min(0) for s in S],0)-6*h; hi=np.max([s['p'].max(0) for s in S],0)+6*h; ax=[np.arange(a,b,h) for a,b in zip(lo,hi)]; G=np.stack(np.meshgrid(*ax,indexing='ij'),-1); sh=G.shape[:3]; G=G.reshape(-1,3)
     inside=np.max([igl.fast_winding_number(s['V'],s['F'],G) for s in S],0)>.5
     # the faces one can see: not those that close a piece where it meets the next

@@ -17,6 +17,7 @@ blue spots and, with even, painted shadows out of bare skin.
 pale: a list of {parts, above, colour}: what is not blue higher than this gets that colour (a cloth's hidden edge left white).
 lining: {colour, tubes}: skin inside the clothes where the model has none (belly, thighs). A tube: like, the heights whose outline it
 copies (part: of that part only); from, to, size: its heights and its size at each ring; end: the point it leans to; bind.
+  Or {inside: the clothes' parts, middle: [x, z], from, to, gap, bind}: a layer that follows the clothes from within, that far from them.
 cut: a list of {parts, from, to}: takes away the triangles of a part inside a box, for loose bits.
 skirt: {top, full, split, shin}: heights in metres where it leaves the hips and where it follows the legs fully; width of the middle
 that follows both; shin (0 to 1): for a dress longer than the knee, how much its lower part follows the shins; back: the same behind the
@@ -81,6 +82,21 @@ if cmd=='picture':
     im.save(sys.argv[4].replace('.png','_parts.png')); print('drawn'); sys.exit()
 from bodies import weights,TIP,BR
 for z,q in enumerate(U.get('lining',{}).get('tubes',[])): # skin inside the clothes, where the model has none
+    if 'inside' in q: # follows the clothes from within, height by height
+        n=24; V=np.concatenate([m['p'][m['i']].mean(1) for m in parts if re.fullmatch(q['inside'],m['name'])]+[m['p'] for m in parts if re.fullmatch(q['inside'],m['name'])]); c=np.array(q['middle'],float); t=np.arange(n)/n*2*np.pi; o=np.stack([np.cos(t),0*t,np.sin(t)],1); H_=np.linspace(q['from'],q['to'],q.get('rings',9)); E=np.full((len(H_),n),np.nan)
+        for k,h in enumerate(H_):
+            v=V[np.abs(V[:,1]-h)<.016]; a=np.arctan2(v[:,2]-c[1],v[:,0]-c[0]); d=np.hypot(v[:,0]-c[0],v[:,2]-c[1])
+            for i in range(n):
+                w=(np.abs((a-t[i]+np.pi)%(2*np.pi)-np.pi)<.3)&(d>.03)
+                if w.any(): E[k,i]=d[w].min()
+            g=np.isfinite(E[k])
+            if g.sum()<n/2: E[k]=np.nan; continue
+            E[k]=np.interp(np.arange(n),np.arange(n)[g],E[k][g],period=n)
+        g=np.isfinite(E[:,0]); E=np.stack([np.interp(H_,H_[g],E[g,i]) for i in range(n)],1) # a height without cloth: between its neighbours
+        E=np.minimum(E,np.mean([np.roll(E,s,1) for s in(-1,0,1)],0))-q['gap']; p=np.concatenate([o*e[:,None]+[c[0],h,c[1]] for e,h in zip(E,H_)]); T=[]
+        for k in range(len(H_)-1):
+            for i in range(n): j=(i+1)%n; T+=[[k*n+i,k*n+n+i,k*n+j],[k*n+j,k*n+n+i,k*n+n+j]]
+        parts.append(dict(name=f'lining{z}',mat='lining',p=p,n=np.tile(o,(len(H_),1)),u=np.full((len(p),2),.5),i=np.array(T))); U['bind']={**U.get('bind',{}),f'lining{z}':q['bind']}; continue
     n=24; V=A if 'part' not in q else np.concatenate([m['p'] for m in parts if m['name']==q['part']]); V=V[(V[:,1]>q['like'][0])&(V[:,1]<q['like'][1])]; V=V[np.abs(V[:,0])<.16]; c=(V.min(0)+V.max(0))/2; end=np.array(q.get('end',[c[0],0,c[2]]),float)
     b=((np.arctan2(V[:,2]-c[2],V[:,0]-c[0])+np.pi)/(2*np.pi)*n).astype(int)%n; d=np.hypot(V[:,0]-c[0],V[:,2]-c[2]); e=np.full(n,np.nan)
     for i in range(n):

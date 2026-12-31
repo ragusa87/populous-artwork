@@ -14,7 +14,8 @@ the Shaman's, the fireball the Fire Warrior's, the bone the Warrior's, the book 
 | `unit_brave.glb` | the Brave (from [a_unit_brave_v03](../../../concept/universes/universe-a/generated/models/a_unit_brave_v03.md)) with the Brave's movements, fitted. The log is apart: `prop_log.glb`. Axe and hammer have no model yet |
 | `unit_preacher.glb` | the Preacher (from [a_unit_preacher_v01](../../../concept/universes/universe-a/generated/models/a_unit_preacher_v01.md)) with her movements, fitted to her. Her book is apart: `prop_book.glb` |
 | `prop_book.glb`, `book.json` | her book, which opens and closes: joints `spine`, `coverL`, `coverR`, movement `close`. `book.json`: for each movement where she holds it, for each moment, where it is from the hips (3 numbers), its turn (4) and how closed it is (0 to 1). Model: Kay Lousberg, KayKit Adventurers 1.0, **CC0 1.0** ([source](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0), [licence](../props/kaykit/LICENSE.txt)); hinge and colours ours |
-| `unit_spy.glb`, `unit_wild.glb` | a clay test figure |
+| `unit_spy.glb` | the Spy (from [a_unit_spy_v01](../../../concept/universes/universe-a/generated/models/a_unit_spy_v01.md)) with the Spy's movements, fitted. The flame has no model yet |
+| `unit_wild.glb` | a clay test figure |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `prop_log.glb` | the Brave's log (from [a_prop_wood_v01](../../../concept/universes/universe-a/generated/models/a_prop_wood_v01.md), piece 14, made lighter, longer, coloured), its middle at the origin, for the joint `chest`; place, turn and size in `bake/brave.json` |
@@ -39,9 +40,9 @@ to guard; a move without `then` already ends there.
 ## To know
 
 - **Not tried in the game yet.** Its baker expects its own model and movement names.
-- The two clay figures are test bodies, not final art. Their tribe colour is a material of its own, `tribe`. On the
-  Shaman and the Warrior, `tribe` holds the clothes, trim included: only the blue in it changes (`tribe_hue` in
-  `bake/shaman.json` and `bake/warrior.json`). The wildman has none.
+- The clay figure (wildman) is a test body, not final art. On the
+  others, `tribe` holds the clothes, trim included: only the blue in it changes (`tribe_hue` in
+  `bake/<kind>.json`). The wildman has none.
 - Kneeling, the skirt or toes of the figures go up to 13 cm under the ground: hidden on the page, to check once baked.
 - Hair and clothes have no movement of their own.
 - Checked: glTF validator without errors, all movements read by a second program, feet within 1 cm of the ground standing and
