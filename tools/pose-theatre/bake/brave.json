@@ -32,5 +32,57 @@
   "tumble": "tumble__forward_rolls",
   "panic": "panic__arms_in_the_air",
   "scratch": "scratch__the_head_puzzled"
+ },
+ "hold": {
+  "carry_walk": {
+   "glb": "../export/prop_log.glb",
+   "joint": "chest",
+   "at": [
+    0,
+    0.635,
+    0.03
+   ],
+   "rot": [
+    0,
+    90,
+    0
+   ]
+  },
+  "carry_idle": {
+   "glb": "../export/prop_log.glb",
+   "joint": "chest",
+   "at": [
+    0,
+    0.635,
+    0.03
+   ],
+   "rot": [
+    0,
+    90,
+    0
+   ]
+  }
+ },
+ "other": {
+  "note": "log under the arm, not chosen yet: movements carry_walk__log_under_the_arm and carry_idle__log_under_the_arm, with this hold",
+  "hold": {
+   "glb": "../export/prop_log.glb",
+   "joint": "chest",
+   "at": [
+    -0.1865,
+    0.0554,
+    0.0075
+   ],
+   "rot": [
+    3.4,
+    0,
+    0
+   ],
+   "scale": [
+    0.677,
+    0.677,
+    0.9
+   ]
+  }
  }
 }

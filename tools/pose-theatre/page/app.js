@@ -35,7 +35,7 @@ const TR={blue:[47,98,201],red:[196,57,45]};
 // ---------- loading
 const got={},size={'data/bodies.json':1,'data/clips.json':1};
 async function load(u,w){const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);const rd=r.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;got[u]=n;const s=Object.values(got).reduce((a,b)=>a+b,0);$('lt').textContent='Loading the units: '+(s/1e6).toFixed(1)+' MB';$('lb').style.width=Math.min(97,s/BYTES*100)+'%'}return JSON.parse(await new Blob(ch).text())}
-const BYTES=10.3e6;
+const BYTES=10.4e6;
 const b64=(s,C)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new C(u.buffer)};
 // ---------- bodies
 const V=(x,y,z)=>new T.Vector3(x,y,z),geo={},mats={};
@@ -65,7 +65,7 @@ const PROP={
  /* the book opens and closes: p.fold(0 open .. 1 closed) turns each half around the hinge */
  book:()=>{const R0=REAL.book;if(!R0)return grp();const g=R0.g.clone(),P=R0.g.attributes.position,W=R0.w,h=R0.hinge,m=me(g,R0.m);m.frustumCulled=false;m.fold=a=>{const q=g.attributes.position;for(let i=0;i<W.length;i++){const s=W[i]/127,t=a*H*Math.sign(s),c=Math.cos(t),n=Math.sin(t),k=Math.abs(s),x=P.getX(i),z=P.getZ(i)-h;q.setXYZ(i,x+(x*c-z*n-x)*k,P.getY(i),z+h+(x*n+z*c-z)*k)}q.needsUpdate=true;g.computeVertexNormals()};return m},
  fireball:()=>REAL.fireball?me(REAL.fireball.g,REAL.fireball.m,[0,0,0]):grp(me(sp(.055),FIRE),me(sp(.085),FIRE2)),
- log:()=>grp(me(cy(.07,.075,.95),WOOD,[0,0,0],[H,0,0]),me(cy(.058,.058,.956),M('#d8a868'),[0,0,0],[H,0,0]))};
+ log:()=>REAL.log?grp(me(REAL.log.g,REAL.log.m,[0,0,0])):grp(me(cy(.07,.075,.95),WOOD,[0,0,0],[H,0,0]),me(cy(.058,.058,.956),M('#d8a868'),[0,0,0],[H,0,0]))};
 const PLANT=new Set(['idle','walk','_guard','strike','trade','kick','reel','_sway','_duck','_block','_parry','_catch','_hopback','taunt_hide','taunt_wave','taunt_punch']),STEP=.17;
 /* ground covered per second by a walking clip, for a unit of size 1: how fast its lowest foot goes back */
 function pace(c){if(c.pc)return c.pc;const o=[];let l=null;for(let i=0;i<c.T-1;i++){const s=sample(c,i/D.fps,1),y=[11,14].map(j=>{const r=B.base.rest,q=s.q[0].clone(),p=s.h.clone();let par=0;for(const b of[j,j+1,j+2]){p.add(V(...r[b]).sub(V(...r[par])).applyQuaternion(q));q.multiply(s.q[b]);par=b}return p});const k=y[0].y<y[1].y?0:1;if(l&&l.k===k)o.push((l.p.z-y[k].z)*D.fps);l={k,p:y[k]}}o.sort((a,b)=>a-b);return c.pc=Math.max(.3,o[o.length>>1])}
@@ -85,7 +85,7 @@ class Actor{
  hold(p,arm){if(this.stf&&!['water','shore','seat','smoke','flames','ember'].includes(p))return this;if(p==='arm'||p==='club')p=arm||opt.arm;const b=this.bones,hand=(i,o)=>{const g=PROP[p]();const s=i===10?-1:1;g.position.set(.07*s,-.028,.01);if(o)o(g);b[i].add(g);return g};
   if(['bone','club','sabre','axe','hammer','staff','torch','fruit'].includes(p)){this.held=hand(10);this.held.bone=p==='bone'&&!!REAL.bone}else if(p==='book'){if(!this.bk)hand(7,g=>{g.fold(1);g.position.z-=.07})}
   else if(p==='fireball'){this.ball=hand(this.hand||10,g=>g.position.set(this.hand?.09:-.09,-.09,0))}
-  else if(p==='log_shoulder'){const g=PROP.log();g.position.set(-.17,.27,.10);g.rotation.x=.12;b[2].add(g)}else if(p==='log_arm'){const g=PROP.log();const r=B[this.name].rest,s=(r[8][0]-r[10][0])/.548;g.scale.set(s,s,.9);g.position.set(r[8][0]-.07*s,r[8][1]-r[2][1]-.17*s,r[8][2]-r[2][2]+.06*s);g.rotation.x=.06;b[2].add(g)}else if(p==='log_front'){const g=PROP.log();g.position.set(0,-.07,.30);g.rotation.y=H;b[2].add(g)}else if(p==='log_head'){const g=PROP.log();g.position.set(0,.645,.03);g.rotation.y=H;b[2].add(g)}
+  else if(p==='log_shoulder'){const g=PROP.log();g.position.set(-.17,.27,.10);g.rotation.x=.12;b[2].add(g)}else if(p==='log_arm'){const g=PROP.log();const r=B[this.name].rest,s=(r[8][0]-r[10][0])/.548;g.scale.set(s,s,.9);g.position.set(r[8][0]-.07*s,r[8][1]-r[2][1]-.17*s,r[8][2]-r[2][2]+.06*s);g.rotation.x=.06;b[2].add(g)}else if(p==='log_front'){const g=PROP.log();g.position.set(0,-.07,.30);g.rotation.y=H;b[2].add(g)}else if(p==='log_head'){const g=PROP.log();g.position.set(0,.635,.03);g.rotation.y=H;b[2].add(g)}
   else if(p==='flames'){for(const[i,y,z]of[[4,.34,-.05],[2,.05,-.17],[0,-.1,-.17],[6,.0,0],[2,.18,-.14]]){const g=grp(me(sp(.07),FIRE2,[0,0,0],[0,0,0],[1,1.7,1]),me(sp(.04),FIRE,[0,-.02,0],[0,0,0],[1,1.6,1]));g.position.set(0,y,z);b[i].add(g);this.fire.push(g)}}
   else if(p==='smoke'){for(let i=0;i<4;i++){const s=me(sp(.09+.02*i),SMOKE);s.castShadow=false;this.g.add(s);this.fire.push(s);s.sm=i/4}}
   else if(p==='water'){/* plain water, only to see the depth: the sprite is the body alone */this.g.add(me(new T.PlaneGeometry(60,60),WATER,[0,.74,0],[-H,0,0]));this.water=1}

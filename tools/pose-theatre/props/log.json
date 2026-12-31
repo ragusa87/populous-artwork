@@ -1,0 +1,24 @@
+{
+ "name": "log",
+ "model": "concept/universes/universe-a/generated/models/a_prop_wood_v01_pieces/wood_14.glb",
+ "length": 0.92,
+ "hand": 0.5,
+ "axis": [
+  [
+   -0.1,
+   0,
+   0
+  ],
+  [
+   0.1,
+   0,
+   0
+  ]
+ ],
+ "log": {
+  "thick": 0.13,
+  "bark": "#6b4a32",
+  "cut": "#dcb27c",
+  "ring": "#a87646"
+ }
+}

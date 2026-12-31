@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01_log_carried.png"><img src="concept/universes/universe-a/generated/models/a_prop_wood_v01_log_carried.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01.md"><b>The Brave's log</b></a><br>under the arm and on the head; our colours</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01_sprites.png"><img src="concept/universes/universe-a/generated/models/a_prop_wood_v01_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01.md"><b>The log in the game's pictures</b></a><br>on the head above, under the arm below</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_prop_wood_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01.md"><b>a_prop_wood_v01 (3D model)</b></a><br>candidate; 16 pieces of wood, shape only, Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_prop_wood_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_prop_wood_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_prop_wood_v01.md"><b>a_prop_wood_v01</b></a><br>candidate; a sheet of 24 pieces of wood</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03 (3D model)</b></a><br>candidate; the Brave with the skirt repaired</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03, all round</b></a><br>candidate; the same model</td>
 </tr>
