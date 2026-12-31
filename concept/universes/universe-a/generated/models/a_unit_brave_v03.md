@@ -8,6 +8,10 @@
 
 ![In the pose theatre: standing, walking, chopping, carrying, building, on guard](a_unit_brave_v03_poses.png)
 
+![With the axe: chopping and building](a_unit_brave_v03_axe.png)
+
+![The same in the game's pictures](a_unit_brave_v03_axe_sprites.png)
+
 - **Prompt id:** none
 - **Tool / model:** Tripo3D, model version to fill in
 - **Plan / licence terms:** to fill in
@@ -37,5 +41,7 @@ None: an edit of the model.
 **Done in [tools/pose-theatre](../../../../../tools/pose-theatre/README.md)** (`units/brave.json`, `bake/brave.json`): skeleton put in, the Brave's own movements
 fitted. There, each arm and leg is made into one skin (`join.py`): no joins at knees, ankles and elbows, and the dark shadow Tripo
 painted on the palms is gone. This `.glb` still has the separate pieces. The log is [a_prop_wood_v01](a_prop_wood_v01.md).
-Axe and hammer are simple shapes of the page: they have no model yet and are not in the game pictures.
+**One axe for chopping and building** (the owner's choice, 2026-12-31): *Survival Camp Axe* by Quaternius, **CC0 1.0**
+([source](https://mint.gg/free-3d-models/survival-camp-axe), [licence](../../../../../tools/pose-theatre/props/quaternius/LICENSE.txt)). Its red paint is stone grey here: red is a tribe's
+colour. The Brave's hands follow the axe (`axe.py`), so that the blade goes into the tree or the post in front.
 Result: `export/unit_brave.glb`.

@@ -5,7 +5,7 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from adapt import *
-import staff,bone,book,who
+import staff,bone,book,axe,who
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 RATE=dict(idle=6,_guard=6,walk=10,_step=10,_back=10,taunt_hide=6,taunt_wave=6,taunt_punch=6,_return=12)      # as FPSG in page/app.js
 FLOAT=('flung','spirit','drown','pedal','jump','cast','tumble')       # not resting on the ground
@@ -27,6 +27,7 @@ def fitted(a):
         r=np.array(B[u]['rest']); s=(r[8,0]-r[10,0])/.548; W=world(L); P=fkr(W,h,r); W=limb(W,h,r,8,P[:,2]+R.from_quat(W[:,2]).apply(r[8]-r[2]+np.array((-.075,-.268,.19))*s)); f=np.array((.30,.12,.94)); f/=np.linalg.norm(f); y=np.array((0,1.,0)); y-=(y@f)*f; y/=np.linalg.norm(y) # fingers forward, palm up
         W[:,10]=(R.from_quat(W[:,2])*R.from_matrix(np.stack([-f,-y,np.cross(f,y)],1))).as_quat(); L=local(W)
     if u=='warrior' and c.get('atk')=='W': L,h,a=bone.aim(c,L,h,np.array(B[u]['rest'])); print(c['label'],'chest turned by',round(a),'degrees')
+    if u=='brave' and name(c) in axe.HOLD: L=axe.hold(name(c),L,h,np.array(B[u]['rest'])); L=L/np.linalg.norm(L,axis=2,keepdims=True)
     if u=='preacher' and name(c) in book.HOLD: L,b=book.hold(book.HOLD[name(c)],L,h,np.array(B[u]['rest'])); L=L/np.linalg.norm(L,axis=2,keepdims=True)
     return L,h
 def held(a):

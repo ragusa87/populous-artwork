@@ -47,6 +47,9 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
 - `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff, the Fire Warrior's fireball, the Warrior's bone, the Brave's log).
 - `book.py`, `props/book.json`, `props/kaykit/`: the Preacher's book, which opens and closes, and how she holds it. The book is KayKit's
   (Kay Lousberg, Adventurers 1.0, CC0 1.0: `props/kaykit/LICENSE.txt`).
+- `axe.py`, `props/axe.json`, `props/quaternius/`: the Brave's axe and how the hands hold it, for chopping and building (Quaternius, CC0 1.0).
+- `bake/game.py`, `bake/game.json`: the seven units' pictures exactly as the game loads them, see
+  [open-populous3-units.md](../../specifications/open-populous3-units.md).
 - `who.py`: which unit has which movement, tool or weapon. Change it there, then run `export.py`.
 - `staff.py`: the Shaman's own poses, always with her staff, which never goes through her (`data/staff/`: the saved results).
 - Page: choose the blue and the red unit at the top. Every pose is undefined until marked Keep or Drop; the text to copy lists only those marks.

@@ -1,0 +1,14 @@
+{
+ "name": "axe",
+ "model": "tools/pose-theatre/props/quaternius/axe.glb",
+ "source": "Survival Camp Axe, by Quaternius",
+ "url": "https://mint.gg/free-3d-models/survival-camp-axe",
+ "licence": "CC0 1.0",
+ "length": 0.62,
+ "hand": 0.2,
+ "paint": {
+  "DarkWood": "#70492a",
+  "LightGrey": "#aab0b0",
+  "Red": "#5c6364"
+ }
+}

@@ -14,6 +14,10 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_axe.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_axe.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>The Brave with the axe</b></a><br>chopping and building; axe by Quaternius, CC0 1.0</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_axe_sprites.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_axe_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>The axe in the game's pictures</b></a><br>chopping, building</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_wildman_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_wildman_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_wildman_v01.md"><b>a_unit_wildman_v01 (3D model)</b></a><br>candidate; the Wildman by parts, textured, Tripo3D</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_wildman_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_wildman_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_wildman_v01.md"><b>a_unit_wildman_v01, all round</b></a><br>candidate; the same model</td>
 </tr>
@@ -83,7 +87,7 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_skirt.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>a_unit_brave_v03, the skirt</b></a><br>front, right side, back</td>
-<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>The Brave at work</b></a><br>in the pose theatre; axe, hammer and log are simple shapes</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v03_poses.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v03.md"><b>The Brave at work</b></a><br>in the pose theatre; axe, hammer and log were simple shapes then</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_brave_v02_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_brave_v02.md"><b>a_unit_brave_v02 (3D model)</b></a><br>candidate; the Brave with a flatter chest</td>

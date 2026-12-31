@@ -31,7 +31,16 @@
   "flung": "flung__tilted_spin_head_low",
   "tumble": "tumble__forward_rolls",
   "panic": "panic__arms_in_the_air",
-  "scratch": "scratch__the_head_puzzled"
+  "scratch": "scratch__the_head_puzzled",
+  "pedal": "pedal__forward_for_boats",
+  "pedal_back": "pedal__backward_for_balloons",
+  "stranded": "stranded__one_arm_reaching_up",
+  "listen": "listen__cross_legged_nodding",
+  "taunt_hide": "taunt_hide__knees_bend_a_little_firm_on_guard",
+  "taunt_wave": "taunt_wave__switching_feet_then_back",
+  "taunt_punch": "taunt_punch__crouch_then_uppercut",
+  "carbonized": "carbonized__jolted_then_topples",
+  "spirit": "spirit__spiralling_up"
  },
  "hold": {
   "carry_walk": {
@@ -71,6 +80,14 @@
     0.677,
     0.9
    ]
+  },
+  "chop": {
+   "glb": "../export/prop_axe.glb",
+   "joint": "gripR"
+  },
+  "hammer": {
+   "glb": "../export/prop_axe.glb",
+   "joint": "gripR"
   }
  }
 }

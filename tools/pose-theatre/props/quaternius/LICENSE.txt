@@ -1,0 +1,4 @@
+axe.glb: "Survival Camp Axe" by Quaternius (https://quaternius.com)
+Licence: CC0 1.0 Universal (public domain dedication), https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded on 2026-12-31 from https://mint.gg/free-3d-models/survival-camp-axe
+Unchanged here. In the units' hands its red paint is grey, see ../axe.json.

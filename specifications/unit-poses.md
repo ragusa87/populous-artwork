@@ -28,7 +28,7 @@ source and licence of each: [unit-pose-sources.md](unit-pose-sources.md).
 | `chop` | brave cutting wood with an axe | ready | `Chopping` (KayKit) |
 | `carry_walk` | brave walking with a piece of wood | adapt | `walk`, arms fixed around the log; `Walk_Carry_Loop`* (UAL2) |
 | `carry_idle` | brave standing with a piece of wood | adapt | `idle`, arms fixed around the log |
-| `hammer` | brave hammering at a building site | ready | `Hammering` (KayKit) |
+| `hammer` | brave building, with the same axe as for `chop` (owner, 2026-12-31) | ready | `Hammering` (KayKit) |
 | `jump` | jumping to flatten the ground, or to board or leave a vehicle | ready | `Jump_Start` and its landing (UAL1) |
 
 ## Fight (10)
