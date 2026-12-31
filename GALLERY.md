@@ -14,6 +14,14 @@ Warm river valleys, rounded sculpted clay and thatch, stocky people, golden shoc
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01_gamecam.png"><img src="concept/universes/universe-a/generated/models/a_unit_preacher_v01_gamecam.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01.md"><b>a_unit_preacher_v01 (3D model)</b></a><br>candidate; the Preacher by parts, textured, Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01_preview.png"><img src="concept/universes/universe-a/generated/models/a_unit_preacher_v01_preview.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01.md"><b>a_unit_preacher_v01, all round</b></a><br>candidate; the same model</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01_book.png"><img src="concept/universes/universe-a/generated/models/a_unit_preacher_v01_book.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_unit_preacher_v01.md"><b>Preacher, with her book</b></a><br>in the pose theatre; the book opens and closes (KayKit, CC0 1.0)</td>
+<td width="50%"></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01.md"><b>a_unit_preacher_turnaround_v01, the sheet</b></a><br>candidate; the Preacher, a woman, empty hands</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_preacher_turnaround_v01.md"><b>a_unit_preacher_turnaround_v01, front</b></a><br>candidate; T-pose for Tripo3D</td>
 </tr>
