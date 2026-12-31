@@ -13,7 +13,7 @@
 - **Plan / licence terms:** to confirm
 - **Date:** 2026-12-31 (date received)
 - **By:** the owner
-- **Status:** candidate
+- **Status:** candidate, replaced by [v02](a_unit_wildman_turnaround_v02.md), in a true T-pose
 - **Parent:** a first image with a hide kilt and a chest strip, not filed
 - **References given:** to confirm
 - **Settings:** the sheet, 1024 x 1024 JPEG, as received. The three views, 1800 x 1800 PNG, are cut from it at the same scale and
