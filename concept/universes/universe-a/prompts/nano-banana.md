@@ -333,6 +333,32 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 
 - **Check:** the widest silhouette; club is wooden, no metal.
 
+**Variant for the 3D model** (T-pose, empty hands, muscular; three views to cut apart for Tripo3D; complete, nothing to add):
+
+  ```
+  Original concept art for an original tribal god game: a 3D render of a clay figurine, like a stop-motion claymation character. The figure is sculpted from matte modelling clay with soft finger-pressed surfaces, smooth rounded edges and clean simple shapes. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, tan and brown hide, bone cream, flat saturated blue as the only tribe colour.
+
+  Character turnaround sheet of one single character, the warrior, the strongest fighter of the tribe. Three full-body views side by side in one row, well spaced so that no arms touch or overlap between views, all at the same scale with the feet on the same line: front, exact left side, back. Exactly the same character, clothes and accessories in every view.
+
+  Proportions, very important: a tall, very muscular adult man, about six and a half heads tall, with a small head, a thick neck, very broad shoulders, a big chest, thick powerful arms with clearly sculpted biceps and forearms, a narrower waist, and strong thighs and calves. His arms are long: with the arms stretched out, the width from fingertip to fingertip equals his height. His legs make up half of his height. Heroic and athletic, not fat, not a dwarf, not chibi.
+
+  Pose, identical in every view: a strict T-pose, standing straight, both arms stretched out horizontally to the sides at shoulder height, elbows straight, palms facing down, fingers straight and slightly apart, legs straight and clearly apart, head level and looking forward. Both hands are completely empty: he holds nothing, and there is no weapon, shield or other object anywhere in the image.
+
+  The warrior:
+  - barefoot, with a calm, fierce, determined face, clean-shaven, fully visible;
+  - a round, close-fitting woven cap with one short, thick bristle crest in flat saturated blue running from the front to the back;
+  - a short sleeveless vest of hardened hide, made of a few large rounded plates set in rings around the chest and back, tight to the body, leaving the shoulders and arms completely bare;
+  - one wide flat saturated blue sash across the chest and the back, from the left shoulder to the right hip, tight to the body, with no loose ends;
+  - a flat saturated blue cloth wrap around the hips, ending above the knees, with a plain hem and a simple brown hide belt; nothing hangs from the belt;
+  - one plain brown hide band around each wrist, tight to the skin.
+
+  The broad shoulders, the blue crest and the blue hip wrap must still be recognisable when the figure is very small. Plain light-grey background, even flat lighting, no cast shadow.
+
+  Avoid: weapons, club, axe, sword, spear, shield, held objects, props, bent arms, lowered arms, A-pose, closed fists, overlapping views, a three-quarter view, short arms, short legs, a big head, childlike or chibi proportions, a fat or stocky body, shoulder pads, sleeves, capes, loose cloth, hanging straps, pouches, a feather headdress, horns, skulls, bones, a mask, a beard, long hair, metal, gold, jewellery, shoes, tattoos, red, yellow, green or turquoise clothing, real-world ethnic regalia or sacred symbols, 2D illustration, drawn outlines, photorealism, fine noisy texture, neon colours, glowing parts, scenery, other characters, different outfits between views, cropped hands, feet or crest, text, labels, logos, watermarks, any existing game's characters or style.
+  ```
+
+- **Check:** arms as long as the figure is tall, hands empty, legs apart, one crest, blue on crest, sash and hip wrap in all views.
+
 ### `a.unit.firewarrior.turnaround`
 - **Shows:** the Fire Warrior: silhouette, clothing, equipment
 - **Aspect / size:** 16:9 or 3:2, largest offered
