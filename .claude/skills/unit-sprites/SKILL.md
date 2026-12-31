@@ -10,8 +10,8 @@ Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to
 
 ## Before you start
 
-- **Is there a real model?** Only units with their own 3D model go through this. The four clay figures in `page/data/bodies.json`
-  (brave, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
+- **Is there a real model?** Only units with their own 3D model go through this. The three clay figures in `page/data/bodies.json`
+  (brave, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
 - Pull only the model you need, the owner's connection is slow: `git lfs pull -I "<path of the .glb>"`.
 - The model must be a T-pose, facing the front view. A skeleton of Tripo's own inside is ignored; its joints are a
   good check of step 2. FBX: ask for a GLB export (converted by hand, the pictures come out upside down: skin patches on the skirt).
@@ -60,13 +60,13 @@ python3 fit_model.py add <scratch>/light.json units/<kind>.json
 **Then look at the unit large, from the back, with raised arms, stepping, sitting and bowing**: small pictures hide the faults of
 Tripo's models. The cures are in `units/warrior.json`, explained at the top of `fit_model.py`: `skin` (dark shadows painted under the
 arms), `sleeve` (the arm's end sticking out of the vest), `lining` (no belly or thigh under the clothes), `skirt` (a leg coming
-through), `under` with `out` (a sash sinking in the vest), `cut` (loose bits). Black, unpainted places are filled by themselves.
+through; `shin` and `back` for a dress longer than the knee), `pale` (a hidden edge left white), `under` with `out` (a sash sinking in the vest), `cut` (loose bits). Black, unpainted places are filled by themselves.
 
 **A weapon in the hand** (`props/<name>.json`, `hold` in `bake/<kind>.json`; `null` for a pose with empty hands) has two traps: it goes
 through the head in poses with raised fists (`turn` tilts it), and it **passes beside the enemy**, as the movements were not made for it.
 `bone.py` turns the chest into the blow and measures the distance; check with `python3 bone.py` and
 `node tests/staff-hits.js out.jpg bone` (0 or less: it touches). Something in both hands, flames that stay upright, a ball that grows and
-leaves: `bake/fire.json`.
+leaves: `bake/fire.json`. A thing that opens: `book.py`, `book` in `bake/preacher.json`.
 
 To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
 original as `brave` and name the new model otherwise (`brave_v01`).
@@ -88,6 +88,8 @@ node tests/units.js <kind> <scratch>/moves.jpg     # three moments of each movem
 Look for: feet above or under the ground, hands through the body or not meeting, bits floating behind the unit (a part bound to the
 wrong joint: step 2), a torn skirt, a neck that folds. Also open the page (`README.md` "See it"): the new unit is in the "Unit"
 choice. The page's private copy on claude.ai is the owner's: update it, do not make another.
+
+**Only the unit's own poses** (`who.py`): never show or test a unit with another's staff, fireball, bone or book.
 
 The movements themselves are the owner's choice: do not change one to hide a fault of the model.
 

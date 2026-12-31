@@ -1,0 +1,37 @@
+{
+ "kind": "preacher",
+ "glb": "../export/unit_preacher.glb",
+ "head": 1.62,
+ "tribe": [
+  "tribe"
+ ],
+ "tribe_hue": [
+  190,
+  262
+ ],
+ "poses": {
+  "idle": "idle__calm_breathing",
+  "walk": "walk__upright_formal",
+  "pray": "pray__deep_bow_to_the_ground",
+  "victory": "victory__jumping_for_joy",
+  "jump": "jump__take_off_and_landing",
+  "strike": "strike__straight_right",
+  "trade": "trade__heavy_punch",
+  "kick": "kick__push_kick_to_the_belly",
+  "reel": "reel__hit_in_the_chest",
+  "shoved": "shoved__knocked_onto_the_backside",
+  "fall": "fall__dramatic_death",
+  "drown": "drown__going_under_one_hand_up",
+  "flung": "flung__tilted_spin_head_low",
+  "tumble": "tumble__forward_rolls",
+  "panic": "panic__arms_in_the_air",
+  "preach": "preach__calm_explaining",
+  "preach_raise": "preach_raise__slow_lift_two_hands",
+  "preach_hold": "preach_hold__head_bowed_over_it",
+  "preach_high": "preach_high__both_arms_up_still"
+ },
+ "book": {
+  "glb": "../export/prop_book.glb",
+  "track": "../export/book.json"
+ }
+}

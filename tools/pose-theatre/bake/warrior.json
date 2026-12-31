@@ -15,7 +15,6 @@
   "walk": "walk__natural_stride",
   "pray": "pray__deep_bow_to_the_ground",
   "victory": "victory__jumping_for_joy",
-  "chop": "chop__side_swing_at_the_trunk",
   "jump": "jump__take_off_and_landing",
   "strike": "strike__diagonal_slash",
   "trade": "trade__heavy_punch",
@@ -37,7 +36,6 @@
    "turn": "../props/bone.json"
   },
   "pray": null,
-  "chop": null,
   "drown": null,
   "flung": null,
   "tumble": null,

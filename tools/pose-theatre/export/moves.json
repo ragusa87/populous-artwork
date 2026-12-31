@@ -33,6 +33,15 @@
    "pictures_a_second": 6,
    "pictures": 6,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: plant",
    "source": "KayKit Character Animations 1.1",
    "original": "Idle_A",
@@ -47,6 +56,15 @@
    "pictures_a_second": 6,
    "pictures": 15,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: plant",
    "source": "Universal Animation Library 1 (free)",
    "original": "Idle_Loop",
@@ -61,6 +79,9 @@
    "pictures_a_second": 6,
    "pictures": 10,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "club",
    "source": "Universal Animation Library 1 (free)",
    "original": "Sword_Idle",
@@ -75,6 +96,15 @@
    "pictures_a_second": 6,
    "pictures": 14,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: plant",
    "source": "Made for this project",
    "original": "",
@@ -89,6 +119,15 @@
    "pictures_a_second": 10,
    "pictures": 13,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: stick",
    "source": "Universal Animation Library 1 (free)",
    "original": "Walk_Loop",
@@ -103,6 +142,9 @@
    "pictures_a_second": 10,
    "pictures": 13,
    "made_for": "preacher",
+   "units": [
+    "preacher"
+   ],
    "held_or_set": "book",
    "source": "Universal Animation Library 1 (free)",
    "original": "Walk_Formal_Loop",
@@ -117,6 +159,14 @@
    "pictures_a_second": 8,
    "pictures": 26,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: offer",
    "source": "Made for this project",
    "original": "",
@@ -131,6 +181,14 @@
    "pictures_a_second": 8,
    "pictures": 21,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: knee",
    "source": "Made for this project",
    "original": "",
@@ -145,6 +203,9 @@
    "pictures_a_second": 8,
    "pictures": 16,
    "made_for": "shaman",
+   "units": [
+    "shaman"
+   ],
    "held_or_set": "staff",
    "shaman": "holds her staff: thrust",
    "source": "Made for this project",
@@ -160,6 +221,9 @@
    "pictures_a_second": 8,
    "pictures": 17,
    "made_for": "shaman",
+   "units": [
+    "shaman"
+   ],
    "held_or_set": "staff",
    "shaman": "holds her staff: as made",
    "source": "KayKit Character Animations 1.1",
@@ -175,6 +239,9 @@
    "pictures_a_second": 8,
    "pictures": 34,
    "made_for": "shaman",
+   "units": [
+    "shaman"
+   ],
    "held_or_set": "staff",
    "shaman": "holds her staff: raised",
    "source": "KayKit Character Animations 1.1",
@@ -190,6 +257,9 @@
    "pictures_a_second": 8,
    "pictures": 20,
    "made_for": "shaman",
+   "units": [
+    "shaman"
+   ],
    "held_or_set": "staff",
    "shaman": "holds her staff: as made",
    "source": "KayKit Character Animations 1.1",
@@ -205,6 +275,14 @@
    "pictures_a_second": 8,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: cheer",
    "source": "Made for this project",
    "original": "",
@@ -219,6 +297,9 @@
    "pictures_a_second": 8,
    "pictures": 10,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "held_or_set": "axe",
    "source": "Made for this project",
    "original": "",
@@ -233,6 +314,9 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "held_or_set": "log_head",
    "source": "KayKit Character Animations 1.1",
    "original": "Walking_A",
@@ -247,6 +331,9 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "held_or_set": "log_head",
    "source": "KayKit Character Animations 1.1",
    "original": "Idle_A",
@@ -261,6 +348,9 @@
    "pictures_a_second": 8,
    "pictures": 8,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "held_or_set": "hammer",
    "source": "Made for this project",
    "original": "",
@@ -275,6 +365,14 @@
    "pictures_a_second": 8,
    "pictures": 16,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: leap",
    "source": "Universal Animation Library 1 (free)",
    "original": "Jump_Start + Jump_Land",
@@ -289,6 +387,9 @@
    "pictures_a_second": 8,
    "pictures": 11,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -302,6 +403,14 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "contact_second": 0.292,
    "shaman": "holds her staff: rap",
    "shaman_distance": {
@@ -323,6 +432,14 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "contact_second": 0.417,
    "shaman": "holds her staff: shove",
    "shaman_distance": {
@@ -344,6 +461,9 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "contact_second": 0.417,
    "warrior_distance": {
@@ -365,6 +485,9 @@
    "pictures_a_second": 8,
    "pictures": 11,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "contact_second": 0.75,
    "warrior_distance": {
@@ -386,6 +509,14 @@
    "pictures_a_second": 8,
    "pictures": 10,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "contact_second": 0.5,
    "shaman": "holds her staff: jab",
    "shaman_distance": {
@@ -407,6 +538,14 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "contact_second": 0.417,
    "shaman": "holds her staff: kick",
    "source": "Made for this project",
@@ -422,6 +561,14 @@
    "pictures_a_second": 8,
    "pictures": 10,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "contact_second": 0.458,
    "shaman": "holds her staff: kick",
    "source": "Made for this project",
@@ -437,6 +584,15 @@
    "pictures_a_second": 8,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "then": "return__after_hit_in_the_chest",
    "then_armed": "return__after_hit_in_the_chest_armed",
@@ -453,6 +609,15 @@
    "pictures_a_second": 8,
    "pictures": 6,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "then": "return__after_hit_in_the_face",
    "then_armed": "return__after_hit_in_the_face_armed",
@@ -469,6 +634,15 @@
    "pictures_a_second": 8,
    "pictures": 8,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "then": "return__after_heavy_recoil",
    "then_armed": "return__after_heavy_recoil_armed",
@@ -485,6 +659,15 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: lean",
    "then": "return__after_folded_by_a_belly_blow",
    "then_armed": "return__after_folded_by_a_belly_blow_armed",
@@ -501,6 +684,15 @@
    "pictures_a_second": 8,
    "pictures": 8,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "then_armed": "return__after_spun_by_a_blow_to_the_jaw_armed",
    "source": "Made for this project",
@@ -516,6 +708,14 @@
    "pictures_a_second": 8,
    "pictures": 18,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: knocked down",
    "then": "return__after_knocked_onto_the_backside",
    "then_armed": "return__after_knocked_onto_the_backside_armed",
@@ -532,6 +732,10 @@
    "pictures_a_second": 8,
    "pictures": 12,
    "made_for": "warrior",
+   "units": [
+    "warrior",
+    "shaman"
+   ],
    "held_or_set": "arm",
    "shaman": "holds her staff: as made",
    "source": "Universal Animation Library 1 (free)",
@@ -547,6 +751,9 @@
    "pictures_a_second": 8,
    "pictures": 13,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -560,6 +767,9 @@
    "pictures_a_second": 8,
    "pictures": 11,
    "made_for": "fire",
+   "units": [
+    "fire"
+   ],
    "held_or_set": "fireball",
    "then": "return__after_quick_palm_shot",
    "source": "Universal Animation Library 1 (free)",
@@ -575,6 +785,12 @@
    "pictures_a_second": 6,
    "pictures": 7,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -588,6 +804,12 @@
    "pictures_a_second": 6,
    "pictures": 7,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -601,6 +823,12 @@
    "pictures_a_second": 6,
    "pictures": 7,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -614,6 +842,15 @@
    "pictures_a_second": 8,
    "pictures": 26,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: die",
    "source": "Universal Animation Library 1 (free)",
    "original": "Death01",
@@ -628,6 +865,15 @@
    "pictures_a_second": 8,
    "pictures": 20,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: drown",
    "source": "Made for this project",
    "original": "",
@@ -642,6 +888,13 @@
    "pictures_a_second": 8,
    "pictures": 26,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -655,6 +908,15 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: thrown",
    "source": "Made for this project",
    "original": "",
@@ -669,6 +931,15 @@
    "pictures_a_second": 8,
    "pictures": 6,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: roll",
    "source": "Universal Animation Library 1 (free)",
    "original": "Roll",
@@ -683,6 +954,14 @@
    "pictures_a_second": 8,
    "pictures": 6,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild"
+   ],
    "held_or_set": "flames",
    "source": "KayKit Character Animations 1.1",
    "original": "Running_A",
@@ -697,6 +976,15 @@
    "pictures_a_second": 8,
    "pictures": 19,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "held_or_set": "smoke",
    "shaman": "holds her staff: stiff",
    "source": "Made for this project",
@@ -712,6 +1000,15 @@
    "pictures_a_second": 8,
    "pictures": 21,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "held_or_set": "ghost",
    "shaman": "holds her staff: ghost",
    "source": "Made for this project",
@@ -727,6 +1024,15 @@
    "pictures_a_second": 8,
    "pictures": 21,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "held_or_set": "ghost",
    "shaman": "holds her staff: ghost",
    "source": "Made for this project",
@@ -742,6 +1048,12 @@
    "pictures_a_second": 8,
    "pictures": 24,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "spy"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -755,6 +1067,12 @@
    "pictures_a_second": 8,
    "pictures": 16,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "spy"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -768,6 +1086,9 @@
    "pictures_a_second": 8,
    "pictures": 23,
    "made_for": "preacher",
+   "units": [
+    "preacher"
+   ],
    "held_or_set": "book",
    "source": "Universal Animation Library 1 (free)",
    "original": "Idle_Talking_Loop",
@@ -782,6 +1103,9 @@
    "pictures_a_second": 8,
    "pictures": 13,
    "made_for": "preacher",
+   "units": [
+    "preacher"
+   ],
    "held_or_set": "book",
    "source": "Made for this project",
    "original": "",
@@ -796,6 +1120,9 @@
    "pictures_a_second": 8,
    "pictures": 24,
    "made_for": "preacher",
+   "units": [
+    "preacher"
+   ],
    "held_or_set": "book",
    "source": "Made for this project",
    "original": "",
@@ -810,6 +1137,9 @@
    "pictures_a_second": 8,
    "pictures": 19,
    "made_for": "preacher",
+   "units": [
+    "preacher"
+   ],
    "held_or_set": "book",
    "source": "Made for this project",
    "original": "",
@@ -824,6 +1154,14 @@
    "pictures_a_second": 8,
    "pictures": 4,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "held_or_set": "seat",
    "shaman": "holds her staff: seat",
    "source": "Made for this project",
@@ -839,6 +1177,14 @@
    "pictures_a_second": 8,
    "pictures": 4,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "held_or_set": "seat",
    "shaman": "holds her staff: seat",
    "source": "Made for this project",
@@ -854,6 +1200,9 @@
    "pictures_a_second": 8,
    "pictures": 41,
    "made_for": "spy",
+   "units": [
+    "spy"
+   ],
    "held_or_set": "torch",
    "source": "Universal Animation Library 1 (free)",
    "original": "Fixing_Kneeling",
@@ -868,6 +1217,9 @@
    "pictures_a_second": 8,
    "pictures": 15,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -881,6 +1233,10 @@
    "pictures_a_second": 8,
    "pictures": 9,
    "made_for": "warrior",
+   "units": [
+    "warrior",
+    "fire"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -894,6 +1250,9 @@
    "pictures_a_second": 8,
    "pictures": 20,
    "made_for": "wild",
+   "units": [
+    "wild"
+   ],
    "held_or_set": "fruit",
    "source": "Made for this project",
    "original": "",
@@ -908,6 +1267,9 @@
    "pictures_a_second": 8,
    "pictures": 19,
    "made_for": "wild",
+   "units": [
+    "wild"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -921,6 +1283,14 @@
    "pictures_a_second": 6,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -935,6 +1305,9 @@
    "pictures_a_second": 6,
    "pictures": 10,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Universal Animation Library 1 (free)",
    "original": "Sword_Idle",
@@ -949,6 +1322,14 @@
    "pictures_a_second": 8,
    "pictures": 7,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -963,6 +1344,14 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -977,6 +1366,14 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -991,6 +1388,15 @@
    "pictures_a_second": 8,
    "pictures": 39,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "held_or_set": "ghost",
    "shaman": "holds her staff: ghost",
    "source": "Made for this project",
@@ -1006,6 +1412,15 @@
    "pictures_a_second": 8,
    "pictures": 11,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: roll, up",
    "source": "Made for this project",
    "original": "",
@@ -1020,6 +1435,9 @@
    "pictures_a_second": 8,
    "pictures": 13,
    "made_for": "brave",
+   "units": [
+    "brave"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -1033,6 +1451,9 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1047,6 +1468,9 @@
    "pictures_a_second": 10,
    "pictures": 5,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1061,6 +1485,14 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1075,6 +1507,9 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1089,6 +1524,9 @@
    "pictures_a_second": 12,
    "pictures": 3,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1103,6 +1541,9 @@
    "pictures_a_second": 12,
    "pictures": 3,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1117,6 +1558,14 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1131,6 +1580,15 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1145,6 +1603,9 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1159,6 +1620,15 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1173,6 +1643,9 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1187,6 +1660,15 @@
    "pictures_a_second": 12,
    "pictures": 3,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1201,6 +1683,9 @@
    "pictures_a_second": 12,
    "pictures": 3,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1215,6 +1700,15 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "wild",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1229,6 +1723,9 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1243,6 +1740,9 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1257,6 +1757,14 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "brave",
+   "units": [
+    "brave",
+    "warrior",
+    "fire",
+    "preacher",
+    "spy",
+    "shaman"
+   ],
    "shaman": "holds her staff: guard",
    "source": "Made for this project",
    "original": "",
@@ -1271,6 +1779,9 @@
    "pictures_a_second": 12,
    "pictures": 5,
    "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
    "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
@@ -1285,6 +1796,9 @@
    "pictures_a_second": 12,
    "pictures": 2,
    "made_for": "fire",
+   "units": [
+    "fire"
+   ],
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"

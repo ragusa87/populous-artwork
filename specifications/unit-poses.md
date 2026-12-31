@@ -204,6 +204,7 @@ each page before downloading.
 - In `set_fire`, the flame carries the pose: at 34 px a match is invisible. A glowing ember or a burning twig suits a
   tribal world better.
 
-## Open question
+## The preacher's object
 
-- **The preacher's object**: this list says a book; Universe A gives him a clay rattle. The poses work with either.
+**A book that opens and closes** (owner, 2026-12-31): closed when walking, standing and held to the chest, open when reading and held
+high. No religious symbol on it. How each pose holds it: `tools/pose-theatre/book.py`. Universe A's text still says a clay rattle.

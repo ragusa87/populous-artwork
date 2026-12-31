@@ -14,11 +14,13 @@ under (what clothes hide, so that no hole and no skin shows when the unit moves)
   {parts, thin: thickness left (0.7), from, to: the heights between which the limb gets thinner}.
 skin: a list of {parts, colour: the skin's red, green, blue, even: 0 to 1, beyond: only farther than this from the middle}: takes
 blue spots and, with even, painted shadows out of bare skin.
+pale: a list of {parts, above, colour}: what is not blue higher than this gets that colour (a cloth's hidden edge left white).
 lining: {colour, tubes}: skin inside the clothes where the model has none (belly, thighs). A tube: like, the heights whose outline it
 copies (part: of that part only); from, to, size: its heights and its size at each ring; end: the point it leans to; bind.
 cut: a list of {parts, from, to}: takes away the triangles of a part inside a box, for loose bits.
-skirt: {top, full, split}: heights in metres where it leaves the hips and where it follows the legs fully; width of the middle that
-follows both.
+skirt: {top, full, split, shin}: heights in metres where it leaves the hips and where it follows the legs fully; width of the middle
+that follows both; shin (0 to 1): for a dress longer than the knee, how much its lower part follows the shins; back: the same behind the
+legs (1: no calf comes through).
 sleeve: {parts, from, to}: arms whose open end hides in a vest; before "from" (distance from the middle) they follow the chest."""
 import sys,json,base64,io,re
 import numpy as np
@@ -119,6 +121,8 @@ def paint(m,c): # a part's picture at its size on the sheet; what Tripo left bla
     if K and K.get('even'): # bare skin: the shadows painted in it go, they are wrong as soon as the limb moves
         V,z=np.unique(np.round(pos[cov]*S/.018).astype(int),axis=0,return_inverse=True); z=z.ravel(); g=np.stack([np.bincount(z,a[cov][:,j]) for j in range(3)],1)/np.bincount(z)[:,None]; ctr=np.stack([np.bincount(z,(pos[cov]*S)[:,j]) for j in range(3)],1)/np.bincount(z)[:,None]
         d,i=cKDTree(ctr).query(pos[cov]*S,k=min(24,len(ctr))); w=np.exp(-(d/.022)**2); far=np.abs(pos[cov][:,0]-R0[0,0])>K.get('beyond',-1); a[cov]*=np.where(far[:,None],np.clip(np.array(K['colour'])/(g[i]*(w/w.sum(1,keepdims=True))[...,None]).sum(1),.6,3)**K['even'],1)
+    for q in U.get('pale',[]): # an edge left white, that shows when the arm moves
+        if re.fullmatch(q['parts'],m['name']): k=cov&(pos[...,1]>q['above'])&((a.min(2)>75)|(a[...,0]>a[...,2]*.8)); a[k]=q['colour']
     if cov.any(): a=a[tuple(nd.distance_transform_edt(~cov,return_distances=False,return_indices=True))]
     return Image.fromarray(np.clip(a,0,255).astype('u1'))
 for m in parts:
@@ -128,6 +132,9 @@ for m in parts:
     p=(m['p']-org)*S; b=next((v for r,v in U.get('bind',{}).items() if re.fullmatch(r,m['name'])),None); w=weights(p,b,rest=rest,soft=.028*k);
     if b=='skirt' and 'skirt' in U: # how fast it goes from the hips to the legs, so that no knee comes through
         q=U['skirt']; h=np.clip((q['top']-p[:,1])/(q['top']-q['full']),0,1); h=h*h*(3-2*h); s=np.clip(.5+p[:,0]/q['split'],0,1); w=np.zeros_like(w); w[:,0]=1-h; w[:,I['thighL']]=h*s; w[:,I['thighR']]=h*(1-s)
+        if 'shin' in q: # a dress longer than the knee: below it, part of the cloth follows the shins
+            y=rest[I['shinL'],1]; e=np.clip((y+.05-p[:,1])/.22,0,1); back=np.clip(.5-p[:,2]/.12,0,1); e=e*e*(3-2*e)*(q['shin']+(q.get('back',q['shin'])-q['shin'])*back)
+            for a in 'LR': w[:,I['shin'+a]]=w[:,I['thigh'+a]]*e; w[:,I['thigh'+a]]*=1-e
     if re.fullmatch(U.get('sleeve',{}).get('parts','-'),m['name']): # an arm whose open end hides in the clothes: that end stays with the chest
         s=5 if p[:,0].mean()>0 else 8; f,t=U['sleeve']['from'],U['sleeve']['to']; q=np.clip((np.abs(p[:,0])/S-f)/(t-f),0,1); q=(q*q*(3-2*q))[:,None]; g=w.copy(); g[:,[I['chest'],I['neck'],I['spine']]]=0; g[g.sum(1)<.01,s]=1; g/=g.sum(1,keepdims=True); w=g*q; w[:,I['chest']]+=1-q[:,0]
     u=np.clip(m['u'],.002,.998); x,y,c=cell.get(m.get('img'),(0,0,1))

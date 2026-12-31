@@ -1,0 +1,9 @@
+{
+ "name": "book",
+ "model": "tools/pose-theatre/props/kaykit/spellbook_open.glb",
+ "source": "KayKit : Adventurers Character Pack (1.0), spellbook_open, by Kay Lousberg, www.kaylousberg.com",
+ "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+ "licence": "CC0 1.0",
+ "size": [0.34, 0.25, 0.062],
+ "colours": {"cover": "#5a3320", "strap": "#a9835a", "stud": "#8a6a3a", "page": "#f1e6cc"}
+}

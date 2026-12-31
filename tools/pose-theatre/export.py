@@ -5,7 +5,7 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from adapt import *
-import staff,bone
+import staff,bone,book,who
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 RATE=dict(idle=6,_guard=6,walk=10,_step=10,_back=10,taunt_hide=6,taunt_wave=6,taunt_punch=6,_return=12)      # as FPSG in page/app.js
 FLOAT=('flung','spirit','drown','pedal','jump','cast','tumble')       # not resting on the ground
@@ -24,6 +24,7 @@ def fitted(a):
     if u not in _U: return L,h
     L,h=adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
     if u=='warrior' and c.get('atk')=='W': L,h,a=bone.aim(c,L,h,np.array(B[u]['rest'])); print(c['label'],'chest turned by',round(a),'degrees')
+    if u=='preacher' and name(c) in book.HOLD: L,b=book.hold(book.HOLD[name(c)],L,h,np.array(B[u]['rest'])); L=L/np.linalg.norm(L,axis=2,keepdims=True)
     return L,h
 def held(a):
     """the Shaman with her staff (staff.py); kept in data/, as it takes a while: only what changed is done again"""
@@ -92,20 +93,26 @@ if __name__=='__main__':
         GW=next(c for c in K if name(c)=='guard__weapon_ready'); FOE=dict(brave=(B['brave'],*frames(K[G])),warrior=(B['warrior'],*frames(GW)),shaman=(B['shaman'],*S['shaman'][G]))
         REACH={K[i]['id']:{u:staff.contact(K[i],*S['shaman'][i],SL[K[i]['id']],B['shaman'],*f)[0] for u,f in FOE.items()} for i in own if staff.HOLD[name(K[i])] in staff.BLOW}; print('her staff lands at',REACH)
     HITS={c['id']:{u:round(float(bone.touch(*S['warrior'][i],B['warrior'],*f)[round(c['hit']*24),0]),2) for u,f in FOE.items()} for i,c in enumerate(K) if c.get('atk')=='W'}; print('his bone lands at',HITS); assert all(x>.5 for h in HITS.values() for x in h.values())
+    for c in D['clips']: c['for']=who.units(c,name(c),staff.HOLD)
     M=[frames(c) for c in K]; D['units']={}
     for u,s in S.items():
         bad=[name(c) for c,(L,h) in zip(K,s) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,(u,bad)
         out=[];o=0;off={}
-        for c,(L,h) in zip(K,s): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
+        for c,(L,h) in zip(K,s):
+            if u not in c['for']: continue
+            off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
         D['units'][u]=dict(off=off,data=base64.b64encode(b''.join(out)).decode())
     D['units']['shaman']['slide']={i:s.round(3).tolist() for i,s in SL.items()} # her poses, and where her hand is on the staff
     D['units']['warrior']['reach']=HITS; D['units']['shaman']['reach']=REACH # how far apart the two stand when her staff lands
+    BK={c['id']:book.hold(book.HOLD[name(c)],*adapt(*frames(c),_S,_U['preacher'],c['pose'] not in FLOAT),np.array(B['preacher']['rest']))[1] for c in K if name(c) in book.HOLD}; assert len(BK)==len(book.HOLD)
+    D['units']['preacher']['book']={i:b.round(4).tolist() for i,b in BK.items()} # where her book is, from the hips, and how closed
+    json.dump({name(c):D['units']['preacher']['book'][c['id']] for c in K if c['id'] in BK},open('export/book.json','w'))
     json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
     if '--page' in sys.argv: sys.exit()
     J=[]
     for c in K:
         r=RATE.get(c['pose'],8); d=(c['T']-1)/D['fps']; ret=[x for x in K if x.get('of')==c['pose']+':'+c['label']]
-        m=dict(name=name(c),pose=c['pose'],label=c['label'],loop=bool(c['loop']),seconds=round(d,3),pictures_a_second=r,pictures=c['pics'] if 'pics' in c else max(1,round(d*r)) if c['loop'] else int(d*r+1e-6)+1,made_for=c.get('who') or 'brave')
+        m=dict(name=name(c),pose=c['pose'],label=c['label'],loop=bool(c['loop']),seconds=round(d,3),pictures_a_second=r,pictures=c['pics'] if 'pics' in c else max(1,round(d*r)) if c['loop'] else int(d*r+1e-6)+1,made_for=c.get('who') or 'brave',units=c['for'])
         if c.get('prop') and c['prop'] not in('water','shore'): m['held_or_set']=c['prop']     # water belongs to the game's ground
         if 'hit' in c: m['contact_second']=c['hit']
         if name(c) in staff.HOLD: m['shaman']='holds her staff: '+staff.HOLD[name(c)]
@@ -116,5 +123,5 @@ if __name__=='__main__':
     json.dump(dict(fps=D['fps'],joints=D['joints'],grips=['gripL','gripR'],moves=J),open('export/moves.json','w'),ensure_ascii=False,indent=1)
     glb('export/moves.glb','brave',K,M,False)
     for u in B:
-        q=own if u=='shaman' else range(len(K)); m=S.get(u,M); glb(f'export/unit_{u}.glb',u,[K[i] for i in q],[m[i] for i in q],slide=SL if u=='shaman' else None)
+        q=[i for i,c in enumerate(K) if u in c['for']]; m=S.get(u,M); glb(f'export/unit_{u}.glb',u,[K[i] for i in q],[m[i] for i in q],slide=SL if u=='shaman' else None)
     print(len(K),'movements,',sum(c['T'] for c in K),'frames')

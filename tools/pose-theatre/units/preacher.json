@@ -1,0 +1,236 @@
+{
+ "kind": "preacher",
+ "model": "concept/universes/universe-a/generated/models/a_unit_preacher_v01.glb",
+ "height": 1.62,
+ "top": 0.965,
+ "joints": {
+  "hips": [
+   0.002,
+   0.52,
+   0
+  ],
+  "spine": [
+   0.002,
+   0.578,
+   -0.002
+  ],
+  "chest": [
+   0.002,
+   0.645,
+   -0.006
+  ],
+  "neck": [
+   0.002,
+   0.785,
+   -0.016
+  ],
+  "head": [
+   0.002,
+   0.84,
+   -0.004
+  ],
+  "armL": [
+   0.096,
+   0.752,
+   -0.02
+  ],
+  "foreL": [
+   0.193,
+   0.746,
+   -0.014
+  ],
+  "handL": [
+   0.271,
+   0.742,
+   0.01
+  ],
+  "armR": [
+   -0.092,
+   0.752,
+   -0.02
+  ],
+  "foreR": [
+   -0.189,
+   0.746,
+   -0.014
+  ],
+  "handR": [
+   -0.27,
+   0.742,
+   0.01
+  ],
+  "thighL": [
+   0.047,
+   0.5,
+   -0.004
+  ],
+  "shinL": [
+   0.056,
+   0.282,
+   -0.002
+  ],
+  "footL": [
+   0.068,
+   0.049,
+   -0.014
+  ],
+  "thighR": [
+   -0.043,
+   0.5,
+   -0.004
+  ],
+  "shinR": [
+   -0.052,
+   0.282,
+   -0.002
+  ],
+  "footR": [
+   -0.064,
+   0.049,
+   -0.014
+  ]
+ },
+ "bind": {
+  "tripo_part_(0|1|12|13)": "head",
+  "tripo_part_3": [
+   "chest",
+   "neck",
+   "armL",
+   "armR"
+  ],
+  "tripo_part_10": [
+   "spine",
+   "hips"
+  ],
+  "tripo_part_6": [
+   "chest",
+   "spine",
+   "hips"
+  ],
+  "tripo_part_2": "skirt"
+ },
+ "tribe": [
+  "tripo_part_1_material",
+  "tripo_part_2_material",
+  "tripo_part_3_material",
+  "tripo_part_6_material"
+ ],
+ "lining": {
+  "colour": [
+   180,
+   115,
+   82
+  ],
+  "tubes": [
+   {
+    "part": "tripo_part_7",
+    "like": [
+     0.175,
+     0.215
+    ],
+    "from": 0.222,
+    "to": 0.5,
+    "size": [
+     0.78,
+     0.88,
+     0.95,
+     0.98,
+     0.95,
+     0.85,
+     0.7
+    ],
+    "end": [
+     0.049,
+     0.5,
+     -0.004
+    ],
+    "bind": [
+     "shinL",
+     "thighL",
+     "hips"
+    ]
+   },
+   {
+    "part": "tripo_part_11",
+    "like": [
+     0.175,
+     0.215
+    ],
+    "from": 0.222,
+    "to": 0.5,
+    "size": [
+     0.78,
+     0.88,
+     0.95,
+     0.98,
+     0.95,
+     0.85,
+     0.7
+    ],
+    "end": [
+     -0.045,
+     0.5,
+     -0.004
+    ],
+    "bind": [
+     "shinR",
+     "thighR",
+     "hips"
+    ]
+   }
+  ]
+ },
+ "skirt": {
+  "top": 0.88,
+  "full": 0.64,
+  "split": 0.16,
+  "shin": 0.45,
+  "back": 1
+ },
+ "skin": [
+  {
+   "parts": "tripo_part_(7|11)",
+   "colour": [
+    196,
+    128,
+    94
+   ],
+   "even": 0.8
+  },
+  {
+   "parts": "tripo_part_(8|9)",
+   "colour": [
+    196,
+    128,
+    94
+   ],
+   "even": 0.7
+  }
+ ],
+ "under": [
+  {
+   "parts": "tripo_part_3",
+   "out": 0.006
+  },
+  {
+   "parts": "tripo_part_6",
+   "out": -0.003
+  }
+ ],
+ "pale": [
+  {
+   "parts": "tripo_part_6",
+   "above": 0.692,
+   "colour": [
+    38,
+    72,
+    118
+   ]
+  }
+ ],
+ "sleeve": {
+  "parts": "tripo_part_(8|9)",
+  "from": 0.09,
+  "to": 0.13
+ }
+}
