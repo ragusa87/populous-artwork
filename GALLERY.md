@@ -14,6 +14,14 @@ Warm river valleys, rounded clay and thatch buildings, realistic people, golden 
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.jpg"><img src="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.jpg" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.md"><b>a_unit_spy_turnaround_v01, the sheet</b></a><br>candidate; the Spy, empty hands</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_front.png"><img src="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_front.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.md"><b>a_unit_spy_turnaround_v01, front</b></a><br>candidate; T-pose for Tripo3D</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_left.png"><img src="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_left.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.md"><b>a_unit_spy_turnaround_v01, left</b></a><br>candidate; T-pose for Tripo3D</td>
+<td width="50%" valign="top"><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_back.png"><img src="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01_back.png" width="440"></a><br><a href="concept/universes/universe-a/generated/images/a_unit_spy_turnaround_v01.md"><b>a_unit_spy_turnaround_v01, back</b></a><br>candidate; T-pose for Tripo3D</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01_log_carried.png"><img src="concept/universes/universe-a/generated/models/a_prop_wood_v01_log_carried.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01.md"><b>The Brave's log</b></a><br>under the arm and on the head; our colours</td>
 <td width="50%" valign="top"><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01_sprites.png"><img src="concept/universes/universe-a/generated/models/a_prop_wood_v01_sprites.png" width="440"></a><br><a href="concept/universes/universe-a/generated/models/a_prop_wood_v01.md"><b>The log in the game's pictures</b></a><br>on the head above, under the arm below</td>
 </tr>
