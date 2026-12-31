@@ -373,6 +373,32 @@ One turnaround per kind: front, side, back (and 3/4), full body, A-pose, same sc
 
 - **Check:** no weapon at all; fire only in open hands; distinct from the warrior's width.
 
+**Variant for the 3D model** (T-pose, empty hands, no fire: the game adds it; three views to cut apart for Tripo3D; complete, nothing to add):
+
+  ```
+  Original concept art for an original tribal god game: a 3D render of a clay figurine, like a stop-motion claymation character. The figure is sculpted from matte modelling clay with soft finger-pressed surfaces, smooth rounded edges and clean simple shapes. Not a 2D drawing or illustration, no outlines, no cel shading. Palette: warm brown skin, dark umber hair, charcoal black, a little ember orange, flat saturated blue as the only tribe colour.
+
+  Character turnaround sheet of one single character, the fire warrior, who throws fire with his bare hands. Three full-body views side by side in one row, well spaced so that no arms touch or overlap between views, all at the same scale with the feet on the same line: front, exact left side, back. Exactly the same character, clothes and accessories in every view.
+
+  Proportions, very important: a tall, lean, wiry adult man, about six and a half heads tall, with a small head, a slim waist, a flat stomach and long, thin but athletic arms and legs. Clearly slimmer than a heavy fighter: quick and agile, not bulky. His arms are long: with the arms stretched out, the width from fingertip to fingertip equals his full height. His legs make up half of his height. Not a child, not a dwarf, not chibi.
+
+  Pose, identical in every view: a strict T-pose, standing straight, both arms stretched out horizontally to the sides at shoulder height, elbows straight, palms facing down, fingers straight and slightly apart, legs straight and clearly apart, head level and looking forward. Both hands are completely empty: he holds nothing, and there is no fire, flame, smoke, weapon or other object anywhere in the image.
+
+  The fire warrior:
+  - barefoot, with a sharp, intense, focused face, clean-shaven, fully visible;
+  - thick dark umber hair swept up and back into five or six large, chunky, pointed locks, like a flame made of clay, with ember orange tips; the hair does not cover his face or hang on his shoulders;
+  - one wide stripe of ember orange face paint across the eyes and cheekbones;
+  - a bare chest and bare shoulders, with one wide flat saturated blue strap across the chest and the back, from the right shoulder to the left hip, tight to the body, with no loose ends;
+  - a flat saturated blue cloth wrap around the hips, ending just above the knees, with a plain charcoal hem and a simple charcoal cloth belt; nothing hangs from the belt;
+  - charcoal black cloth wraps on both forearms, from the wrists to just below the elbows, tight to the skin; the hands are bare, with fingertips slightly darkened by soot.
+
+  The flame-shaped hair, the slim body, the black forearms and the blue hip wrap must still be recognisable when the figure is very small. Plain light-grey background, even flat lighting, no cast shadow. No magic, no glow: the paint and the hair are matte.
+
+  Avoid: fire, flames, fireballs, sparks, smoke, embers, burning hair, glowing hands, glowing eyes, weapons, club, axe, sword, spear, staff, torch, shield, held objects, props, bent arms, lowered arms, A-pose, closed fists, gloves, overlapping views, a three-quarter view, short arms, short legs, a big head, childlike or chibi proportions, a bulky or bodybuilder body, a helmet, a cap, a headband, a mask, a feather headdress, horns, a beard, long hair on the shoulders, thin hair strands, a vest, armour, shoulder pads, sleeves, capes, loose cloth, hanging straps, pouches, skulls, bones, metal, gold, jewellery, shoes, tattoos, red, yellow, green or turquoise clothing, real-world ethnic regalia or sacred symbols, 2D illustration, drawn outlines, photorealism, fine noisy texture, neon colours, scenery, other characters, different outfits between views, cropped hands, feet or hair, text, labels, logos, watermarks, any existing game's characters or style.
+  ```
+
+- **Check:** hands empty and no fire anywhere, slimmer than the warrior, arms as long as he is tall, blue on strap and hip wrap in all views.
+
 ### `a.unit.preacher.turnaround`
 - **Shows:** the Preacher: silhouette, clothing, equipment
 - **Aspect / size:** 16:9 or 3:2, largest offered
