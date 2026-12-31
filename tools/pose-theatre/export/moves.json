@@ -346,6 +346,11 @@
    "made_for": "warrior",
    "held_or_set": "arm",
    "contact_second": 0.417,
+   "warrior_distance": {
+    "brave": 1.11,
+    "warrior": 1.06,
+    "shaman": 1.13
+   },
    "then_armed": "return__after_diagonal_slash",
    "source": "KayKit Character Animations 1.1",
    "original": "Melee_1H_Attack_Slice_Diagonal",
@@ -362,6 +367,11 @@
    "made_for": "warrior",
    "held_or_set": "arm",
    "contact_second": 0.75,
+   "warrior_distance": {
+    "brave": 1.87,
+    "warrior": 1.81,
+    "shaman": 1.88
+   },
    "then_armed": "return__after_leaping_chop",
    "source": "KayKit Character Animations 1.1",
    "original": "Melee_1H_Attack_Jump_Chop",

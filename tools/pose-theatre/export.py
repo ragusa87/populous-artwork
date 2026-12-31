@@ -5,7 +5,7 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from adapt import *
-import staff
+import staff,bone
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 RATE=dict(idle=6,_guard=6,walk=10,_step=10,_back=10,taunt_hide=6,taunt_wave=6,taunt_punch=6,_return=12)      # as FPSG in page/app.js
 FLOAT=('flung','spirit','drown','pedal','jump','cast','tumble')       # not resting on the ground
@@ -22,7 +22,9 @@ def frames(c): a=A[c['off']:c['off']+c['T']].astype(float); L=a[:,:68].reshape(-
 def fitted(a):
     c,u=a; L,h=frames(c)
     if u not in _U: return L,h
-    return adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
+    L,h=adapt(L,h,_S,_U[u],c['pose'] not in FLOAT)
+    if u=='warrior' and c.get('atk')=='W': L,h,a=bone.aim(c,L,h,np.array(B[u]['rest'])); print(c['label'],'chest turned by',round(a),'degrees')
+    return L,h
 def held(a):
     """the Shaman with her staff (staff.py); kept in data/, as it takes a while: only what changed is done again"""
     c,L,h,ref=a; k=hashlib.sha1(pickle.dumps((open('staff.py').read(),name(c),c.get('hit'),c['loop'],L.round(5).tolist(),h.round(5).tolist(),B['shaman']['pos'],B['shaman']['rest']))).hexdigest()[:16]; f='data/staff/'+name(c)+'.npz'
@@ -89,6 +91,7 @@ if __name__=='__main__':
         for i,(L,h,s) in zip(own,e.map(held,[(K[i],*S['shaman'][i],ref) for i in own])): S['shaman'][i]=(L,h); SL[K[i]['id']]=s
         GW=next(c for c in K if name(c)=='guard__weapon_ready'); FOE=dict(brave=(B['brave'],*frames(K[G])),warrior=(B['warrior'],*frames(GW)),shaman=(B['shaman'],*S['shaman'][G]))
         REACH={K[i]['id']:{u:staff.contact(K[i],*S['shaman'][i],SL[K[i]['id']],B['shaman'],*f)[0] for u,f in FOE.items()} for i in own if staff.HOLD[name(K[i])] in staff.BLOW}; print('her staff lands at',REACH)
+    HITS={c['id']:{u:round(float(bone.touch(*S['warrior'][i],B['warrior'],*f)[round(c['hit']*24),0]),2) for u,f in FOE.items()} for i,c in enumerate(K) if c.get('atk')=='W'}; print('his bone lands at',HITS); assert all(x>.5 for h in HITS.values() for x in h.values())
     M=[frames(c) for c in K]; D['units']={}
     for u,s in S.items():
         bad=[name(c) for c,(L,h) in zip(K,s) if not(np.isfinite(L).all() and np.isfinite(h).all())]; assert not bad,(u,bad)
@@ -96,7 +99,7 @@ if __name__=='__main__':
         for c,(L,h) in zip(K,s): off[c['id']]=o; o+=c['T']; out.append(np.concatenate([np.round(L.reshape(len(h),-1)*32767),np.round(h*8000)],1).astype('<i2').tobytes())
         D['units'][u]=dict(off=off,data=base64.b64encode(b''.join(out)).decode())
     D['units']['shaman']['slide']={i:s.round(3).tolist() for i,s in SL.items()} # her poses, and where her hand is on the staff
-    D['units']['shaman']['reach']=REACH # how far apart the two stand when her staff lands
+    D['units']['warrior']['reach']=HITS; D['units']['shaman']['reach']=REACH # how far apart the two stand when her staff lands
     json.dump(D,open('page/data/clips.json','w'),ensure_ascii=False)
     if '--page' in sys.argv: sys.exit()
     J=[]
@@ -106,6 +109,7 @@ if __name__=='__main__':
         if c.get('prop') and c['prop'] not in('water','shore'): m['held_or_set']=c['prop']     # water belongs to the game's ground
         if 'hit' in c: m['contact_second']=c['hit']
         if name(c) in staff.HOLD: m['shaman']='holds her staff: '+staff.HOLD[name(c)]
+        if c['id'] in HITS: m['warrior_distance']=HITS[c['id']]
         if c['id'] in REACH: m['shaman_distance']=REACH[c['id']]
         for x in ret: m['then_armed' if x['armed'] else 'then']=name(x)
         m.update(source=c['src'],original=c.get('orig') or '',licence=c['lic']); J.append(m)

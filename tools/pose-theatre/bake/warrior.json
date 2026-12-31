@@ -33,7 +33,8 @@
  "hold": {
   "*": {
    "glb": "../export/prop_bone.glb",
-   "joint": "gripR"
+   "joint": "gripR",
+   "turn": "../props/bone.json"
   },
   "pray": null,
   "chop": null,

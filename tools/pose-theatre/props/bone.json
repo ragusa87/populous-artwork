@@ -16,9 +16,31 @@
   ]
  ],
  "paint": {
-  "tripo_part_0": "#9a6b45",
+  "tripo_part_0": "#5a3419",
   "tripo_part_1": "#f3ecdb",
   "tripo_part_2": "#ece2cb",
   "tripo_part_3": "#f3ecdb"
+ },
+ "turn": {
+  "victory": [
+   40,
+   300
+  ],
+  "trade": [
+   50,
+   180
+  ],
+  "kick": [
+   40,
+   120
+  ],
+  "shoved": [
+   70,
+   150
+  ],
+  "fall": [
+   10,
+   210
+  ]
  }
 }

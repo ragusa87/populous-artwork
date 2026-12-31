@@ -60,6 +60,11 @@ Tripo's models. The cures are in `units/warrior.json`, explained at the top of `
 arms), `sleeve` (the arm's end sticking out of the vest), `lining` (no belly or thigh under the clothes), `skirt` (a leg coming
 through), `under` with `out` (a sash sinking in the vest), `cut` (loose bits). Black, unpainted places are filled by themselves.
 
+**A weapon in the hand** (`props/<name>.json`, `hold` in `bake/<kind>.json`; `null` for a pose with empty hands) has two traps: it goes
+through the head in poses with raised fists (`turn` tilts it), and it **passes beside the enemy**, as the movements were not made for it.
+`bone.py` turns the chest into the blow and measures the distance; check with `python3 bone.py` and
+`node tests/staff-hits.js out.jpg bone` (0 or less: it touches).
+
 To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
 original as `brave` and name the new model otherwise (`brave_v01`).
 

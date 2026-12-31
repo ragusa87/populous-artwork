@@ -3,7 +3,8 @@ Writes export/prop_<name>.glb and adds it to page/data/props.json. The model sta
 the origin and the handle goes along +Z, as the joints gripL and gripR expect.
 props/<name>.json: name; length in metres; hand: where the hand holds it, 0 the foot, 1 the top; hue (if wanted): colours of the
 texture between two hues, in degrees, that move to another hue. axis: two points of the model, foot and top, for a
-model that does not stand upright. paint: for a model without texture, a colour for each part by name. flame: for a ball of fire without texture, its colours from the heart
+model that does not stand upright. paint: for a model without texture, a colour for each part by name. turn: for some poses,
+[degrees, direction]: tilted in the hand, so that it does not go through the head. flame: for a ball of fire without texture, its colours from the heart
 to the tips; it shines by itself (no shade), its middle is at the origin and it stays upright, flames towards +Y."""
 import sys,json,base64,io,struct
 import numpy as np
@@ -38,4 +39,4 @@ j=json.dumps(G).encode(); j+=b' '*(-len(j)%4); f='export/prop_'+U['name']+'.glb'
 q=lambda a,t:base64.b64encode(a.astype(t).tobytes()).decode(); pf='page/data/props.json'
 try: A=json.load(open(pf))
 except FileNotFoundError: A={}
-A[U['name']]=dict(pos=q(np.round(P*10000),'<i2'),nor=q(np.round(N*127),'i1'),uv=q(np.round(np.clip(Q,0,1)*65535),'<u2'),idx=q(T,'<u2'),tex='data:image/jpeg;base64,'+base64.b64encode(jpg).decode(),**({'glow':1} if FL else {})); json.dump(A,open(pf,'w')); print(f,len(T)//3,'triangles, along Z from',P[:,2].min().round(2),'to',P[:,2].max().round(2))
+A[U['name']]=dict(pos=q(np.round(P*10000),'<i2'),nor=q(np.round(N*127),'i1'),uv=q(np.round(np.clip(Q,0,1)*65535),'<u2'),idx=q(T,'<u2'),tex='data:image/jpeg;base64,'+base64.b64encode(jpg).decode(),**({'glow':1} if FL else {}),**({'turn':U['turn']} if 'turn' in U else {})); json.dump(A,open(pf,'w')); print(f,len(T)//3,'triangles, along Z from',P[:,2].min().round(2),'to',P[:,2].max().round(2))
