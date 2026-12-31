@@ -33,10 +33,12 @@ Image to 3D. Text hint, if any, to fill in.
 **Watch:**
 - **At 34 px** the vest is close to the skin colour: sash, skirt and broad shoulders make him the Warrior. To compare with
   the Brave once that model exists.
-- The belly is open at the back, under the vest: hidden by moving the vest's edge in when the skeleton is put in.
+- **Shadows painted in the skin**, dark under the arms; **unpainted, black places** inside the vest and armholes; no belly at the
+  back and no thighs under the skirt. All corrected in the pose theatre (below), not in this file.
 - Arms a little short (span 89% of his height). Not lengthened.
 - No weapon.
 
 **Done in [tools/pose-theatre](../../../../../tools/pose-theatre/README.md)** (settings in `units/warrior.json`, this file unchanged):
-the project's skeleton in place of Tripo's, all the chosen movements, blue turned to the tribe's colour. Result:
+the project's skeleton in place of Tripo's, all the chosen movements, blue turned to the tribe's colour,
+painted shadows evened out, black places painted, skin added at the waist and thighs, a skirt that follows the legs. Result:
 `export/unit_warrior.glb`.
