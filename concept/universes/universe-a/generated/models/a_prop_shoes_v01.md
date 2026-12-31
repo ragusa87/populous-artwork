@@ -44,8 +44,9 @@ None: image to 3D.
 | Preacher | 1, low | grey-brown |
 | Spy | 2, boot | charcoal |
 | Shaman | 5, low, so that her ankle bands show | light brown |
+| Wildman | 3, low, with ties | brown |
 
-Which shoe and which colour are a proposal. The Wildman gets a pair when their model is there. Each shoe is sized to its foot; the foot inside
+Which shoe and which colour are a proposal. Each shoe is sized to its foot; the foot inside
 is taken away, so no toe comes through. Checked standing, walking, kneeling, falling, kicking, rolling and jumping. The units' own `.glb` files and their older pictures still show bare feet.
 
 **The first trial, on the Warrior** (replaced): one shoe on each foot, 30% wider and 10% longer to cover his feet, plain dark brown.

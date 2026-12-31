@@ -33,7 +33,7 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
 
 - `poses.py`: every variation, as body positions at a few moments, or taken from a library.
 - `rig.py`, `arms.py`: the shared skeleton of 17 joints, arm and leg solving, moving library clips onto it.
-- `bodies.py`: the clay test figures. All units but the Wildman are now real models, settings in `units/`; running this file again leaves the real models as they are.
+- `bodies.py`: the clay test figures. All units are now real models, settings in `units/`; running this file again leaves the real models as they are.
 - `returns.py`: the short returns to guard, and the steps with a weapon in hand.
 - `out.py`: writes `page/data/clips.json`.
 - `adapt.py`: fits a movement to a body of other proportions. `export.py`: writes [export/](export/README.md), the files to reuse.
@@ -41,7 +41,8 @@ UAL=<folder> KAYKIT=<folder> SHAMAN_TEX=<folder> sh tools/pose-theatre/build.sh 
   Feet stay planted and step when the unit moves or changes pose (`feet` in `Actor`).
 - `simplify.mjs`, `fit_model.py`, `units/`: put the shared skeleton in a new 3D model. `bake/`: a unit's pictures for the game.
   The steps: the skill [unit-sprites](../../.claude/skills/unit-sprites/SKILL.md).
-- `join.py`: makes one skin of an arm or leg that Tripo delivered in several pieces.
+- `join.py`: makes one skin of an arm or leg that Tripo delivered in several pieces; with `sheet`, also closes missing triangles in skin, cloth and hair
+  (the Wildman, `units/wild.json`).
 - `shoes.py`: puts the shoes on a unit (`shoes` in `units/<kind>.json`); `fit_model.py add` does it by itself.
 - `prop.py`, `props/`: a tool or weapon ready to be held (the Shaman's staff, the Fire Warrior's fireball, the Warrior's bone, the Brave's log).
 - `book.py`, `props/book.json`, `props/kaykit/`: the Preacher's book, which opens and closes, and how she holds it. The book is KayKit's

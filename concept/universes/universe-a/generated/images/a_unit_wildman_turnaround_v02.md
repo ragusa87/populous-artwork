@@ -49,3 +49,5 @@ The same Wildman, now in a T-pose. A wide image is what made it possible: the sq
 - **The side view is his right side** (bare shoulder). In Tripo3D it goes in the *right* place, or the hide may change shoulder.
 - Some stitching remains on the hide; not visible at the game's size.
 - More realistic than the other units, with hair on the skin: check next to them in 3D.
+
+3D model made from it: [a_unit_wildman_v01.glb](../models/a_unit_wildman_v01.md).

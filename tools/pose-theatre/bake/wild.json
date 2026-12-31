@@ -1,0 +1,20 @@
+{
+ "kind": "wild",
+ "glb": "../export/unit_wild.glb",
+ "head": 1.64,
+ "tribe": [],
+ "poses": {
+  "idle": "idle__calm_breathing",
+  "walk": "walk__natural_stride",
+  "eat": "eat__picking_then_eating",
+  "drink": "drink__on_all_fours_like_an_animal",
+  "reel": "reel__hit_in_the_chest",
+  "fall": "fall__dramatic_death",
+  "drown": "drown__going_under_one_hand_up",
+  "flung": "flung__tilted_spin_head_low",
+  "tumble": "tumble__forward_rolls",
+  "panic": "panic__arms_in_the_air",
+  "carbonized": "carbonized__jolted_then_topples",
+  "spirit": "spirit__spiralling_up"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "kind": "wild",
+ "height": 1.64,
+ "top": 0.99,
+ "joints": {
+  "hips": [
+   -0.0,
+   0.5063,
+   0.0058
+  ],
+  "spine": [
+   -0.0,
+   0.5822,
+   0.0054
+  ],
+  "chest": [
+   -0.0,
+   0.6709,
+   -0.0014
+  ],
+  "neck": [
+   0,
+   0.825,
+   -0.02
+  ],
+  "head": [
+   0,
+   0.862,
+   -0.008
+  ],
+  "armL": [
+   0.105,
+   0.782,
+   -0.02
+  ],
+  "foreL": [
+   0.212,
+   0.768,
+   -0.012
+  ],
+  "handL": [
+   0.315,
+   0.768,
+   0.04
+  ],
+  "armR": [
+   -0.105,
+   0.782,
+   -0.02
+  ],
+  "foreR": [
+   -0.212,
+   0.768,
+   -0.012
+  ],
+  "handR": [
+   -0.315,
+   0.768,
+   0.04
+  ],
+  "thighL": [
+   0.055,
+   0.485,
+   0.0
+  ],
+  "shinL": [
+   0.071,
+   0.272,
+   -0.008
+  ],
+  "footL": [
+   0.082,
+   0.057,
+   -0.025
+  ],
+  "thighR": [
+   -0.055,
+   0.485,
+   0.0
+  ],
+  "shinR": [
+   -0.071,
+   0.272,
+   -0.008
+  ],
+  "footR": [
+   -0.082,
+   0.057,
+   -0.025
+  ]
+ },
+ "bind": {
+  "tripo_part_(0|5|16|26|30|32|33|34|36|37|38|39|40|42)": "head",
+  "tripo_part_(22|28|35|41)": [
+   "chest",
+   "neck"
+  ],
+  "top": [
+   "chest",
+   "spine",
+   "hips"
+  ],
+  "tripo_part_14": [
+   "spine",
+   "hips"
+  ],
+  "(skirt|tripo_part_20)": "skirt",
+  "(hair|face)": "head"
+ },
+ "tribe": [],
+ "model": "concept/universes/universe-a/generated/models/a_unit_wildman_v01.glb",
+ "skirt": {
+  "top": 0.92,
+  "full": 0.72,
+  "split": 0.1
+ },
+ "join": {
+  "step": 0.0019,
+  "seam": 0.012,
+  "colour": [
+   176,
+   122,
+   88
+  ],
+  "even": 0.8,
+  "limbs": {
+   "bodyR": {
+    "parts": "tripo_part_(11|15|25|9|22|41)",
+    "faces": 4400,
+    "sheet": 0.0028,
+    "close": [
+     0.02,
+     0.003,
+     0.3
+    ],
+    "step": 0.0022,
+    "fill": {
+     "of": "tripo_part_(11|15|22|41|28|2|4|8|29|17)",
+     "from": 0.66,
+     "to": 0.86,
+     "deep": 0.004,
+     "level": 0.45
+    }
+   },
+   "armL": {
+    "parts": "tripo_part_(17|19|10)",
+    "faces": 1900,
+    "sheet": 0.0028,
+    "close": [
+     0.012,
+     0.003,
+     0.3
+    ]
+   },
+   "legL": {
+    "parts": "tripo_part_(18|23|13|6)",
+    "faces": 1700,
+    "sheet": 0.0028,
+    "close": [
+     0.012,
+     0.003,
+     0.3
+    ]
+   },
+   "legR": {
+    "parts": "tripo_part_(24|31|12|7)",
+    "faces": 1700,
+    "sheet": 0.0028,
+    "close": [
+     0.012,
+     0.003,
+     0.3
+    ]
+   },
+   "top": {
+    "parts": "tripo_part_(2|4|8|29)",
+    "faces": 4200,
+    "sheet": 0.0028,
+    "close": 0.013,
+    "keep": true,
+    "size": 1024,
+    "step": 0.0022
+   },
+   "skirt": {
+    "parts": "tripo_part_(1|3|21|27)",
+    "faces": 3800,
+    "sheet": 0.0028,
+    "close": 0.014,
+    "keep": true,
+    "size": 1024,
+    "step": 0.0022
+   },
+   "hair": {
+    "parts": "tripo_part_(0|16|33|34|36|37|38|39|40|42)",
+    "faces": 5200,
+    "sheet": 0.0018,
+    "close": 0.008,
+    "keep": true,
+    "size": 1024,
+    "step": 0.0016
+   },
+   "face": {
+    "parts": "tripo_part_(5|26|30|32)",
+    "faces": 2600,
+    "sheet": 0.0012,
+    "close": 0.007,
+    "keep": true,
+    "step": 0.0013
+   }
+  }
+ },
+ "sleeve": {
+  "parts": "armL",
+  "from": 0.105,
+  "to": 0.165
+ },
+ "arms": {
+  "add": 0.045,
+  "between": [
+   [
+    0.135,
+    0.198
+   ],
+   [
+    0.226,
+    0.298
+   ]
+  ],
+  "parts": "(armL|bodyR)"
+ },
+ "shoes": {
+  "model": 3,
+  "colour": "#664d34",
+  "sole": "#8a6f4c"
+ },
+ "cut": [
+  {
+   "parts": "bodyR",
+   "from": [
+    0.084,
+    0,
+    -1
+   ],
+   "to": [
+    0.6,
+    1,
+    1
+   ]
+  }
+ ]
+}

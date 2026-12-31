@@ -10,8 +10,8 @@ Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to
 
 ## Before you start
 
-- **Is there a real model?** Only units with their own 3D model go through this. The clay figure in `page/data/bodies.json`
-  (wild; `base` is the hidden one the movements were made on) are stand-ins to judge movements: do not draw final pictures from them.
+- **Is there a real model?** Only units with their own 3D model go through this. All seven have one now. `base` in `page/data/bodies.json`
+  is the hidden figure the movements were made on: do not draw pictures from it.
 - Pull only the model you need, the owner's connection is slow: `git lfs pull -I "<path of the .glb>"`.
 - The model must be a T-pose, facing the front view. A skeleton of Tripo's own inside is ignored; its joints are a
   good check of step 2. FBX: ask for a GLB export (converted by hand, the pictures come out upside down: skin patches on the skirt).
@@ -58,6 +58,8 @@ python3 fit_model.py add <scratch>/light.json units/<kind>.json
 # joins visible at knees, ankles or elbows, or dark palms: first join.py (see units/brave.json, "join"), then add with joined.json
 # (cloth in many pieces, gaps at belt and shoulders: "lining" with "inside", see units/spy.json)
 # shoes: "shoes" in units/<kind>.json (model, colour, sole), see shoes.py; every unit wears some (owner, 2026-12-31). Bare feet in the model are best
+# missing triangles in the skin, cloth or hair (look at the model from close): run simplify.mjs with 60000, then join.py with "sheet", see units/wild.json;
+#   slow (minutes): a 4th argument, names with commas, does only those parts
 # python3 join.py <scratch>/light.json units/<kind>.json <scratch>/joined.json
 ```
 
@@ -72,7 +74,7 @@ through the head in poses with raised fists (`turn` tilts it), and it **passes b
 `node tests/staff-hits.js out.jpg bone` (0 or less: it touches). Something in both hands, flames that stay upright, a ball that grows and
 leaves: `bake/fire.json`. A thing that opens: `book.py`, `book` in `bake/preacher.json`.
 
-To replace a stand-in, use its name as `kind` (`wild`). Never use `base`: the movements were made on it.
+To replace a unit's model, use its name as `kind`. Never use `base`: the movements were made on it.
 
 Shorter arms than the shared body are normal: `adapt.py` handles them. Two more settings, both used in `units/shaman.json`:
 
