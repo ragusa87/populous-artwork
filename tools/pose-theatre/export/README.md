@@ -8,6 +8,7 @@ moments a second. Made by [export.py](../export.py); do not edit by hand.
 | `moves.glb` | the skeleton and the movements, no body |
 | `unit_brave.glb`, `unit_warrior.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with the movements **fitted to her proportions** |
+| `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `moves.json` | for each movement: pose, loop or not, length, number of pictures for the game, moment of contact, which return follows (`then`, or `then_armed` with a weapon), source and licence |
 
 Names are `<pose>__<variation>`, for example `strike__straight_right`. Movements marked `return__after_...` bring a unit back
@@ -21,7 +22,7 @@ to guard; a move without `then` already ends there.
 - **Other proportions**, or a new 3D model: follow the skill
   [unit-sprites](../../../.claude/skills/unit-sprites/SKILL.md). `adapt.py` puts the feet back on the ground, keeps joined
   hands together and lets a lying body rest on the ground.
-- Tools go on the empty joints `gripL` and `gripR`, handle along +Z. They are not in the files; `held_or_set` names them. Water is never part
+- Tools go on the empty joints `gripL` and `gripR`, handle along +Z. They are not in the unit files; `held_or_set` names them. Water is never part
   of a unit: the game draws it.
 
 ## To know

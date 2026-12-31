@@ -1,0 +1,7 @@
+{
+ "name": "staff",
+ "model": "concept/universes/universe-a/generated/models/a_prop_staff_v01.glb",
+ "length": 1.45,
+ "hand": 0.384,
+ "hue": {"from": [195, 235], "to": 174}
+}

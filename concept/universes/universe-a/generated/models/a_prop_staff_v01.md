@@ -32,6 +32,10 @@ Create a mage staff, using old material, wood mainly.
 - **Reads at the game's size**, at its own thickness: the shaft stays whole and the stone is the brightest point.
 - One separate object: easy to put in her hand.
 
+**In her hand** (2026-12-31): [tools/pose-theatre](../../../../../tools/pose-theatre/README.md) makes a light copy, 1.45 m long, with
+the stone in turquoise, held at the leather wrap for the spells (`props/staff.json`, `export/prop_staff.glb`). This file is
+unchanged; the ribbons are still missing.
+
 **To do:**
 - **Stone in turquoise** (`#3CE0D0`), as the brief says. Blue is the blue tribe's colour, and the stone must not change
   with the tribe.

@@ -86,6 +86,11 @@ turns), `armed` (`true` for a unit that goes back to guard with a weapon), and `
 Which poses a unit needs: [unit-poses.md](../../../specifications/unit-poses.md). Names: `export/moves.json`. When several
 versions of a pose were kept, ask the owner which one, or whether to use them all.
 
+**A tool or weapon in the hand:** make it light with `simplify.mjs`, write `props/<name>.json` (length, where the hand holds it,
+a colour to change), run `python3 prop.py <scratch>/light.json props/<name>.json`, then in `bake/<kind>.json`:
+`"hold": {"cast": {"glb": "../export/prop_staff.glb", "joint": "gripR"}}`, one line per pose. Example: `props/staff.json`.
+A stone or metal that is not the tribe's must not be pink, nor look like a tribe's colour.
+
 ```sh
 node bake/bake.js bake/<kind>.json <scratch>/out             # all
 node bake/bake.js bake/<kind>.json <scratch>/out idle,walk   # a few
@@ -109,6 +114,6 @@ Show the owner the check picture and the size in MB, and say what was not tested
 - **Never loaded in the game.** The index follows its format (`unit-atlas 1`), but the game knows only some of the poses today and
   does not play returns.
 - Colours and light are close to the game's baker, not identical.
-- Weapons, staff, axe, log and book are not drawn yet: they go on the joints `gripL` and `gripR`.
+- Only the Shaman's staff exists as a real tool. Weapons, axe, log and book wait for their models (step 4, `hold`).
 - Hair and clothes do not move by themselves.
 - `drown` sinks by itself while the game sinks the body too: see `unit-poses.md`, "Differences with the game".

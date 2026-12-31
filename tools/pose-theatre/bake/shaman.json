@@ -16,5 +16,11 @@
  "tribe_hue": [
   190,
   262
- ]
+ ],
+ "hold": {
+  "cast": {
+   "glb": "../export/prop_staff.glb",
+   "joint": "gripR"
+  }
+ }
 }
