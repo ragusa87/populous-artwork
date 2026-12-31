@@ -10,8 +10,8 @@ Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to
 
 ## Before you start
 
-- **Is there a real model?** Only units with their own 3D model go through this. The five clay figures in `page/data/bodies.json`
-  (brave, fire, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
+- **Is there a real model?** Only units with their own 3D model go through this. The four clay figures in `page/data/bodies.json`
+  (brave, preacher, spy, wild) are stand-ins to judge movements: do not draw final pictures from them.
 - Pull only the model you need, the owner's connection is slow: `git lfs pull -I "<path of the .glb>"`.
 - The model must be a T-pose, facing the front view. A skeleton of Tripo's own inside is ignored; its joints are a
   good check of step 2. FBX: ask for a GLB export (converted by hand, the pictures come out upside down: skin patches on the skirt).
@@ -27,6 +27,8 @@ Run everything from `tools/pose-theatre/`. Steps 1 to 4 were tried from start to
 ```sh
 node simplify.mjs <model>.glb <scratch>/light.json 20000
 ```
+
+**Patches on the skirt or the hair?** That part has two sets of texture coordinates: add `uv2` at the end of the command.
 
 It keeps the parts and their textures. "Shape off by" should stay under about 1%; if not, ask for more triangles (at most
 65,000 points in all).
@@ -46,7 +48,7 @@ python3 fit_model.py picture <scratch>/light.json units/<kind>.json <scratch>/fi
 - `top`: the top of the **head**, not of feathers or a hat. `height`: 1.6 for a normal adult.
 - `kind`: replace `NAME`.
 - `bind`: what each loose part follows, by part name (a pattern). Hair, mask, hat, feathers: `"head"`. Long braids:
-  `["head","neck"]`. Skirt, belt and what hangs on them: `"skirt"`. Top: `["chest","spine","hips"]`. Limbs need nothing.
+  `["head","neck"]`. Skirt, belt and what hangs on them: `"skirt"`. A bare chest in several parts: nothing, or gaps open at the shoulders. Top: `["chest","spine","hips"]`. Limbs need nothing.
 - `tribe`: the names of the materials in tribe colour (`mat` in `light.json`). It works when the model comes in parts; if the
   colour is painted together with skin in one part, tell the owner that the part must be split
   ([tribe-colour.md](../../../specifications/tribe-colour.md)).
@@ -63,7 +65,8 @@ through), `under` with `out` (a sash sinking in the vest), `cut` (loose bits). B
 **A weapon in the hand** (`props/<name>.json`, `hold` in `bake/<kind>.json`; `null` for a pose with empty hands) has two traps: it goes
 through the head in poses with raised fists (`turn` tilts it), and it **passes beside the enemy**, as the movements were not made for it.
 `bone.py` turns the chest into the blow and measures the distance; check with `python3 bone.py` and
-`node tests/staff-hits.js out.jpg bone` (0 or less: it touches).
+`node tests/staff-hits.js out.jpg bone` (0 or less: it touches). Something in both hands, flames that stay upright, a ball that grows and
+leaves: `bake/fire.json`.
 
 To replace a stand-in, use its name as `kind` (`brave`...). **`brave` is special**: the movements were made on it, so keep the
 original as `brave` and name the new model otherwise (`brave_v01`).

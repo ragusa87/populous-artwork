@@ -1,11 +1,13 @@
-// A new unit's model, made light: node simplify.mjs model.glb out.json [triangles, 20000]
+// A new unit's model, made light: node simplify.mjs model.glb out.json [triangles, 20000] [uv2]
+// uv2: where a part has two sets of texture coordinates, take the second. For models whose skirt or hair comes out in patches.
 // model.glb: a T-pose without skeleton, any number of parts and textures. Needs the npm packages three 0.147 and meshoptimizer: NODE_MODULES=<their folder>
 import fs from 'fs';import path from 'path';import {pathToFileURL as U} from 'url';
-const [inp,out,max=20000]=process.argv.slice(2),nm=p=>import(U(path.join(process.env.NODE_MODULES,p)).href);globalThis.self=globalThis;
+const [inp,out,max=20000,set2]=process.argv.slice(2),nm=p=>import(U(path.join(process.env.NODE_MODULES,p)).href);globalThis.self=globalThis;
 const T=await nm('three/build/three.module.js'),{GLTFLoader}=await nm('three/examples/jsm/loaders/GLTFLoader.js'),{MeshoptSimplifier:S}=await nm('meshoptimizer/meshopt_simplifier.module.js').catch(()=>nm('meshoptimizer/index.js'));await S.ready;
 const b=fs.readFileSync(inp),jl=b.readUInt32LE(12),j=JSON.parse(b.subarray(20,20+jl)),bin=b.subarray(28+jl),imgs=(j.images||[]).map(i=>{const v=j.bufferViews[i.bufferView];return{mime:i.mimeType,data:bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength).toString('base64')}});
 const tex=(j.materials||[]).map(m=>{const t=m.pbrMetallicRoughness?.baseColorTexture;return t?j.textures[t.index].source??j.textures[t.index].extensions?.EXT_texture_webp?.source:null});
 delete j.images;delete j.textures;delete j.extensionsRequired;(j.materials||[]).forEach(m=>{for(const k of['normalTexture','occlusionTexture','emissiveTexture','extensions'])delete m[k];const p=m.pbrMetallicRoughness;if(p){delete p.baseColorTexture;delete p.metallicRoughnessTexture}});
+if(set2==='uv2')for(const m of j.meshes)for(const{attributes:a}of m.primitives)if(a.TEXCOORD_1!=null){a.TEXCOORD_0=a.TEXCOORD_1;console.log('second set of coordinates:',m.name)}
 (j.materials||[]).forEach((m,i)=>{m.name=i+'|'+(m.name||'')});let s=Buffer.from(JSON.stringify(j));s=Buffer.concat([s,Buffer.alloc((4-s.length%4)%4,32)]);const h=Buffer.alloc(20);[0x46546C67,2,20+s.length+b.length-20-jl,s.length,0x4E4F534A].forEach((v,i)=>h.writeUInt32LE(v,i*4));const f=Buffer.concat([h,s,b.subarray(20+jl)]);
 const g=await new GLTFLoader().parseAsync(f.buffer.slice(f.byteOffset,f.byteOffset+f.length),'');g.scene.updateMatrixWorld(true);const ms=[];g.scene.traverse(o=>o.isMesh&&ms.push(o));
 let total=0;const parts=ms.map(m=>{const q=m.geometry.clone().applyMatrix4(m.matrixWorld);if(!q.index)q.setIndex([...Array(q.attributes.position.count).keys()]);if(!q.attributes.normal)q.computeVertexNormals();total+=q.index.count/3;return{name:m.name,mat:m.material.name,g:q}});

@@ -6,8 +6,9 @@ moments a second. Made by [export.py](../export.py); do not edit by hand.
 | File | What it holds |
 |---|---|
 | `moves.glb` | the skeleton and the movements, no body |
-| `unit_warrior.glb` | the Warrior (from [a_unit_warrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_warrior_v01.md)) with all the movements, fitted to him. No weapon yet |
-| `unit_brave.glb`, `unit_fire.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
+| `unit_warrior.glb` | the Warrior (from [a_unit_warrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_warrior_v01.md)) with all the movements, fitted to him. His weapon is apart: `prop_bone.glb` |
+| `unit_fire.glb` | the Fire Warrior (from [a_unit_firewarrior_v01](../../../concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.md)) with all the movements, fitted to him. His fire is apart: `prop_fireball.glb`, half size in each hand, full size when thrown |
+| `unit_brave.glb`, `unit_preacher.glb`, `unit_spy.glb`, `unit_wild.glb` | a clay test figure with the same movements |
 | `unit_shaman.glb` | the Shaman (from [a_unit_shaman_v01](../../../concept/universes/universe-a/generated/models/a_unit_shaman_v01.md), made lighter, arms lengthened) with **only the movements she uses**, fitted to her and to the staff she always holds: `gripR` moves where her hand slides along it. In `moves.json`, `shaman` marks them; `shaman_distance` is how far apart, in metres, she and her enemy stand when the staff lands |
 | `prop_staff.glb` | the Shaman's staff (from [a_prop_staff_v01](../../../concept/universes/universe-a/generated/models/a_prop_staff_v01.md), made lighter, stone in turquoise), hand at the origin |
 | `prop_bone.glb` | the Warrior's bone club (from [a_prop_bone_v01](../../../concept/universes/universe-a/generated/models/a_prop_bone_v01.md), made lighter, coloured), hand at the origin, for `gripR`. `turn` in `props/bone.json`: how much to tilt it in the hand in some poses, so that it stays out of his head. In `moves.json`, `warrior_distance` is how far apart, in metres, the two stand when it lands, for each enemy |

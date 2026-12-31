@@ -35,7 +35,7 @@ const TR={blue:[47,98,201],red:[196,57,45]};
 // ---------- loading
 const got={},size={'data/bodies.json':1,'data/clips.json':1};
 async function load(u,w){const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);const rd=r.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;got[u]=n;const s=Object.values(got).reduce((a,b)=>a+b,0);$('lt').textContent='Loading the units: '+(s/1e6).toFixed(1)+' MB';$('lb').style.width=Math.min(97,s/BYTES*100)+'%'}return JSON.parse(await new Blob(ch).text())}
-const BYTES=7.4e6;
+const BYTES=9.0e6;
 const b64=(s,C)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new C(u.buffer)};
 // ---------- bodies
 const V=(x,y,z)=>new T.Vector3(x,y,z),geo={},mats={};
@@ -71,11 +71,14 @@ function pace(c){if(c.pc)return c.pc;const o=[];let l=null;for(let i=0;i<c.T-1;i
 const RET={};
 /* the moment of the ready-made picture shown at t */
 function still_(c,t){const d=(c.T-1)/D.fps,r=FPSG[c.pose]||8;if(c.pics)return Math.min(c.pics,Math.floor(t*12+1e-6)+1)/(c.pics+1)*d;if(c.loop){const n=Math.max(1,Math.round(d*r));return(Math.floor(t/d*n+1e-6)%n)/n*d}return Math.min(d,Math.floor(t*r+1e-6)/r)}
+/* the Fire Warrior keeps a small fire in each hand, except where the hands are busy, on the ground or in water */
+const LIT=['idle','walk','victory','jump','strike','trade','kick','reel','hack','throw','taunt_hide','taunt_wave','taunt_punch','stranded','_guard','_step','_back','_return','_sway','_duck','_hopback','_block','_parry'];
 const FPSG={idle:6,_guard:6,walk:10,_step:10,_back:10,taunt_hide:6,taunt_wave:6,taunt_punch:6,victory:8};
+const _f=new T.Quaternion(),_up=new T.Vector3(0,1,0);
 class Actor{
  constructor(name,tribe='blue',look){this.name=name;this.un=D.units&&D.units[name];const rest=B[name].rest;this.bones=D.joints.map((j,i)=>{const b=new T.Bone(),p=D.parents[i];b.position.set(...rest[i]);if(p>=0)b.position.sub(V(...rest[p]));return b});D.parents.forEach((p,i)=>{if(p>=0)this.bones[p].add(this.bones[i])});
   this.look=look;this.k=rest[0][1]/.8;this.g=new T.Group();this.mesh=new T.SkinnedMesh(body(name,tribe),look==='ghost'?mat('ghost').clone():mat(look||(TEX[name]?name+(tribe==='red'?'|red':''):'unit')));this.mesh.frustumCulled=false;this.mesh.castShadow=true;this.mesh.add(this.bones[0]);this.g.add(this.mesh);this.mesh.updateMatrixWorld(true);this.mesh.bind(new T.Skeleton(this.bones),new T.Matrix4());
-  this.fire=[];this.from=null;this.clip=null;this.t=0;this.fade=0;this.x=0;if(this.un&&this.un.slide)this.staff();this.q=[...Array(17)].map(()=>new T.Quaternion());this.h=V(0,0,0)}
+  this.fire=[];this.from=null;this.clip=null;this.t=0;this.fade=0;this.x=0;if(this.un&&this.un.slide)this.staff();if(name==='fire'&&TEX.fire&&look!=='ghost')this.lit=[10,7].map(i=>{const g=PROP.fireball();g.position.set(i===10?-.10:.10,-.035,.01);g.castShadow=false;this.bones[i].add(g);g.hand=i;return g});this.q=[...Array(17)].map(()=>new T.Quaternion());this.h=V(0,0,0)}
  /* the Shaman keeps her staff: her hand slides along it, D.units.shaman.slide */
  staff(){const g=PROP.staff();g.position.set(-.07,-.028,.01);if(this.look==='ghost')g.traverse(o=>{if(o.isMesh){o.material=this.mesh.material;o.castShadow=false}});this.bones[10].add(g);this.stf=g;return this}
  hold(p,arm){if(this.stf&&!['water','shore','seat','smoke','flames','ember'].includes(p))return this;if(p==='arm'||p==='club')p=arm||opt.arm;const b=this.bones,hand=(i,o)=>{const g=PROP[p]();const s=i===10?-1:1;g.position.set(.07*s,-.028,.01);if(o)o(g);b[i].add(g);return g};
@@ -94,6 +97,7 @@ class Actor{
   this.clip=c;this.t=t;this.apply(0)}
  apply(dt){const c=this.clip;if(this.held&&this.held.bone){const w=(REAL.bone.turn||{})[(c.of||c.pose).split(':')[0]],q=new T.Quaternion();if(w)q.setFromAxisAngle(new T.Vector3(Math.cos(w[1]*Math.PI/180),Math.sin(w[1]*Math.PI/180),0),w[0]*Math.PI/180);this.held.quaternion.slerp(q,Math.min(1,dt*14||1))}if(this.spd&&c.pose==='walk')dt*=this.spd/(pace(c)*this.k);this.t+=dt;if(this.next&&this.t>=this.clip.pics/12+1/12-1e-6){const n=this.next;this.next=null;this.clip=n;this.t=0;this.shot=null;return this.apply(0)}const d=(c.T-1)/D.fps;let t=this.t;if(opt.trans==='game'&&!c.free)t=still_(c,t);if(c.loop)t=((t%d)+d)%d;else t=Math.min(t,d);const s=sample(c,t,this.k,this.un);this.fade=Math.max(0,this.fade-dt);const u=this.from&&this.fd?1-this.fade/this.fd:1,e=u*u*(3-2*u);
   for(let i=0;i<17;i++){this.q[i].copy(s.q[i]);if(e<1)this.q[i].slerpQuaternions(this.from[i],s.q[i],e);this.bones[i].quaternion.copy(this.q[i])}
+  if(this.lit){const on=LIT.includes(c.pose),w=(this.lw=(this.lw||0)+dt);for(const g of this.lit){let k=on&&!(this.ball&&g.hand===(this.hand||10))?.5:0;const s=(g.s??k)+(k-(g.s??k))*Math.min(1,dt*8);g.s=s;g.visible=s>.03;g.scale.setScalar(Math.max(.01,s*(1+.07*Math.sin(w*11+g.hand))));g.quaternion.identity();for(let b=this.bones[g.hand];b&&b.isBone;b=b.parent)g.quaternion.premultiply(b.quaternion);g.quaternion.invert().multiply(_f.setFromAxisAngle(_up,w*3+g.hand))}}
   if(this.stf){const l=this.un.slide[c.id],f=Math.min(t*D.fps,c.T-1),i=Math.floor(f),v=l?l[i]+(l[Math.min(i+1,c.T-1)]-l[i])*(f-i):0;if(e>=1||this.sl==null)this.sl=v;else{if(this.fade===this.fd)this.sf=this.sl;this.sl=(this.sf??v)+(v-(this.sf??v))*e}this.stf.position.z=.01-this.sl}
   this.h.copy(s.h);if(e<1)this.h.y=this.fy+(s.h.y-this.fy)*e;this.e=e;this.bones[0].position.copy(this.h);if(this.water)this.bones[0].position.y+=.42;
   const w=performance.now()/1000;this.fire.forEach((f,i)=>{if(f.sm!=null){const k=(w*.45+f.sm)%1;f.position.set(Math.sin(i*3+k*3)*.12,this.h.y+.3+k*.9,0);f.scale.setScalar(.5+k*1.4)}else f.scale.set(1,1+.35*Math.sin(w*17+i*2),1)});}

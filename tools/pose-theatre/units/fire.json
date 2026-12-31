@@ -1,0 +1,107 @@
+{
+ "kind": "fire",
+ "model": "concept/universes/universe-a/generated/models/a_unit_firewarrior_v01.glb",
+ "height": 1.62,
+ "top": 0.925,
+ "joints": {
+  "hips": [
+   0,
+   0.468,
+   0.012
+  ],
+  "spine": [
+   0,
+   0.532,
+   0.012
+  ],
+  "chest": [
+   0,
+   0.606,
+   0.008
+  ],
+  "neck": [
+   0,
+   0.733,
+   0.0
+  ],
+  "head": [
+   0,
+   0.785,
+   0.012
+  ],
+  "armL": [
+   0.083,
+   0.707,
+   -0.006
+  ],
+  "foreL": [
+   0.19,
+   0.7,
+   -0.008
+  ],
+  "handL": [
+   0.281,
+   0.697,
+   0.004
+  ],
+  "armR": [
+   -0.083,
+   0.707,
+   -0.006
+  ],
+  "foreR": [
+   -0.19,
+   0.7,
+   -0.008
+  ],
+  "handR": [
+   -0.281,
+   0.697,
+   0.004
+  ],
+  "thighL": [
+   0.043,
+   0.452,
+   0.015
+  ],
+  "shinL": [
+   0.056,
+   0.251,
+   0.014
+  ],
+  "footL": [
+   0.069,
+   0.05,
+   -0.004
+  ],
+  "thighR": [
+   -0.043,
+   0.452,
+   0.015
+  ],
+  "shinR": [
+   -0.056,
+   0.251,
+   0.014
+  ],
+  "footR": [
+   -0.069,
+   0.05,
+   -0.004
+  ]
+ },
+ "bind": {
+  "tripo_part_1": "head",
+  "tripo_part_(0|14)": "skirt"
+ },
+ "tribe": [
+  "tripo_part_0_material.001",
+  "tripo_part_7_material.001",
+  "tripo_part_14_material.001"
+ ],
+ "skirt": {
+  "top": 0.8,
+  "full": 0.62,
+  "split": 0.12
+ }
+}
