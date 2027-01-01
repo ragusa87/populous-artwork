@@ -86,7 +86,8 @@ in the small picture.
 
 ## 7. In the game
 
-Not done yet. To try a hut: replace its file in `assets/3d/buildings/` (`hut_medium.glb` for the medium one), then run the game's tests. Its
+**Instructions for an agent working in the game: [open-populous3-buildings.md](open-populous3-buildings.md).** The three huts were tried in a copy
+of the game on 2027-01-01 (tests pass, pictures looked at); they are not in the game itself yet. To try one: replace its file in `assets/3d/buildings/` (`hut_medium.glb` for the medium one), then run the game's tests. Its
 `generate_buildings.py --check` will complain, as that file would no longer be made by its script. With the original
 game's files installed, the game draws the original buildings instead.
 
@@ -94,7 +95,9 @@ game's files installed, the game draws the original buildings instead.
 
 - **Door off the middle**: the game sends people to the middle of the front. Tried on the medium hut: as is, 0.30 cell
   off; made 14 % smaller, 0.10; turned 15 degrees at full size, 0.11 (kept). Better: a door in the middle of the image.
-- **Smoke** comes from the highest point: the flag, if there is one.
+  The file now marks its door with an empty node, `Door`, and the game sends people through it, wherever it is on the front.
+- **Smoke** comes from the highest point: the flag, if there is one. The file marks the roof's top with a node, `Chimney`, which the
+  game has to learn to read.
 - The scaffold is made for round rooms; a straight hall needs its own.
 - A room upstairs (the large hut) is one more drum with its own `base`: its frame stands in the air until the walls below
   are built.

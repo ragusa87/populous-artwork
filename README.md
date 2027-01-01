@@ -60,6 +60,7 @@ specifications/
   unit-poses.md                 the 39 unit poses, when the game plays them, and where each animation could come from
   unit-pose-sources.md          every variation tried, with its source and licence
   open-populous3-units.md       instructions to put our units in the game, for an agent
+  open-populous3-buildings.md   the same for the three huts, and what the dock still needs
 templates/                      sidecar and prompt-entry templates
 tools/
   pose-theatre/                 the unit animations, and the page to compare and choose them
