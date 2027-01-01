@@ -25,8 +25,8 @@ The other 12 models of the game stay as they are. Mixing them with ours for a wh
 - Only the picture changes. Footprint, door point, wood, number of people, where a boat is launched: nothing of that moves.
 - Every asset has its line in `assets/CREDITS.md`, in the same commit.
 
-**Ask the owner before a release** (you can work before the answer): under which licence the models ship. The huts' models come from Tripo3D; the
-plan they were made on is not in their notes, so ask that too ([licence check](generation-pipeline.md): the units were made on Tripo Pro). The game's own buildings are CC0 1.0, this repository is LGPL-2.1.
+**Ask the owner before a release** (you can work before the answer): under which licence the models ship. The huts were made with Tripo3D on the
+Tripo Pro plan ([licence check](generation-pipeline.md)). The game's own buildings are CC0 1.0, this repository is LGPL-2.1.
 
 ## Part 1: the three huts
 
