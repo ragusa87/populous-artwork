@@ -41,8 +41,10 @@ None.
 - Passes our check of the game's rules.
 
 **To watch:**
-- **Not tried in the game**, nor through its own tests.
-- **Smoke would come out of the flag**: the game takes the highest point as the chimney.
+- **Tried in a copy of the game** on 2027-01-01: its tests pass, and it looks right there. Not in the game itself yet:
+  [instructions](../../../../../specifications/open-populous3-buildings.md).
+- **Smoke would come out of the flag**: the game takes the highest point as the chimney. The file marks the roof's top (node `Chimney`, added
+  2027-01-01 with `Door` on the threshold); the game reads `Door` today, not yet `Chimney`.
 - **2,671 triangles, close to our limit of 2,700.**
 - At two thirds built, the open lower roofs show blue backs around the frame.
 - The frame of the upper floor stands on posts in the air until the lower roofs are built.

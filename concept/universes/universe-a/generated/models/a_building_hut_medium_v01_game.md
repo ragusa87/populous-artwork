@@ -44,9 +44,11 @@ None.
 - Passes our check of the game's rules.
 
 **To watch:**
-- **Not tried in the game**, nor through its own tests.
+- **Tried in a copy of the game** on 2027-01-01: its tests pass, and it looks right there. Not in the game itself yet:
+  [instructions](../../../../../specifications/open-populous3-buildings.md).
 - **The door is not exactly in the middle**: the middle still falls on the door. Not turned, at this scale, it would be 0.30 off.
-- **Smoke would come out of the flag**: the game takes the highest point as the chimney.
+- **Smoke would come out of the flag**: the game takes the highest point as the chimney. The file marks the roof's top (node `Chimney`, added
+  2027-01-01 with `Door` on the threshold); the game reads `Door` today, not yet `Chimney`.
 - The hut takes the right and front of its footprint; the left and back stay empty.
 - The straw is a little untidy at the roofs' tips, the door is rough up close, and the underside of a half-built roof shows
   plain blue, as the game paints every back.

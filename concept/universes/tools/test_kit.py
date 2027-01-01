@@ -118,6 +118,14 @@ class File(unittest.TestCase):
         self.assertIn("degenerate", self.faults(valid() + flat))
         self.assertEqual(self.faults(valid() + reversed_one), "", "a flipped face is valid alone: look at the renders")
 
+    def test_door_and_chimney_are_marked_once_and_checked(self):
+        raw = kit.glb(valid(), kit.drum_frame(DRUM, []), [DRUM])
+        once = kit.marked(raw, (.1, -.9), [DRUM])
+        faults, facts = check_game_glb.check(once)
+        self.assertEqual((list(faults), facts["door"]), ([], [.1, 0, -.9]))
+        self.assertEqual(kit.marked(kit.marked(raw, (.5, -.5), [DRUM]), (.1, -.9), [DRUM]), once)
+        self.assertIn("door side", " / ".join(check_game_glb.check(kit.marked(raw, (0, .5), [DRUM]))[0]))
+
     def test_document_rules(self):
         self.assertIn("no mesh named Body", self.faults(valid(), lambda d: d["meshes"][0].update(name="Other")))
         self.assertIn("atlas", self.faults(valid(), lambda d: d["images"][0].update(uri="other.png")))

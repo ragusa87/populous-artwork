@@ -61,8 +61,13 @@ def check(raw, half=(600 / 512, 600 / 512), offset=(0, 0), max_triangles=2700):
 
     if [m.get("name") for m in doc["materials"]] != NAMES:
         fault("the materials are not the ten of the game's atlas, in order")
-    if any(set(n) - {"name", "mesh"} for n in doc["nodes"]):
+    if any(set(n) - {"name", "mesh"} for n in doc["nodes"] if n.get("name") not in ("Door", "Chimney")):
         fault("a node has a transform or children")
+    door = next((n for n in doc["nodes"] if n.get("name") == "Door"), None)
+    if door:
+        x, _, z = facts["door"] = door.get("translation", [0, 0, 0])
+        if abs(x - offset[0]) >= half[0] or not 0 <= offset[1] - z <= half[1] + .12:
+            fault("the door's marker is not on the door side of the footprint")
     if [(i.get("uri"), i.get("mimeType")) for i in doc.get("images", [])] != [("surfaces.png", "image/png")]:
         fault("the atlas must be linked as surfaces.png")
     meshes = {m["name"]: m for m in doc["meshes"]}

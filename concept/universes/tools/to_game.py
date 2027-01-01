@@ -177,7 +177,7 @@ def build(settings, folder):
     for d, others in zip(drums, same_floor):
         frame += kit.drum_frame(d, others, door if d["base"] == 0 else None)
     print("DOOR", json.dumps({"x": round(at[0], 3), "z": round(at[2], 3), "turn": place["turn"]}))
-    return kit.glb(body, frame, drums)
+    return kit.marked(kit.glb(body, frame, drums), door["at"], drums)
 
 
 def main():

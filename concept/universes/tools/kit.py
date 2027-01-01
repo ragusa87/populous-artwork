@@ -264,3 +264,19 @@ def glb(body, scaffold, drums, generator="populous-artwork to_game.py"):
     text += b" " * (-len(text) % 4)
     return (struct.pack("<III", 0x46546C67, 2, 28 + len(text) + len(data)) + struct.pack("<II", len(text), 0x4E4F534A)
             + text + struct.pack("<II", len(data), 0x004E4942) + bytes(data))
+
+
+def marked(raw, door, drums):
+    """The file's bytes with two empty nodes: `Door` on the threshold (x, z), where the game sends people in, and
+    `Chimney` at the top of the highest roof, where smoke should come out (the game does not read it yet)."""
+    size = struct.unpack_from("<I", raw, 12)[0]
+    doc = json.loads(raw[20:20 + size])
+    roof = max(drums, key=lambda d: d["peak"])
+    tip = roof.get("tip", roof["axis"])
+    places = {"Door": (door[0], 0, door[1]), "Chimney": (tip[0], roof["peak"], tip[1])}
+    doc["nodes"] = doc["nodes"][:2] + [{"name": k, "translation": [round(v, 4) for v in p]} for k, p in places.items()]
+    doc["scenes"][0]["nodes"] = [0, 2, 3]
+    text = json.dumps(doc, separators=(",", ":")).encode()
+    text += b" " * (-len(text) % 4)
+    rest = raw[20 + size:]
+    return struct.pack("<IIIII", 0x46546C67, 2, 20 + len(text) + len(rest), len(text), 0x4E4F534A) + text + rest
