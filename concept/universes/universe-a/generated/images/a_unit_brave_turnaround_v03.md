@@ -10,7 +10,7 @@
 
 - **Prompt id:** `a.unit.brave.turnaround` (own variant: T-pose, empty hands, meant to be androgynous)
 - **Tool / model:** Nano Banana (exact version to confirm)
-- **Plan / licence terms:** to confirm
+- **Plan / licence terms:** Tripo Pro plan, which includes Nano Banana (owner, 2027-01-01); terms: [licence check](../../../../../specifications/generation-pipeline.md)
 - **Date:** 2026-12-31 (date received)
 - **By:** to fill in
 - **Status:** candidate; still too feminine for the owner, who wanted an androgynous Brave

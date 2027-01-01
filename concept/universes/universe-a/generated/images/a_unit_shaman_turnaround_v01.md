@@ -10,7 +10,7 @@
 
 - **Prompt id:** `a.unit.shaman.turnaround` (T-pose variant without the staff)
 - **Tool / model:** Nano Banana 3 (as named by the owner)
-- **Plan / licence terms:** Pro plan (terms not checked yet)
+- **Plan / licence terms:** Tripo Pro plan, which includes Nano Banana (owner, 2027-01-01); terms: [licence check](../../../../../specifications/generation-pipeline.md)
 - **Date:** 2026-12-30 (download date)
 - **By:** to fill in
 - **Status:** candidate (the owner likes it as it is)

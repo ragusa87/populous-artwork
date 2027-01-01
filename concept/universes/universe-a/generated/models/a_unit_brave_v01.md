@@ -6,7 +6,7 @@
 
 - **Prompt id:** none
 - **Tool / model:** Tripo3D, model version to fill in
-- **Plan / licence terms:** to fill in
+- **Plan / licence terms:** Tripo Pro plan (owner, 2027-01-01); terms: [licence check](../../../../../specifications/generation-pipeline.md)
 - **Date:** 2026-12-31 (download date)
 - **By:** to fill in
 - **Status:** candidate; the owner asked for a flatter chest: see [v02](a_unit_brave_v02.md)

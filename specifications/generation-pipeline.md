@@ -183,3 +183,13 @@ The game ([open-populous3](https://github.com/ragusa87/open-populous3), `docs/sp
 Before anything generated is shipped in the game (CC0 or LGPL), check the current terms of each tool and plan
 for its outputs (ownership, commercial use, whether free-tier outputs are public or carry a licence such as
 CC BY). Record the plan used in the sidecar. Until checked, generated files are concept material only.
+
+**Tripo3D and the Nano Banana pictures of the units: Tripo Pro plan**, which includes Nano Banana (owner, 2027-01-01). What is known of the terms, from
+search results of Tripo's own pages, **not read in full**:
+
+- Paid plans: Tripo says paid users may use, modify, distribute and sell the models they make ([help page](https://www.tripo3d.ai/help/privacy-policy/can-i-use-models-commercially),
+  [terms](https://www.tripo3d.ai/terms)). No credit is asked for in what was seen.
+- Free plan: other rules, and Tripo's pages contradict each other. Anything made before the Pro plan started needs its own check.
+- Nothing was found about pictures made with Nano Banana inside Tripo.
+
+Still to do by the owner: read the terms page once, keep a copy with its date, and choose the licence of the game pictures.

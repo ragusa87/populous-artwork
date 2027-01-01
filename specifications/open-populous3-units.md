@@ -36,9 +36,9 @@ Never show another combination (a Warrior with a staff, a Wildman punching), not
 
 **Ask the owner before anything is released** (you can work before the answers):
 
-1. **Licence.** The seven bodies, the staff, the fireball, the bone, the log and the shoes were made with Tripo3D from Nano Banana pictures. The
-   plan and its terms are still "to fill in" in the [notes beside each model](../concept/universes/universe-a/generated/models/README.md). The
-   owner must fill them in and say under which licence the pictures ship. This repository is LGPL-2.1.
+1. **Licence.** The seven bodies, the staff, the fireball, the bone, the log and the shoes were made with Tripo3D from Nano Banana pictures, on the
+   owner's Tripo Pro plan (confirmed 2027-01-01). Tripo says paid users may modify and distribute what they make; the terms were not read in
+   full ([licence check](generation-pipeline.md)). The owner must still say under which licence the pictures ship. This repository is LGPL-2.1.
 2. **Size.** Ours are 24 MB of pictures against 14 MB today, inside the program.
 3. **The old models**: `assets/3d/characters`, `crates/unit-baker` and `just bake-units`. Running it would overwrite ours. Proposal: remove
    them, once the owner agrees.

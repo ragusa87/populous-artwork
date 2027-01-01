@@ -6,7 +6,7 @@
 
 - **Prompt id:** `a.unit.shaman`
 - **Tool / model:** Tripo3D (Tripo Studio export; model version to fill in)
-- **Plan / licence terms:** to fill in (terms not checked yet)
+- **Plan / licence terms:** Tripo Pro plan (owner, 2027-01-01); terms: [licence check](../../../../../specifications/generation-pipeline.md)
 - **Date:** 2026-12-30
 - **By:** to fill in
 - **Status:** superseded by [a_unit_shaman_v01.glb](a_unit_shaman_v01.md), made later

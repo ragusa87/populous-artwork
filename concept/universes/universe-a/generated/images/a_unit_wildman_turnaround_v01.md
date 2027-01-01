@@ -10,7 +10,7 @@
 
 - **Prompt id:** `a.unit.wildman.turnaround`
 - **Tool / model:** Nano Banana (exact version to confirm)
-- **Plan / licence terms:** to confirm
+- **Plan / licence terms:** Tripo Pro plan, which includes Nano Banana (owner, 2027-01-01); terms: [licence check](../../../../../specifications/generation-pipeline.md)
 - **Date:** 2026-12-31 (date received)
 - **By:** the owner
 - **Status:** candidate, replaced by [v02](a_unit_wildman_turnaround_v02.md), in a true T-pose
