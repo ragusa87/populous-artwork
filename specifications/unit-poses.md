@@ -121,9 +121,9 @@ up at once.
 ### Returns to guard
 
 The game shows ready-made pictures and cannot blend two poses, so a move that does not end on guard needs a short extra pose:
-2 to 5 pictures at 12 a second, with real steps when the feet must move. Nothing is needed *into* a blow or a hit: they are
-sudden. A brave needs 21 such pictures in 8 directions, about 1.2 MB (estimate from today's files). The game's code would have
-to play them; it does not yet. The files: [tools/pose-theatre/export](../tools/pose-theatre/export/README.md).
+2 to 5 pictures at 12 a second (one a turn), with real steps when the feet must move. Nothing is needed *into* a blow or a hit: they are
+sudden. With the guard itself, they add about 0.2 MB a unit. The game's code has
+to play them; it does not yet: [how](open-populous3-units.md#smoother-fights). The files: [tools/pose-theatre/export](../tools/pose-theatre/export/README.md).
 
 ### All poses
 

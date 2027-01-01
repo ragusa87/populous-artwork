@@ -1,12 +1,14 @@
-"""The pictures of the units, ready for the game project (open-populous3, assets/units): python3 bake/game.py <out folder> [kind,kind] [--later]
+"""The pictures of the units, ready for the game project (open-populous3, assets/units): python3 bake/game.py <out folder> [kind,kind] [--later[=pose,pose]]
 Writes <name>.png and <name>.txt with the game's names, pose names and numbers of pictures (bake/game.json), and <kind>_check.png to look at.
 255 colours a unit: the game shares one colour table between the tribes and has a limit, and the files are three times smaller. The tribe's
-pink has its own share of the colours, so that it never mixes with the rest. --later adds the poses the game has to learn first: it refuses
-a whole file with a pose name it does not know."""
+pink has its own share of the colours, so that it never mixes with the rest. --later adds the poses the game has to learn first, all or those named: it
+refuses a whole file with a pose name it does not know."""
 import json,os,subprocess,sys,tempfile
 import numpy as np
 from PIL import Image
-HERE=os.path.dirname(os.path.abspath(__file__)); a=[x for x in sys.argv[1:] if x!='--later']; out=os.path.abspath(a[0]); G=json.load(open(HERE+'/game.json')); os.makedirs(out,exist_ok=True)
+HERE=os.path.dirname(os.path.abspath(__file__)); a=[x for x in sys.argv[1:] if not x.startswith('--later')]; late=next((x for x in sys.argv[1:] if x.startswith('--later')),None); out=os.path.abspath(a[0]); G=json.load(open(HERE+'/game.json')); os.makedirs(out,exist_ok=True)
+LATE={} if late is None else G['later'] if late=='--later' else {n:G['later'][n] for n in late[8:].split(',')}
+MOVES={m['name']:m for m in json.load(open(HERE+'/../export/moves.json'))['moves']}
 KINDS=a[1].split(',') if len(a)>1 else ['shaman','brave','warrior','preacher','spy','fire','wild']
 HEAD='''unit-atlas 1
 # Baked by `just bake-units` (crates/unit-baker), see docs/specs/unit-art.md.
@@ -22,8 +24,15 @@ def colours(im):
     o=np.zeros(on.shape,'u1'); o[on]=idx; z=Image.fromarray(o,'P'); z.putpalette(sum(pal,[])); return z,int(key.sum())
 for k in KINDS:
     cf=json.load(open(f'{HERE}/{k}.json')); P=cf['poses']; name=G['names'].get(k,k); T={}
-    for n,o in {**G['poses'],**(G['later'] if '--later' in sys.argv else {})}.items():
-        o=dict(o); u=o.pop('use',n)
+    for n,o in {**G['poses'],**LATE}.items():
+        o=dict(o); u=o.pop('use',n); fights='strike' in P
+        if o.pop('guard',0):
+            if fights: T[n]={'move':'guard__weapon_ready' if cf.get('armed') else 'guard__fists_up',**o}
+            continue
+        if 'after' in o: # as bake.js does: its own number of pictures, neither the pose's end nor the guard among them
+            m=MOVES.get(P.get(o['after'])) or {}; r=cf.get('armed') and m.get('then_armed') or m.get('then')
+            if r and fights: T[n]={'move':r}
+            continue
         if u in P and not(k=='shaman' and n=='shoved_fall'): T[n]={'move':P[u],**o}
     cf.update(poses=T,size=G['size'],lift=G['lift'])
     for x in[cf]+[h for v in(cf.get('hold') or {}).values() if v for h in(v if isinstance(v,list) else [v])]+([cf['book']] if cf.get('book') else []):

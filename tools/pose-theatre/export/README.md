@@ -1,6 +1,6 @@
 # Movements to reuse
 
-Every movement the owner kept (2026-12-31), with the guards, steps and returns to guard the fights need: 87 in all, 24
+Every movement the owner kept (2026-12-31), with the guards, steps and returns to guard the fights need: 89 in all, 24
 moments a second. Made by [export.py](../export.py); do not edit by hand.
 
 All units wear their shoes, which are part of the unit.

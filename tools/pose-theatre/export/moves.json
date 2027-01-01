@@ -525,6 +525,7 @@
     "shaman": 1.5
    },
    "then": "return__after_heavy_punch",
+   "then_armed": "return__after_heavy_punch_armed",
    "source": "KayKit Character Animations 1.1",
    "original": "Melee_Unarmed_Attack_Punch_A",
    "licence": "CC0 1.0"
@@ -548,6 +549,7 @@
    ],
    "contact_second": 0.417,
    "shaman": "holds her staff: kick",
+   "then_armed": "return__after_push_kick_to_the_belly_armed",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"
@@ -752,7 +754,10 @@
    "pictures": 13,
    "made_for": "brave",
    "units": [
-    "brave"
+    "brave",
+    "fire",
+    "preacher",
+    "spy"
    ],
    "source": "Made for this project",
    "original": "",
@@ -1567,6 +1572,40 @@
     "shaman"
    ],
    "shaman": "holds her staff: guard",
+   "source": "Made for this project",
+   "original": "",
+   "licence": "Yours: no third-party material"
+  },
+  {
+   "name": "return__after_heavy_punch_armed",
+   "pose": "_return",
+   "label": "After: Heavy punch, armed",
+   "loop": false,
+   "seconds": 0.25,
+   "pictures_a_second": 12,
+   "pictures": 2,
+   "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
+   "held_or_set": "arm",
+   "source": "Made for this project",
+   "original": "",
+   "licence": "Yours: no third-party material"
+  },
+  {
+   "name": "return__after_push_kick_to_the_belly_armed",
+   "pose": "_return",
+   "label": "After: Push kick to the belly, armed",
+   "loop": false,
+   "seconds": 0.25,
+   "pictures_a_second": 12,
+   "pictures": 2,
+   "made_for": "warrior",
+   "units": [
+    "warrior"
+   ],
+   "held_or_set": "arm",
    "source": "Made for this project",
    "original": "",
    "licence": "Yours: no third-party material"

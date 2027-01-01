@@ -48,7 +48,7 @@ def make(out):
     for o in out:
         if o['pose'] not in MOVES: continue
         arm=o.get('prop') in('arm','club')
-        for w in ((1,) if arm else (0,1) if o['pose'] in('reel','shoved') or o['label']=='Two-hand shove' else (0,)): # anyone can be hit, or shove: fists or weapon to go back to
+        for w in ((1,) if arm else (0,1) if o['pose'] in('reel','shoved') or o['label'] in('Two-hand shove','Heavy punch','Push kick to the belly') else (0,)): # anyone can be hit, shove, punch or kick: fists or weapon to go back to
             b=back(o['clip'],G['Weapon ready' if w else 'Fists up'])
             if b: r.append({'who':'warrior' if w else o.get('who'),**({'prop':'arm'} if w else {}),'pose':'_return','label':'After: '+o['label']+(', armed' if w and not arm else ''),'of':o['pose']+':'+o['label'],'armed':w,
               'pics':b[1],'clip':b[0],'kind':'made','src':'Made for this project','by':'Computed, by Claude','lic':'Yours: no third-party material'})

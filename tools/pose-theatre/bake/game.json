@@ -1,5 +1,5 @@
 {
- "about": "What open-populous3 can load today, used by bake/game.py. poses: the game's pose names (units/sheets.rs, pose_name), the pose of bake/<kind>.json each takes, and how many pictures the game's timing needs (units/art.rs, frame_index). later: poses the game does not know yet, only written with --later. Keys: see bake.js. size, lift: as high as the game's units of today, and the front foot not too low on the ground (its test feet_on_the_ground).",
+ "about": "What open-populous3 can load today, used by bake/game.py. poses: the game's pose names (units/sheets.rs, pose_name), the pose of bake/<kind>.json each takes, and how many pictures the game's timing needs (units/art.rs, frame_index). later: poses the game does not know yet, only written with --later. Keys: see bake.js; guard: the unit's fists up or weapon ready; after: the way back to guard from the end of that pose, 2 to 5 pictures, one a game turn (none where the pose already ends on guard). size, lift: as high as the game's units of today, and the front foot not too low on the ground (its test feet_on_the_ground).",
  "read_at": "open-populous3 6e124b6, 2026-12-31",
  "names": {"fire": "firewarrior", "wild": "wildman"},
  "size": 1.06, "lift": 4,
@@ -47,6 +47,13 @@
   "victory": {"frames": 8},
   "unreachable": {"use": "stranded", "frames": 13},
   "pedal_back": {"frames": 5},
-  "shoved_fall": {"use": "shoved", "frames": 10, "once": true}
+  "shoved_fall": {"use": "shoved", "frames": 10, "once": true},
+  "guard": {"guard": true, "frames": 5},
+  "strike_return": {"after": "strike"},
+  "trade_return": {"after": "trade"},
+  "kick_return": {"after": "kick"},
+  "reel_return": {"after": "reel"},
+  "shoved_return": {"after": "shoved"},
+  "throw_return": {"after": "throw"}
  }
 }

@@ -21,6 +21,7 @@
   "kick": "kick__push_kick_to_the_belly",
   "reel": "reel__hit_in_the_chest",
   "shoved": "shoved__knocked_onto_the_backside",
+  "hack": "hack__bare_fists_and_shoulder",
   "fall": "fall__dramatic_death",
   "drown": "drown__going_under_one_hand_up",
   "flung": "flung__tilted_spin_head_low",
