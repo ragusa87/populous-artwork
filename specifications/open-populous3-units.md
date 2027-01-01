@@ -83,7 +83,9 @@ All in `crates/game-client/src/units/sheets.rs`:
    `preach_raise`, `preach_hold`, `preach_high`.
 
 Where a unit has no picture for a pose, `Pose::fallback` still decides. That is wanted: a Shaman never sits down to listen, a Wildman never fights.
-Missing for now: `hack` (hitting a building) for the Preacher, the Spy and the Fire Warrior, who stand still there.
+
+**`hack` (hitting a building): all who fight have it since 2027-01-01.** The Preacher, the Spy and the Fire Warrior (fire in the hands) used to stand still there; they now hit the wall with
+both fists, as the Brave does. Same pose name, 9 pictures: make their three files again (`preacher,spy,fire`) and copy them, no code to change.
 
 **Tried on 2026-12-31, in a throw-away copy of the game** at `6e124b6`, with exactly these three changes and these files: `cargo fmt` clean, all 1,145 tests of
 `game-client` pass, unchanged (the other crates were not run). Seen in headless shots: the seven units standing, walking, going to a fight and thrown in the air, in blue and in
@@ -119,8 +121,8 @@ game's `AGENTS.md` (`just shot`). To start: `POP3_START=sandbox-units FOCUS=53,6
 
 ## Step 2: what the game's code does not play yet
 
-Our movements exist; the game needs new code. One small commit each, most useful first. `python3 bake/game.py <out> --later` adds the
-pictures marked *later*; add their names to `Pose`, `Pose::ALL`, `pose_name` and `fallback` **in the same commit** as the files.
+Our movements exist; the game needs new code. One small commit each, most useful first. `python3 bake/game.py <out> --later` adds all the
+pictures marked *later*, `--later=guard,strike_return` only those named; add their names to `Pose`, `Pose::ALL`, `pose_name` and `fallback` **in the same commit** as the files.
 
 1. **Stranded and victory.** The game draws a unit without a path in plain `idle`, and uses `stranded` for the winners' cheer. So in step 1 our `stranded`
    pictures are the cheer. Wanted: *later* `victory` for the winners, *later* `unreachable` (one arm reaching up) for `Action::Stranded`. The winners
@@ -134,8 +136,38 @@ pictures marked *later*; add their names to `Pose`, `Pose::ALL`, `pose_name` and
 6. **Guards dancing**: the code adds a hop because the old pictures had none. Our `jump` has one: keep one of the two.
 7. **Spirit**: ours is a pale standing body, opaque. See-through and rising is for the code.
 8. **Listening**: between standing and sitting the pictures are a simple blend, the feet slide a little. Tell the owner if it shows.
-9. **Smoother fights**: 2 to 5 short pictures back to guard after each blow (`return__after_...` in
-   [moves.json](../tools/pose-theatre/export/moves.json)). Not in `bake/game.py` yet: ask here first.
+9. **Smoother fights**: see below.
+
+### Smoother fights
+
+Today a fighter goes from the end of a blow straight to plain standing, or to one picture of walking. Ours go back to guard in 2 or 3 pictures, then stay on guard:
+
+```sh
+python3 bake/game.py <out> brave,warrior,preacher,spy,fire,shaman --later=guard,strike_return,trade_return,kick_return,reel_return
+```
+
+| Pose | When | Pictures |
+|---|---|---|
+| `guard` | `Stance::OnGuard`, in place of `idle`: fists up, the club or the staff ready | 5, looped |
+| `strike_return`, `trade_return`, `reel_return` | just after `strike`, `trade`, `reel` | 2 (3 for the Warrior's `strike`), once, **one a turn** |
+| `kick_return` | just after `kick`: the Warrior only, the others already end on guard | 2 |
+
+**`guard` and the returns go together**: a return that ends in plain standing is still a jump. A unit has no file entry for a return it does not need (the Shaman's `strike`): go to `guard` at once.
+
+What worked in our trial, in the client only, without touching the simulation:
+
+- Remember for each unit its last blow (`strike`, `trade`, `kick`, `reel`) and the last turn it was seen at. Forget units that are gone, and all of them when a new game starts (our trial did not).
+- While its action is still `Melee` and its pose would be guard or walking, show picture *n* of the return, *n* being the turns since that blow ended; past the last one, go on as usual.
+- In a duel between two fighters the game leaves exactly 2 turns between blows, `ToPlace` then `OnGuard`: the return fills them. With only `guard`, one picture of walking would flash in between.
+- **Not with the original's files**: there, nothing changes (`original_art`). `Guard` falls back to `Idle`.
+- In `Pose::ALL`, keep the order of `enum Pose`, or units get each other's pictures.
+
+**Tried on 2027-01-01** in a throw-away copy at `6e124b6`, with the three changes of step 1, these pictures and the points above: all 1,145 tests of `game-client` pass. The turn by turn
+log of one duel shows the 2 free turns after each blow. **Not seen moving**: our machine draws 2 images a second. Look at it with `just video`, and at the Preacher, Spy and Fire Warrior
+hitting a building.
+
+Two more, for later: `shoved_return` (5 pictures, getting up) only follows `shoved_fall` (point 3), not today's single picture. `throw_return` brings the Fire
+Warrior back to guard after a shot; the game has him stand between shots, so it is only useful if he waits on guard there.
 
 When the game plays each pose, and what each means to the owner: [unit-poses.md](unit-poses.md).
 
